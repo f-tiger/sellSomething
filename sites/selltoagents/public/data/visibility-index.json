@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "brandCount": 112,
   "candidateCount": 137,
   "averageScore": 75,
   "categories": [
     {
       "category": "Apparel",
-      "count": 18,
+      "count": 17,
       "averageScore": 79
+    },
+    {
+      "category": "Beauty",
+      "count": 17,
+      "averageScore": 76
     },
     {
       "category": "Home",
       "count": 16,
       "averageScore": 76
-    },
-    {
-      "category": "Beauty",
-      "count": 16,
-      "averageScore": 75
     },
     {
       "category": "Food & Beverage",
@@ -111,16 +111,6 @@
       ]
     },
     {
-      "name": "True Classic",
-      "domain": "trueclassictees.com",
-      "category": "Apparel",
-      "score": 84,
-      "grade": "B",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Bonobos",
       "domain": "bonobos.com",
       "category": "Apparel",
@@ -133,6 +123,16 @@
     {
       "name": "Faherty",
       "domain": "fahertybrand.com",
+      "category": "Apparel",
+      "score": 84,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
+      "name": "True Classic",
+      "domain": "trueclassictees.com",
       "category": "Apparel",
       "score": 84,
       "grade": "B",
@@ -161,8 +161,8 @@
       ]
     },
     {
-      "name": "Tecovas",
-      "domain": "tecovas.com",
+      "name": "Rothy's",
+      "domain": "rothys.com",
       "category": "Footwear",
       "score": 84,
       "grade": "B",
@@ -171,8 +171,8 @@
       ]
     },
     {
-      "name": "Rothy's",
-      "domain": "rothys.com",
+      "name": "Tecovas",
+      "domain": "tecovas.com",
       "category": "Footwear",
       "score": 84,
       "grade": "B",
@@ -201,6 +201,16 @@
       ]
     },
     {
+      "name": "Fenty Beauty",
+      "domain": "fentybeauty.com",
+      "category": "Beauty",
+      "score": 84,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
       "name": "ColourPop",
       "domain": "colourpop.com",
       "category": "Beauty",
@@ -221,8 +231,8 @@
       ]
     },
     {
-      "name": "Fenty Beauty",
-      "domain": "fentybeauty.com",
+      "name": "Kosas",
+      "domain": "kosas.com",
       "category": "Beauty",
       "score": 84,
       "grade": "B",
@@ -231,8 +241,8 @@
       ]
     },
     {
-      "name": "Kosas",
-      "domain": "kosas.com",
+      "name": "Tatcha",
+      "domain": "tatcha.com",
       "category": "Beauty",
       "score": 84,
       "grade": "B",
@@ -291,8 +301,8 @@
       ]
     },
     {
-      "name": "Tuft & Needle",
-      "domain": "tuftandneedle.com",
+      "name": "Floyd",
+      "domain": "floydhome.com",
       "category": "Home",
       "score": 84,
       "grade": "B",
@@ -301,8 +311,8 @@
       ]
     },
     {
-      "name": "Floyd",
-      "domain": "floydhome.com",
+      "name": "Tuft & Needle",
+      "domain": "tuftandneedle.com",
       "category": "Home",
       "score": 84,
       "grade": "B",
@@ -331,8 +341,8 @@
       ]
     },
     {
-      "name": "BioLite",
-      "domain": "bioliteenergy.com",
+      "name": "Cotopaxi",
+      "domain": "cotopaxi.com",
       "category": "Outdoor",
       "score": 84,
       "grade": "B",
@@ -341,8 +351,8 @@
       ]
     },
     {
-      "name": "Cotopaxi",
-      "domain": "cotopaxi.com",
+      "name": "BioLite",
+      "domain": "bioliteenergy.com",
       "category": "Outdoor",
       "score": 84,
       "grade": "B",
@@ -401,6 +411,16 @@
       ]
     },
     {
+      "name": "Athletic Brewing",
+      "domain": "athleticbrewing.com",
+      "category": "Food & Beverage",
+      "score": 84,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
       "name": "Soylent",
       "domain": "soylent.com",
       "category": "Food & Beverage",
@@ -413,16 +433,6 @@
     {
       "name": "Daily Harvest",
       "domain": "dailyharvest.com",
-      "category": "Food & Beverage",
-      "score": 84,
-      "grade": "B",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
-      "name": "Athletic Brewing",
-      "domain": "athleticbrewing.com",
       "category": "Food & Beverage",
       "score": 84,
       "grade": "B",
@@ -471,9 +481,9 @@
       ]
     },
     {
-      "name": "Tonal",
-      "domain": "tonal.com",
-      "category": "Fitness",
+      "name": "Pura Vida",
+      "domain": "puravidabracelets.com",
+      "category": "Jewelry",
       "score": 84,
       "grade": "B",
       "failing": [
@@ -481,9 +491,9 @@
       ]
     },
     {
-      "name": "Pura Vida",
-      "domain": "puravidabracelets.com",
-      "category": "Jewelry",
+      "name": "Tonal",
+      "domain": "tonal.com",
+      "category": "Fitness",
       "score": 84,
       "grade": "B",
       "failing": [
@@ -725,16 +735,6 @@
       ]
     },
     {
-      "name": "Reformation",
-      "domain": "thereformation.com",
-      "category": "Apparel",
-      "score": 72,
-      "grade": "C",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Curology",
       "domain": "curology.com",
       "category": "Beauty",
@@ -805,16 +805,6 @@
       ]
     },
     {
-      "name": "Mejuri",
-      "domain": "mejuri.com",
-      "category": "Jewelry",
-      "score": 72,
-      "grade": "C",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Ana Luisa",
       "domain": "analuisa.com",
       "category": "Jewelry",
@@ -845,6 +835,16 @@
       ]
     },
     {
+      "name": "Mejuri",
+      "domain": "mejuri.com",
+      "category": "Jewelry",
+      "score": 72,
+      "grade": "C",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
       "name": "Allbirds",
       "domain": "allbirds.com",
       "category": "Footwear",
@@ -863,6 +863,16 @@
       "grade": "C",
       "failing": [
         "JSON-LD present",
+        "Product / Offer schema"
+      ]
+    },
+    {
+      "name": "Drunk Elephant",
+      "domain": "drunkelephant.com",
+      "category": "Beauty",
+      "score": 69,
+      "grade": "C",
+      "failing": [
         "Product / Offer schema"
       ]
     },
@@ -889,8 +899,8 @@
       ]
     },
     {
-      "name": "Drunk Elephant",
-      "domain": "drunkelephant.com",
+      "name": "Prose",
+      "domain": "prose.com",
       "category": "Beauty",
       "score": 69,
       "grade": "C",
@@ -1137,17 +1147,6 @@
       "category": "Fitness",
       "score": 57,
       "grade": "C",
-      "failing": [
-        "JSON-LD present",
-        "Product / Offer schema"
-      ]
-    },
-    {
-      "name": "Prose",
-      "domain": "prose.com",
-      "category": "Beauty",
-      "score": 54,
-      "grade": "D",
       "failing": [
         "JSON-LD present",
         "Product / Offer schema"
