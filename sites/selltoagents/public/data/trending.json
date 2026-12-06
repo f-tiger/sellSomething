@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05",
-  "generatedAtUtc": "2026-12-05T14:40:15.939Z",
+  "updatedAt": "2026-12-06",
+  "generatedAtUtc": "2026-12-06T14:39:42.715Z",
   "geos": [
     "US",
     "GB",
@@ -11,18 +11,74 @@
   "trendingTopics": [],
   "news": [
     {
-      "title": "Rezolve Ai Supports Dumfries House Principles for AI and Urges Stronger Oversight of Agentic Decisions - Quiver Quantitative",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ3VTdHlrQV83VFRfLUJDeVZFa01HZElWeFVBUzRZX3RNSU0tSzhEWEtabERhbUVKTV9LaTFpaVRJUm1zSnNoYnlOVkFGaUZXTUpsdEIwbW9XZ0pkakk0YlpvTGFJbnVGdVRBWTBBd1d0cWxDNHJQTDFZbEd4M1N2VnF0bGc5TnUzR3FmRlluMTAxamlyT1RkZVE4WDlpcVFGbWNMRzZsNDg2SWVwRlh2UnZXRG9hdWl1UHJmR3dBZU1kTDNXSUdVQTJmQ0lHcm9u?oc=5",
-      "published": "Sat, 05 Dec 2026 13:40:00 GMT",
-      "source": "Quiver Quantitative",
+      "title": "6 Patterns for Enterprise AI That Survives Outages and Model Swaps - Towards Data Science",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ0dENkN4aWFQZEJUOTl6LXNVZEQ3Ylc0a3lMRndCY2V1eUVYcUpnSHJrQUh6TnZVRFlrZ0N6dFJxWHNfbldSWlJnNjRmT052Tzl0bFd6UDUtZHRsc1VCOVE2QmJoT1o1cjd6cWVWbTFEYUg3ejVWUlFVbEhremdES3REQ2VpN2RwaW8zbG1aS015Vjl3X21WOTRR?oc=5",
+      "published": "Sun, 06 Dec 2026 13:34:52 GMT",
+      "source": "Towards Data Science",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Three things a hardware analyst reads in Fortinet's $765 million |... - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSVVnZ1F4ejlEY3BNWnkyelU3bUJneHVoTmRpYV9IdkhkdzZ4cFc4d3lpQmRkZVh4NGgtZzJaaEo3T2F0R05LWjVKVk5wbWhvZlZNaWx5WFNMa0RFSVFHRVk4TFotWlNIOUN5VXI0QXV2SzJJZ1MxZ19Fc2loeUtoTERwZTBJYjVzaGItd3dJTmlTZ3JYQUNCUXdZbW9meWRHQlEwZFJvWHh4bEFDTzBScnFlc1dyMEh4?oc=5",
+      "published": "Sun, 06 Dec 2026 11:49:44 GMT",
+      "source": "Quantisnow",
+      "query": "llms.txt"
+    },
+    {
+      "title": "Claude MCP safeguards: Draper Associates’ account - NeoTeo",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2VpUGhYU1JOT1cyV3ZZVVdLd1dMem9SVzREVVUwUWticGVFTmROYXoxRHk1OEZ4TWFXaHBqZmtmX0NZYjdvQll5ZmJETW5Ya29nOG15d0JlTG05ZW5YRXhhZDhGZlRJSjcyMGV3TExiMjloOVRxVk1WaE5EYkkxMGdvOG9FalBGeGJ2V2RtelZWQWRiZkxuN2J2bWRfRGpNRnk0VzZuR3JULU0?oc=5",
+      "published": "Sun, 06 Dec 2026 09:04:08 GMT",
+      "source": "NeoTeo",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "GitHub Copilot Adds 8 MCP Connectors, Still in Preview - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTd4R2lrZlRSc0VWbXlHUEJCU3dzb1ZmVGRYTXIyUlBYQ3k0SV95dnFERzlEVHhfWmpPNDYyZklfRGNxX2FHQ0xJaVdhd241Z2tzbklzVGxTbXFOQjVKclF6ZlFfXzBVSkRneG5wc2dfU0ViSjlFWVpuZmU0aEsyVFl2cjZjSFo5QTR1TGVxb01xZw?oc=5",
+      "published": "Sun, 06 Dec 2026 01:58:18 GMT",
+      "source": "shattered.io",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "MCP Inspector Tutorial: Test a Server in 12 Steps, 80 Min - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeW1Ebm9ndkFSMHFhNXdLcTV3eHRfNjhXNnVBQy1jZlVDWUJCMnA4b1k0WW9DcUsxdGg1MkpaZ2NaUlh1NEROVXZNeVBqNTF3U1N0OHE2VjNuU1NUanVQb2l3SWpOTmZ0QVlmV0ZBYlphelpHTzJhUVNtcDZpLVBlRWJTTnZ0ZFBo?oc=5",
+      "published": "Sat, 05 Dec 2026 23:46:56 GMT",
+      "source": "shattered.io",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "athletedata Passes 100,000 Athletes and Launches Its MCP Server, Connecting More Than 40 Fitness Apps to Claude and ChatGPT - Fitt Insider",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORjIzWWJ5ODItOVVNWXc3ejVBdHBaaElOZnpnTWxkTmVUMWhNUHAtZjFZV1lYY3M0WDRoUDRSckppSU9JWFpSaEVVb256U1lvbFVYamhBX1dWM2Z2eUcteTgxSlZSS19qTHhJLUp2d01CUTR3WVl2T3RNc01odnd1MnllMm13ZTVEdkpnRHNaamU4eFd0bFdsRlVsVjFGbGQ0dVpOMnZvME9rMXYxcWs3Y2t1N3BrNk5wbjJwZmFEazRhR3FRTEJ5Q2l6ZkYweVlSRUhIN0ZoYTZjVEU2ckk4dXp5ZDI4cU92SzJ2ZXA0TDJ2QQ?oc=5",
+      "published": "Sat, 05 Dec 2026 23:08:59 GMT",
+      "source": "Fitt Insider",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "OpenAI's mcpfs mounts MCP servers as a Linux FUSE filesystem - AI Weekly",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0pQNXJVaXQwSTBYMG1nTEhSYmUyRHpyNGpNQTNfVGJMbEt5ZVhZeFg2YS1xdWcxS1dBRndma3k1cmlwbEJ6N1REOXltTG5raFVWY0kycFowbE5zV2RodGZsR20zWDJqa1dwa1ZqQ3cta2VyZkM0R01iWFZna3lFalF2ekRudHdBbjloZ1gxZw?oc=5",
+      "published": "Sat, 05 Dec 2026 18:35:00 GMT",
+      "source": "AI Weekly",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Visa CFO: Trust Is “the Unlock” for Agentic Commerce. The Stock Is Already Up 23% This Year - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMGw5MkVONGVXczlFM0VaX2hxdHpqNzh3MzFXMk9na1h5OTNtSXV6dkVObWZ2Q0tFMkJwdl8wVWJJQV9hb1JqVzl3YWplN3MwbTZRd0ZyQzRFVmE5VkoyeXctcC1ZcHA3SUNPUWs5d01TNkw2V1BGYjdidHBoS25Dbm1mOTZuQU1OOVF4NXBxWmJIdFlOVlhXSkdEZHlDZ2dIeUhwSHV3OFhwLWtSLVJWVDRB?oc=5",
+      "published": "Sat, 05 Dec 2026 17:13:03 GMT",
+      "source": "TIKR.com",
       "query": "agentic commerce"
     },
     {
-      "title": "X Usage Surges 40% as AI Buildout and Agentic Commerce Accelerate - news.lavx.hu",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVjVMVDhqVjhoeVZrek9KZi01WUJZa0QwSTAzcDlNN0tibE9YekhrRHNvcUJfdHhITUc4RWR6a2ktcE1jUXRORjhyQm5TYkcwelRMWlhGaFZBeUZHeWsyZXBxTU1ya0ZRZGZwekR3UTcwT1Zoa2h3cDAzdkZjajdaT2lNS19rN0hDS2o0TlhjTXF3SkpPdk54Rw?oc=5",
-      "published": "Sat, 05 Dec 2026 12:28:18 GMT",
-      "source": "news.lavx.hu",
-      "query": "agentic commerce"
+      "title": "AI Shopping Agents Claim To Find the Best Deals — Do They Actually Save Money? - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzRxM0hpMExBa3RTM2h1VVJWa0V6UDhZN3BRTWNlSmdxdmg2WW51WjZ5TFRKSkczU182Mjl4Unh0Q3l6VFR0UnBKbjcxN1dBUDJyZzlWVUZYbFVyMkFaNFgweGFXLWx2cEZCMGl1ckdhQ1ZOZEdhcGd3SzkzaE13OTJ3N0phSDE4UERLMWhUNA?oc=5",
+      "published": "Sat, 05 Dec 2026 17:00:43 GMT",
+      "source": "Yahoo",
+      "query": "AI shopping agent OR AI shopping agents"
+    },
+    {
+      "title": "iRemotech Surpasses 2.5 Million Daily API Requests After Launching Real iPhone Control for AI Agents - StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdlFnc1Iybjc3dllzd28zQnZMclRhMUJmRHFnOVhObjRXclU5S2lzUmc4UmJxVHZjenMtamVYMDY0UWVad3RxVFBYckVwU1pmWUx0SF84NnJNZFJxWFhxU1pCaDQ3RDd4dzJmdkVISFZJeXJ3WVdCUmtoakY4cWVXbTc5X2lsWVowUGU3MWl2dzZFRXl0SXlXallaTngtdWJ3WWxuc0dtLTNORnFUNlUtMlhNNVJIMzZHallYbFFMbW54d3R5TnlyYy0xUWJlVWFMRTBpeGN1Z3FBQ1g3NWVjZHBNM19uYXJpSEJuRXFIcEk?oc=5",
+      "published": "Sat, 05 Dec 2026 16:05:48 GMT",
+      "source": "StreetInsider",
+      "query": "Model Context Protocol"
     },
     {
       "title": "OpenLedger's HeyOpen Ties x402 Agent Payments to 100-Plus AI Models - BigGo Finance",
@@ -39,13 +95,6 @@
       "query": "AI shopping agent OR AI shopping agents"
     },
     {
-      "title": "Embracing the Agentic Commerce Growth Curve — Starting with Consumer World Model - Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWkpUV283MXgxY25sbmowY3NIZnM1blJiWFZUWWtJTFFsakhjMF9VdFdYMjdHcWRfQnUyMGl1dEV3STFyV0F2aGhJa0ZYRlpHS085WEYyWlZkMjl3ZUwxYVpnV21BenR5ZjJmeHFuY2F2V2hLTzAyRVBJa3hlZGxTczlHWXB4UVYybUNNUXl3aGFuUlFhNi05X2o0UDB5UTdKUTVqbmFlSFBHOWIyUU1KNWRUYXh5RHdlbk83cUl5ZDM1emU5ZjZka3VDdzVDUjB2cGw5N24yOFZKai01VkpycXVVNEI?oc=5",
-      "published": "Sat, 05 Dec 2026 04:22:23 GMT",
-      "source": "Superpower Daily",
-      "query": "agentic commerce"
-    },
-    {
       "title": "Data hall collateral - Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGc2YmRtSVRsaVVPcVQydWhjdENkUjVZbElZNW1yeTdRbUJpaEp2bFR6NzNEdUpoeC1IbFJ2TW5mZGlETXh1dEpIUUs3NXp2VkJ2RVhXVHRTd3NOSFM4cUd5ZW9SUVZzd0hDNE41Qlk3LU9Nd1lvN2E0MnRsYUt0T0w0SmJLQ25uQWFZ?oc=5",
       "published": "Sat, 05 Dec 2026 03:44:32 GMT",
@@ -53,21 +102,7 @@
       "query": "llms.txt"
     },
     {
-      "title": "How to access and use Elliptic’s Binance blocklist - NeoTeo",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMEtKZjVkRHQ0TW1aSXJ5WWlCOFRqdHN5cVNfQ1pHRExhWV9FejJHR2x3UmVkQUdaM3c4NUZwRTluYWJDMTNnSEhlNGliQVl0R0d0X0hwdkowODhvSnl5ZDIzNXRNcV8xSHEwUm5kZW9ybDQ4eW40ODY2UkE3Tnc5RA?oc=5",
-      "published": "Sat, 05 Dec 2026 02:47:24 GMT",
-      "source": "NeoTeo",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Fivetran CEO George Fraser Says Data Teams' New Job Is Feeding AI Context — and the Warehouse Already Has It - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55V2p3UlBYTFJIQjZjenFFR09EUDNna1pONkVWN3RZbTJ1MEVJQVJ3SWM5bEJvZWVrSnZnYi16blJUaXI4aFFJS3puaGZnamlUWlRNWm9JNXNfVEk?oc=5",
-      "published": "Sat, 05 Dec 2026 00:08:00 GMT",
-      "source": "BigGo Finance",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "llms.txt vs DMARC: 2026 Show HN Launch Audit - explainx.ai",
+      "title": "Show HN Launch Audit: 36% Ship llms.txt, Only 23% Enforce DMARC - explainx.ai",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ203N24wTjVqRUxfcERWVDAtUWpTYmxRMWlXRm16MERoVk5GdHBxaXJ0b1V0NHBfV0lIbF9yRDNOSjJxa3pNbnl0NW1welFkSUM4MHFOdDRheUxKZ0JYVVJ1RHVaRmxfMWZkQWplV2tDWk5VNmpYWkZ0aGdMR0xFa0g4OFk4bHpKVkdTYw?oc=5",
       "published": "Sat, 05 Dec 2026 00:00:00 GMT",
       "source": "explainx.ai",
@@ -95,13 +130,6 @@
       "query": "x402"
     },
     {
-      "title": "CyBeats SBOM Studio MCP connector: what it does - NeoTeo",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3RmJ1Q2p0WjNySlE2ckNZZjNUZ0d0bG1oRERROW5zVGRnT0NCX01yWjUwMm9CQ01sakIwNDZIU3FYZTJGSTE5RDlqQVh2TFBGUjN0Mm5tbHJrdzNWaGljU3F4THdkRTQydjhDNHo5VU85NXE3UWhDMQ?oc=5",
-      "published": "Fri, 04 Dec 2026 19:08:30 GMT",
-      "source": "NeoTeo",
-      "query": "Model Context Protocol"
-    },
-    {
       "title": "x402 lets AI agents pay for APIs on their own, within limits - Crypto Briefing",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrM0V1TUxsbVBnckFqWUZBSDJVVnR1ellScU0yYnBIR1ZiVGR4a2FWQXV3bkpTQkZsRFltVDZVZm4wdmtxUUp6NEtJbVljUFFQRFVHNWEzVkpBd3FQems1R3FoUlk5YWVhaVpNZg?oc=5",
       "published": "Fri, 04 Dec 2026 19:02:26 GMT",
@@ -109,11 +137,11 @@
       "query": "x402"
     },
     {
-      "title": "AI agents read only the top of long llms.txt files, Ora and Mintlify find - RuntimeWire",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0VkTnV5eU9lOTlLVzJnTXZqaFQzeHU1NzJlcThuTWc0cDFRWTlQRFNlRkw3ekR3XzFydU5UQ3dBMXFDMTl5Z0l5UGNXcVkxTlh3ZGh3OEJoT0ZTcVRHYUs3dkVWMlV6ZjNXakUyRGl6YVM0M0lzTHBGYVozaWdqbXhzYVVvanB5WDFaSy0yNGNNSURzVFRhdmZZNVE2X012djR2eHlFWQ?oc=5",
-      "published": "Fri, 04 Dec 2026 18:10:13 GMT",
-      "source": "RuntimeWire",
-      "query": "llms.txt"
+      "title": "2026.49: Agent Questions - Stratechery by Ben Thompson",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43alZLZTdaS1pGMkhjWVRxN1pyaVZVOUpBeTFOdUZyd3QwS3NWUEZOa195em1NZ19Vazlpb1hrNVJONEZZTzJsNkE4dHdGel9MQk5JYVpZa1k?oc=5",
+      "published": "Fri, 04 Dec 2026 18:02:07 GMT",
+      "source": "Stratechery by Ben Thompson",
+      "query": "agentic commerce"
     },
     {
       "title": "Shopify’s BFCM 2026: Agentic Commerce Crosses the Revenue Threshold - The Futurum Group",
@@ -123,34 +151,6 @@
       "query": "agentic commerce"
     },
     {
-      "title": "Zocks Launches MCP Server On Salesforce AgentExchange For Financial Services AI Agents - Pulse 2.0",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZm4xcXVZM2s0X2NUcTJWcGtCSUxtcXlVVmdkR2FPRG0zNUtsb3VWdUhGZGFkcXhwdVU2SDRRbTEyaDRtNkgtSGpURXRtODhyNU04dTM0QnNLZGZpVmwxZlBXTG9iMkRlZ3VUX1g1c1lwaElUbm9ZTFEyaGU5RURjTlA0Qm90VmtMQU1qNEF1Z3BEVFhodC1mOGM3QWQ1dGFwUmRnc1hMcTNVUQ?oc=5",
-      "published": "Fri, 04 Dec 2026 13:58:17 GMT",
-      "source": "Pulse 2.0",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Kaseya connects AI agents to the tools MSPs use every day - ChannelE2E",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTG1ZaGE1dGVDS3BSMlJSa0o4M0lSNUpnWnNUTEwxbWtzY3hZWTctMzN3VVNEdkRRQVU4RmlGRnlRQ2J5emI2RlNGU3l1Y0VsNXF2emI5dlBjVDA3dHJyRWtER2hpeWRFeXdSUi1ycndFQ1ZRQmw4OGxYeWstMjJQZXZHV29hMHhlaE9PVmhYRTkyeWM?oc=5",
-      "published": "Fri, 04 Dec 2026 13:00:00 GMT",
-      "source": "ChannelE2E",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "AI Shopping Agents Claim To Find the Best Deals — Do They Actually Save Money? - MoneyLion",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDhBbzhiRENnRzlvZjNnN3hzVUE0TGZMeXd4bmZFRHhrYldXYnVrVTVyOEcxZFVwakJfbFhMSnZzZURtV1hCM0VRTjJsZ290WGF3QzQ5b25Nb3RyMjFUaW9LWUNxZFpnaHZpRmRaZDNxU3p2ZjJHRjlWTDN6YURKc2dtVGc?oc=5",
-      "published": "Fri, 04 Dec 2026 12:26:27 GMT",
-      "source": "MoneyLion",
-      "query": "AI shopping agent OR AI shopping agents"
-    },
-    {
-      "title": "AI Shopping Agents Promise Savings but Raise Privacy and Trust Concerns - cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMaDJ6UW5wcGhicDBPU08wWm5mMGRFZk4wX1RyUEdjbFRHY1ZfeHdiWEwzc0NxTWE5dkZsd2dVRmItUE4zQ1pBZnphNm9xb0hsS3lzM0hOMGtvWjktZmVab1VZR2UyUQ?oc=5",
-      "published": "Fri, 04 Dec 2026 11:38:00 GMT",
-      "source": "cwibc.co.id",
-      "query": "AI shopping agent OR AI shopping agents"
-    },
-    {
       "title": "AI Shopping Agents Took Black Friday by Storm but Few Shoppers Let Them Buy Anything - Yahoo Finance Singapore",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbVdWN2d5eXJRUUVlcmdkWHZuZmN5cDlTUTUwSzB1OUQ1QUY5YlBzU3dwWEdybWp0NFNDX3BEbm90QW41dVlUOU4zd3J4bFg2alA3MjItZGFmRjN3S1dzLU9BdEdQdl9JblNjek11ZVRndFFocG0yWlEtTWw2ZksxUEJLNUQ?oc=5",
       "published": "Fri, 04 Dec 2026 11:22:01 GMT",
@@ -158,18 +158,18 @@
       "query": "AI shopping agent OR AI shopping agents"
     },
     {
-      "title": "Pliant links spend data to Claude and ChatGPT via MCP - The Paypers",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDl3YTlWbEhkOHRpX2FydUpPTE9jRXlrY1lHMzh5b0lKdVl5Tkk4OUVlRFF2YkRlVDVtNUNwSGVoRWRWYzhXQ0R2X1piRm9OWlRVUDVIWG5GOEZ1MWpFRDlkRnBiaVB5czZnOTV5MVBGNG0wQWcwTjBtS0NxNVpPQkhFT05qWGtITFRwRWZ5QnVaS3hFancxVTdDWXRFdw?oc=5",
-      "published": "Fri, 04 Dec 2026 08:49:16 GMT",
-      "source": "The Paypers",
-      "query": "Model Context Protocol"
-    },
-    {
       "title": "Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client - SitePoint",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUxBbWw0bXNNM3JkVUltRW9BbGVYRUUxMWlkdHg3aC1rN2I2ckhGTHFOTEdFY0lPSHZRQ28zeFRvbno2OUhYZVRJREdLT3cyRTB4bXFBN3Y4UUV2eWJiVnV3M0lVQnNDb3FWRE5aYm5sZUFZS3FvZUhjTk5qVlU2cVFNVHBwc2tDTDRCMFpmT1QzOE1oMVdjLUE1S041QTM2b09sSktITlZGVGkySGVkck1vMzJaUkU?oc=5",
       "published": "Fri, 04 Dec 2026 08:00:11 GMT",
       "source": "SitePoint",
       "query": "Model Context Protocol"
+    },
+    {
+      "title": "HeyOpen adds x402 payments to its AI agent API - Cryptonews.net",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UOXZwTlo2S1U0NlprdmxrcFlidDV1X3JKTzh4MllfZ05FQUdxQTk5UTVIRXhqMDNJSlVFN3I5ZmNUai1MZTlkejNTcnlscjFWalhPTklWVQ?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "source": "Cryptonews.net",
+      "query": "x402"
     },
     {
       "title": "BMW Launches ChatGPT Shopping Plug-in - MediaPost",
