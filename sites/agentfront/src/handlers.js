@@ -1,19 +1,19 @@
 // AgentFront API handlers, shared between the dedicated agentfront Worker
 // and the unified flagship Worker (which mounts them under /store/api/*).
 
-export async function handleWaitlist(request, env) {
+export async function handleWaitlist(request, _env) {
   try {
     const body = await request.json();
     const email = String(body.email || "").trim().toLowerCase();
-    const role = String(body.role || "").slice(0, 100);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
       return json({ ok: false, error: "Invalid email address." }, 400);
     }
-    await env.SUBSCRIBERS.put(
-      `signup:agentfront:${email}`,
-      JSON.stringify({ email, role, source: "agentfront", at: new Date().toISOString() })
-    );
-    return json({ ok: true });
+    return json({
+      ok: false,
+      deprecated: true,
+      movedTo: "https://siteready.agiscorecard.com",
+      message: "Waitlist registration has moved to SiteReady AI (https://siteready.agiscorecard.com).",
+    }, 410);
   } catch {
     return json({ ok: false, error: "Bad request." }, 400);
   }

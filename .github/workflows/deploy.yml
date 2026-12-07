@@ -47,7 +47,7 @@ jobs:
     needs: deploy
     runs-on: ubuntu-latest
     steps:
-      - name: Verify all three sites are live
+      - name: Verify all sites are live (agentready 301-consolidated to SiteReady AI)
         run: |
           set -e
           # Custom-domain DNS may take a couple of minutes right after first attach — retry.
@@ -56,10 +56,19 @@ jobs:
             ok=""
             for attempt in $(seq 1 12); do
               code=$(curl -s -o /dev/null -w "%{http_code}" "$url/" || true)
+              loc=$(curl -s -o /dev/null -w "%{redirect_url}" "$url/" || true)
               llms=$(curl -s -o /dev/null -w "%{http_code}" "$url/llms.txt" || true)
               smap=$(curl -s -o /dev/null -w "%{http_code}" "$url/sitemap.xml" || true)
-              echo "$site attempt $attempt: / -> $code, /llms.txt -> $llms, /sitemap.xml -> $smap"
-              if [ "$code" = "200" ] && [ "$llms" = "200" ] && [ "$smap" = "200" ]; then ok=1; break; fi
+              echo "$site attempt $attempt: / -> $code ($loc), /llms.txt -> $llms, /sitemap.xml -> $smap"
+              if [ "$site" = "agentready" ]; then
+                case "$loc" in
+                  https://siteready.agiscorecard.com/*)
+                    if [ "$code" = "301" ] && [ "$llms" = "200" ] && [ "$smap" = "200" ]; then ok=1; break; fi
+                    ;;
+                esac
+              else
+                if [ "$code" = "200" ] && [ "$llms" = "200" ] && [ "$smap" = "200" ]; then ok=1; break; fi
+              fi
               sleep 20
             done
             [ -n "$ok" ] || { echo "::error::$site is not healthy after retries"; exit 1; }
@@ -73,7 +82,7 @@ jobs:
           code=$(curl -s -o /dev/null -w "%{http_code}" "https://x402.agiscorecard.com/api/scan?url=https://example.com")
           [ "$code" = "402" ] || { echo "::error::expected 402 challenge from unpaid /api/scan, got $code"; exit 1; }
 
-      - name: Verify key content pages resolve (extensionless routing)
+      - name: Verify key content pages resolve and agentready HTML routes 301 to SiteReady AI
         run: |
           set -e
           for url in \
@@ -86,15 +95,9 @@ jobs:
             "https://tools.agiscorecard.com/a2a-agent-card-generator" \
             "https://tools.agiscorecard.com/json-ld-rich-results-checker" \
             "https://tools.agiscorecard.com/well-known-checker" \
-            "https://agentready.agiscorecard.com/pricing" \
-            "https://agentready.agiscorecard.com/ai-shopper" \
-            "https://agentready.agiscorecard.com/ai-or-human" \
             "https://selltoagents.agiscorecard.com/brand-battle" \
             "https://selltoagents.agiscorecard.com/brandle" \
             "https://selltoagents.agiscorecard.com/trending" \
-            "https://agentready.agiscorecard.com/status" \
-            "https://agentready.agiscorecard.com/get-verified" \
-            "https://agentready.agiscorecard.com/verified" \
             "https://glossary.agiscorecard.com/ai-agent" \
             "https://glossary.agiscorecard.com/prompt-injection" \
             "https://glossary.agiscorecard.com/mcp-tool"; do
@@ -106,6 +109,27 @@ jobs:
               echo "$url -> $code (attempt $attempt, retrying)"; sleep 10
             done
             [ -n "$ok" ] || { echo "::error::$url did not return 200 after retries"; exit 1; }
+          done
+          for url in \
+            "https://agentready.agiscorecard.com/" \
+            "https://agentready.agiscorecard.com/pricing" \
+            "https://agentready.agiscorecard.com/ai-shopper" \
+            "https://agentready.agiscorecard.com/ai-or-human" \
+            "https://agentready.agiscorecard.com/status" \
+            "https://agentready.agiscorecard.com/get-verified" \
+            "https://agentready.agiscorecard.com/verified"; do
+            ok=""
+            for attempt in $(seq 1 6); do
+              code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "$url" || true)
+              loc=$(curl -s -o /dev/null -w "%{redirect_url}" --max-time 30 "$url" || true)
+              case "$loc" in
+                https://siteready.agiscorecard.com/*)
+                  if [ "$code" = "301" ]; then ok=1; echo "$url -> 301 $loc (attempt $attempt)"; break; fi
+                  ;;
+              esac
+              echo "$url -> $code ($loc) (attempt $attempt, retrying)"; sleep 10
+            done
+            [ -n "$ok" ] || { echo "::error::$url did not 301 to SiteReady AI after retries"; exit 1; }
           done
       - name: Verify monitor endpoint is wired (validation, no side effects)
         run: |

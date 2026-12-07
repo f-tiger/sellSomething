@@ -973,7 +973,7 @@ function normalizeTarget(raw) {
   return { href: u.href };
 }
 
-async function handleSubscribe(request, env) {
+async function handleSubscribe(request, _env) {
   if (request.method !== "POST") return json({ error: "POST only" }, 405);
   let email = "";
   try {
@@ -981,10 +981,12 @@ async function handleSubscribe(request, env) {
     email = String(body.email || "").trim().toLowerCase();
   } catch { return json({ error: "Invalid JSON body" }, 400); }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: "Invalid email" }, 400);
-  if (env.SUBSCRIBERS) {
-    await env.SUBSCRIBERS.put("mcppulse:" + email, JSON.stringify({ email, at: new Date().toISOString() }));
-  }
-  return json({ ok: true });
+  return json({
+    ok: false,
+    deprecated: true,
+    movedTo: "https://siteready.agiscorecard.com",
+    message: "Pro monitoring has consolidated into SiteReady AI (https://siteready.agiscorecard.com).",
+  }, 410);
 }
 
 function json(data, status = 200) {

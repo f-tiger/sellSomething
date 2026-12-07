@@ -19,9 +19,59 @@ const AI_CRAWLERS = [
   { agent: "Google-Extended", channel: "Gemini / Google AI Mode grounding" },
 ];
 
+const SITEREADY_URL = "https://siteready.agiscorecard.com/";
+const CONSOLIDATED_HTML_PATHS = new Set([
+  "/",
+  "/index.html",
+  "/pricing",
+  "/pricing.html",
+  "/ai-shopper",
+  "/ai-shopper.html",
+  "/ai-or-human",
+  "/ai-or-human.html",
+  "/status",
+  "/status.html",
+  "/get-verified",
+  "/get-verified.html",
+  "/verified",
+  "/verified.html",
+]);
+
+function consolidatedRedirect(url) {
+  const normPath = url.pathname.length > 1 && url.pathname.endsWith("/")
+    ? url.pathname.slice(0, -1)
+    : url.pathname;
+  if (!CONSOLIDATED_HTML_PATHS.has(normPath)) return null;
+  const dest = new URL(SITEREADY_URL);
+  const targetUrl = url.searchParams.get("url");
+  if (targetUrl && targetUrl.trim()) {
+    dest.searchParams.set("url", targetUrl.trim());
+  }
+  dest.searchParams.set("utm_source", "agentready");
+  dest.searchParams.set("utm_medium", "301_consolidation");
+  return new Response(null, {
+    status: 301,
+    headers: {
+      Location: dest.toString(),
+      "Cache-Control": "public, max-age=3600",
+    },
+  });
+}
+
+function migratedGoneResponse() {
+  return json({
+    ok: false,
+    deprecated: true,
+    movedTo: "https://siteready.agiscorecard.com",
+    message: "AgentReady has upgraded and consolidated into SiteReady AI (https://siteready.agiscorecard.com).",
+  }, 410);
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const redirect = consolidatedRedirect(url);
+    if (redirect) return redirect;
     if (url.pathname === "/api/scan") return handleScan(request);
     if (url.pathname === "/api/subscribe") return handleSubscribe(request, env);
     if (url.pathname === "/api/monitor") return handleMonitor(request, env);
@@ -40,9 +90,9 @@ export default {
     return env.ASSETS.fetch(request);
   },
 
-  // Cron Trigger: re-scan monitors (alert on regressions) + re-verify badges.
-  async scheduled(event, env, ctx) {
-    ctx.waitUntil((async () => { await runScheduledMonitors(env); await reverifyBadges(env); })());
+  // Cron Trigger disabled (0 KV reads/writes) — consolidated into SiteReady AI.
+  async scheduled(_event, _env, _ctx) {
+    return;
   },
 };
 
@@ -473,23 +523,17 @@ function summarize(score) {
 
 /* ---------------- subscribe ---------------- */
 
-async function handleSubscribe(request, env) {
+async function handleSubscribe(request, _env) {
   if (request.method !== "POST") return json({ error: "POST only" }, 405);
   let email = "";
-  let intent = "waitlist";
   try {
     const body = await request.json();
     email = String(body.email || "").trim().toLowerCase();
-    if (body.intent === "preorder") intent = "preorder";
   } catch {
     return json({ error: "Invalid JSON body" }, 400);
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: "Invalid email" }, 400);
-  if (env.SUBSCRIBERS) {
-    // Keyed by intent so pre-order demand (willingness to pay) is countable separately.
-    await env.SUBSCRIBERS.put(intent + ":" + email, JSON.stringify({ email, intent, at: new Date().toISOString() }));
-  }
-  return json({ ok: true });
+  return migratedGoneResponse();
 }
 
 /* ---------------- monitoring (subscription engine) ---------------- */
@@ -521,7 +565,7 @@ function compactChecks(checks) {
   return checks.map((c) => ({ id: c.id, t: c.title, e: c.earned, p: c.possible }));
 }
 
-async function handleMonitor(request, env) {
+async function handleMonitor(request, _env) {
   if (request.method !== "POST") return json({ error: "POST only" }, 405);
   let email = "", rawUrl = "";
   try {
@@ -532,37 +576,9 @@ async function handleMonitor(request, env) {
     return json({ error: "Invalid JSON body" }, 400);
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: "Invalid email" }, 400);
-
-  const report = await buildScanReport(rawUrl);
-  if (report.error) return json({ error: report.error }, report.status || 400);
-
-  const now = new Date().toISOString();
-  const plan = "free";
-  const id = monitorId(email, report.url);
-  // Preserve token + history if this monitor already exists (re-submit).
-  let token, history = [];
-  if (env.SUBSCRIBERS) {
-    try {
-      const prev = JSON.parse(await env.SUBSCRIBERS.get(MONITOR_PREFIX + id));
-      if (prev) { token = prev.token; history = Array.isArray(prev.history) ? prev.history : []; }
-    } catch { /* new monitor */ }
-  }
-  if (!token) token = randToken();
-  history = [...history, { at: now, score: report.score, grade: report.grade }].slice(-MAX_HISTORY);
-  const record = {
-    id, url: report.url, email, plan, token,
-    freq: PLAN_FREQ[plan],
-    createdAt: now,
-    lastRun: now,
-    baseline: { score: report.score, grade: report.grade, checks: compactChecks(report.checks) },
-    history,
-  };
-  if (env.SUBSCRIBERS) {
-    await env.SUBSCRIBERS.put(MONITOR_PREFIX + record.id, JSON.stringify(record));
-    await env.SUBSCRIBERS.put("monitorlead:" + email, JSON.stringify({ email, at: now }));
-  }
-  const statusUrl = `https://agentready.agiscorecard.com/status?id=${record.id}&t=${token}`;
-  return json({ ok: true, url: report.url, score: report.score, grade: report.grade, summary: report.summary, statusUrl });
+  const target = normalizeTarget(rawUrl);
+  if (target.error) return json({ error: target.error }, 400);
+  return migratedGoneResponse();
 }
 
 // Token-gated read-only status for a monitor (shareable). No email/PII exposed.
@@ -591,14 +607,11 @@ async function handleMonitorStatus(request, env) {
   });
 }
 
-// External-scheduler entrypoint for the monitor sweep (used when Cloudflare Cron
-// isn't available on the plan). Guarded by CRON_SECRET when that secret is set.
+// External-scheduler entrypoint disabled (zero KV reads/writes) — consolidated into SiteReady AI.
 async function handleCronRun(request, env) {
   const key = new URL(request.url).searchParams.get("key") || request.headers.get("x-cron-key");
   if (env.CRON_SECRET && key !== env.CRON_SECRET) return json({ error: "Unauthorized" }, 401);
-  const ran = await runScheduledMonitors(env);
-  const reverified = await reverifyBadges(env);
-  return json({ ok: true, scanned: ran, reverified });
+  return json({ ok: true, scanned: 0, reverified: 0, deprecated: true, movedTo: "https://siteready.agiscorecard.com" });
 }
 
 async function runScheduledMonitors(env) {
@@ -1102,37 +1115,15 @@ const VERIFY_THRESHOLD = 75;          // score needed to be eligible
 const VERIFY_REVERIFY_MS = 7 * 86400e3; // weekly re-check
 const MAX_VERIFY_PER_CRON = 200;
 
-async function handleVerify(request, env) {
+async function handleVerify(request, _env) {
   if (request.method !== "POST") return json({ error: "POST only" }, 405);
   let email = "", rawUrl = "";
   try { const b = await request.json(); email = String(b.email || "").trim().toLowerCase(); rawUrl = String(b.url || "").trim(); }
   catch { return json({ error: "Invalid JSON body" }, 400); }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: "Invalid email" }, 400);
-
-  const report = await buildScanReport(rawUrl);
-  if (report.error) return json({ error: report.error }, report.status || 400);
-
-  const eligible = report.score >= VERIFY_THRESHOLD;
-  const id = monitorId(email, report.url);
-  const now = new Date().toISOString();
-  let token, paid = false;
-  if (env.SUBSCRIBERS) {
-    try { const prev = JSON.parse(await env.SUBSCRIBERS.get(VERIFY_PREFIX + id)); if (prev) { token = prev.token; paid = !!prev.paid; } } catch { /* new */ }
-  }
-  if (!token) token = randToken();
-  const record = { id, url: report.url, email, token, paid,
-    score: report.score, grade: report.grade, active: eligible,
-    createdAt: now, lastVerified: now };
-  if (env.SUBSCRIBERS) await env.SUBSCRIBERS.put(VERIFY_PREFIX + id, JSON.stringify(record));
-
-  const failing = eligible ? [] : report.checks.filter((c) => c.earned === 0).map((c) => c.title);
-  return json({
-    ok: true, eligible, score: report.score, grade: report.grade, threshold: VERIFY_THRESHOLD,
-    id, token, paid,
-    badgeUrl: `https://agentready.agiscorecard.com/badge/${id}.svg`,
-    verifyUrl: `https://agentready.agiscorecard.com/verified?id=${id}`,
-    topFixes: failing.slice(0, 5),
-  });
+  const target = normalizeTarget(rawUrl);
+  if (target.error) return json({ error: target.error }, 400);
+  return migratedGoneResponse();
 }
 
 // Public verification status — no email/token exposed.
@@ -1220,23 +1211,23 @@ async function setBadgePaidForEmail(env, email) {
   return n;
 }
 
-async function handleStats(env) {
-  // Aggregate counts only — no emails or PII are ever exposed.
-  const counts = { waitlist: 0, preorder: 0, legacy: 0, monitors: 0 };
-  if (env.SUBSCRIBERS) {
-    const buckets = { "waitlist:": "waitlist", "preorder:": "preorder", "sub:": "legacy", [MONITOR_PREFIX]: "monitors" };
-    for (const prefix of Object.keys(buckets)) {
-      let cursor;
-      let n = 0;
-      do {
-        const page = await env.SUBSCRIBERS.list({ prefix, cursor, limit: 1000 });
-        n += page.keys.length;
-        cursor = page.list_complete ? undefined : page.cursor;
-      } while (cursor);
-      counts[buckets[prefix]] = n;
-    }
-  }
-  return json(counts);
+async function handleStats(_env) {
+  return new Response(JSON.stringify({
+    ok: true,
+    deprecated: true,
+    movedTo: "https://siteready.agiscorecard.com",
+    waitlist: 0,
+    preorder: 0,
+    legacy: 0,
+    monitors: 0,
+  }), {
+    status: 200,
+    headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "public, max-age=3600",
+    },
+  });
 }
 
 function json(data, status = 200) {

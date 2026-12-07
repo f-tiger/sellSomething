@@ -11,8 +11,6 @@ name: AgentReady monitor sweep
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 8 * * *" # daily 08:00 UTC
 
 jobs:
   sweep:
