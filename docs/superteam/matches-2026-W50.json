@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-12-07T10:57:47.054Z",
+  "source": "public listings API (no SUPERTEAM_API_KEY set)",
+  "config": {
+    "minUsd": 100,
+    "minDaysToDeadline": 3,
+    "scoreThreshold": 6
+  },
+  "totalLive": 5,
+  "matches": []
+}
