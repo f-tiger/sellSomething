@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30",
-  "brandCount": 112,
+  "updatedAt": "2026-12-07",
+  "brandCount": 113,
   "candidateCount": 137,
   "averageScore": 75,
   "categories": [
@@ -12,7 +12,7 @@
     {
       "category": "Beauty",
       "count": 17,
-      "averageScore": 76
+      "averageScore": 77
     },
     {
       "category": "Home",
@@ -20,14 +20,14 @@
       "averageScore": 76
     },
     {
+      "category": "Outdoor",
+      "count": 13,
+      "averageScore": 71
+    },
+    {
       "category": "Food & Beverage",
       "count": 13,
       "averageScore": 76
-    },
-    {
-      "category": "Outdoor",
-      "count": 12,
-      "averageScore": 73
     },
     {
       "category": "Jewelry",
@@ -131,8 +131,8 @@
       ]
     },
     {
-      "name": "True Classic",
-      "domain": "trueclassictees.com",
+      "name": "Marine Layer",
+      "domain": "marinelayer.com",
       "category": "Apparel",
       "score": 84,
       "grade": "B",
@@ -141,8 +141,8 @@
       ]
     },
     {
-      "name": "Marine Layer",
-      "domain": "marinelayer.com",
+      "name": "True Classic",
+      "domain": "trueclassictees.com",
       "category": "Apparel",
       "score": 84,
       "grade": "B",
@@ -161,8 +161,8 @@
       ]
     },
     {
-      "name": "Rothy's",
-      "domain": "rothys.com",
+      "name": "Tecovas",
+      "domain": "tecovas.com",
       "category": "Footwear",
       "score": 84,
       "grade": "B",
@@ -171,8 +171,8 @@
       ]
     },
     {
-      "name": "Tecovas",
-      "domain": "tecovas.com",
+      "name": "Rothy's",
+      "domain": "rothys.com",
       "category": "Footwear",
       "score": 84,
       "grade": "B",
@@ -184,6 +184,16 @@
       "name": "Thursday Boots",
       "domain": "thursdayboots.com",
       "category": "Footwear",
+      "score": 84,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
+      "name": "Jones Road",
+      "domain": "jonesroadbeauty.com",
+      "category": "Beauty",
       "score": 84,
       "grade": "B",
       "failing": [
@@ -221,16 +231,6 @@
       ]
     },
     {
-      "name": "Jones Road",
-      "domain": "jonesroadbeauty.com",
-      "category": "Beauty",
-      "score": 84,
-      "grade": "B",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Kosas",
       "domain": "kosas.com",
       "category": "Beauty",
@@ -251,8 +251,8 @@
       ]
     },
     {
-      "name": "Olaplex",
-      "domain": "olaplex.com",
+      "name": "Dollar Shave Club",
+      "domain": "dollarshaveclub.com",
       "category": "Beauty",
       "score": 84,
       "grade": "B",
@@ -261,8 +261,8 @@
       ]
     },
     {
-      "name": "Dollar Shave Club",
-      "domain": "dollarshaveclub.com",
+      "name": "Olaplex",
+      "domain": "olaplex.com",
       "category": "Beauty",
       "score": 84,
       "grade": "B",
@@ -281,8 +281,8 @@
       ]
     },
     {
-      "name": "Our Place",
-      "domain": "fromourplace.com",
+      "name": "HexClad",
+      "domain": "hexclad.com",
       "category": "Home",
       "score": 84,
       "grade": "B",
@@ -291,8 +291,8 @@
       ]
     },
     {
-      "name": "HexClad",
-      "domain": "hexclad.com",
+      "name": "Our Place",
+      "domain": "fromourplace.com",
       "category": "Home",
       "score": 84,
       "grade": "B",
@@ -351,8 +351,8 @@
       ]
     },
     {
-      "name": "BioLite",
-      "domain": "bioliteenergy.com",
+      "name": "Rumpl",
+      "domain": "rumpl.com",
       "category": "Outdoor",
       "score": 84,
       "grade": "B",
@@ -361,8 +361,8 @@
       ]
     },
     {
-      "name": "Rumpl",
-      "domain": "rumpl.com",
+      "name": "BioLite",
+      "domain": "bioliteenergy.com",
       "category": "Outdoor",
       "score": 84,
       "grade": "B",
@@ -381,8 +381,8 @@
       ]
     },
     {
-      "name": "Graza",
-      "domain": "graza.co",
+      "name": "Fly By Jing",
+      "domain": "flybyjing.com",
       "category": "Food & Beverage",
       "score": 84,
       "grade": "B",
@@ -401,18 +401,8 @@
       ]
     },
     {
-      "name": "Fly By Jing",
-      "domain": "flybyjing.com",
-      "category": "Food & Beverage",
-      "score": 84,
-      "grade": "B",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
-      "name": "Athletic Brewing",
-      "domain": "athleticbrewing.com",
+      "name": "Graza",
+      "domain": "graza.co",
       "category": "Food & Beverage",
       "score": 84,
       "grade": "B",
@@ -433,6 +423,16 @@
     {
       "name": "Daily Harvest",
       "domain": "dailyharvest.com",
+      "category": "Food & Beverage",
+      "score": 84,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
+      "name": "Athletic Brewing",
+      "domain": "athleticbrewing.com",
       "category": "Food & Beverage",
       "score": 84,
       "grade": "B",
@@ -481,9 +481,9 @@
       ]
     },
     {
-      "name": "Pura Vida",
-      "domain": "puravidabracelets.com",
-      "category": "Jewelry",
+      "name": "Tonal",
+      "domain": "tonal.com",
+      "category": "Fitness",
       "score": 84,
       "grade": "B",
       "failing": [
@@ -491,9 +491,9 @@
       ]
     },
     {
-      "name": "Tonal",
-      "domain": "tonal.com",
-      "category": "Fitness",
+      "name": "Pura Vida",
+      "domain": "puravidabracelets.com",
+      "category": "Jewelry",
       "score": 84,
       "grade": "B",
       "failing": [
@@ -521,6 +521,16 @@
       ]
     },
     {
+      "name": "Quince",
+      "domain": "quince.com",
+      "category": "Apparel",
+      "score": 80,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
       "name": "Vuori",
       "domain": "vuoriclothing.com",
       "category": "Apparel",
@@ -531,9 +541,9 @@
       ]
     },
     {
-      "name": "Quince",
-      "domain": "quince.com",
-      "category": "Apparel",
+      "name": "On Running",
+      "domain": "on.com",
+      "category": "Footwear",
       "score": 80,
       "grade": "B",
       "failing": [
@@ -551,9 +561,9 @@
       ]
     },
     {
-      "name": "On Running",
-      "domain": "on.com",
-      "category": "Footwear",
+      "name": "Prose",
+      "domain": "prose.com",
+      "category": "Beauty",
       "score": 80,
       "grade": "B",
       "failing": [
@@ -591,9 +601,9 @@
       ]
     },
     {
-      "name": "Nomad Goods",
-      "domain": "nomadgoods.com",
-      "category": "Electronics",
+      "name": "The Farmer's Dog",
+      "domain": "thefarmersdog.com",
+      "category": "Pets",
       "score": 80,
       "grade": "B",
       "failing": [
@@ -601,9 +611,9 @@
       ]
     },
     {
-      "name": "The Farmer's Dog",
-      "domain": "thefarmersdog.com",
-      "category": "Pets",
+      "name": "Nomad Goods",
+      "domain": "nomadgoods.com",
+      "category": "Electronics",
       "score": 80,
       "grade": "B",
       "failing": [
@@ -755,9 +765,9 @@
       ]
     },
     {
-      "name": "Ruggable",
-      "domain": "ruggable.com",
-      "category": "Home",
+      "name": "Harry's",
+      "domain": "harrys.com",
+      "category": "Beauty",
       "score": 72,
       "grade": "C",
       "failing": [
@@ -765,9 +775,9 @@
       ]
     },
     {
-      "name": "Harry's",
-      "domain": "harrys.com",
-      "category": "Beauty",
+      "name": "Ruggable",
+      "domain": "ruggable.com",
+      "category": "Home",
       "score": 72,
       "grade": "C",
       "failing": [
@@ -899,16 +909,6 @@
       ]
     },
     {
-      "name": "Prose",
-      "domain": "prose.com",
-      "category": "Beauty",
-      "score": 69,
-      "grade": "C",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Brooklinen",
       "domain": "brooklinen.com",
       "category": "Home",
@@ -1030,9 +1030,9 @@
       ]
     },
     {
-      "name": "Nothing",
-      "domain": "nothing.tech",
-      "category": "Electronics",
+      "name": "Sundays for Dogs",
+      "domain": "sundaysfordogs.com",
+      "category": "Pets",
       "score": 66,
       "grade": "C",
       "failing": [
@@ -1041,9 +1041,9 @@
       ]
     },
     {
-      "name": "Sundays for Dogs",
-      "domain": "sundaysfordogs.com",
-      "category": "Pets",
+      "name": "Nothing",
+      "domain": "nothing.tech",
+      "category": "Electronics",
       "score": 66,
       "grade": "C",
       "failing": [
@@ -1090,6 +1090,17 @@
       "name": "Eight Sleep",
       "domain": "eightsleep.com",
       "category": "Home",
+      "score": 57,
+      "grade": "C",
+      "failing": [
+        "JSON-LD present",
+        "Product / Offer schema"
+      ]
+    },
+    {
+      "name": "Yeti",
+      "domain": "yeti.com",
+      "category": "Outdoor",
       "score": 57,
       "grade": "C",
       "failing": [
