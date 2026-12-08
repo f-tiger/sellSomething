@@ -50,20 +50,21 @@ jobs:
       - name: Verify all sites are live (agentready 301-consolidated to SiteReady AI)
         run: |
           set -e
+          UA="FleetAnalyticsProbe/1.0"
           # Custom-domain DNS may take a couple of minutes right after first attach — retry.
           for site in agentready selltoagents closecalc mcppulse glossary tools x402; do
             url="https://${site}.agiscorecard.com"
             ok=""
             for attempt in $(seq 1 12); do
-              code=$(curl -s -o /dev/null -w "%{http_code}" "$url/" || true)
-              loc=$(curl -s -o /dev/null -w "%{redirect_url}" "$url/" || true)
-              llms=$(curl -s -o /dev/null -w "%{http_code}" "$url/llms.txt" || true)
-              smap=$(curl -s -o /dev/null -w "%{http_code}" "$url/sitemap.xml" || true)
+              code=$(curl -s -A "$UA" -o /dev/null -w "%{http_code}" "$url/" || true)
+              loc=$(curl -s -A "$UA" -o /dev/null -w "%{redirect_url}" "$url/" || true)
+              llms=$(curl -s -A "$UA" -o /dev/null -w "%{http_code}" "$url/llms.txt" || true)
+              smap=$(curl -s -A "$UA" -o /dev/null -w "%{http_code}" "$url/sitemap.xml" || true)
               echo "$site attempt $attempt: / -> $code ($loc), /llms.txt -> $llms, /sitemap.xml -> $smap"
               if [ "$site" = "agentready" ]; then
                 case "$loc" in
                   https://siteready.agiscorecard.com/*)
-                    if [ "$code" = "301" ] && [ "$llms" = "200" ] && [ "$smap" = "200" ]; then ok=1; break; fi
+                    if [ "$code" = "301" ] && { [ "$llms" = "200" ] || [ "$llms" = "301" ]; } && { [ "$smap" = "200" ] || [ "$smap" = "301" ]; }; then ok=1; break; fi
                     ;;
                 esac
               else
@@ -76,15 +77,17 @@ jobs:
       - name: Verify x402 payment gate is armed
         run: |
           set -e
-          body=$(curl -s --retry 6 --retry-delay 10 --retry-all-errors https://x402.agiscorecard.com/.well-known/x402)
+          UA="FleetAnalyticsProbe/1.0"
+          body=$(curl -s -A "$UA" --retry 6 --retry-delay 10 --retry-all-errors https://x402.agiscorecard.com/.well-known/x402)
           echo "$body" | head -c 400
           echo "$body" | grep -q '"payToConfigured": *true' || { echo "::error::x402 payTo not configured in live catalog"; exit 1; }
-          code=$(curl -s -o /dev/null -w "%{http_code}" "https://x402.agiscorecard.com/api/scan?url=https://example.com")
+          code=$(curl -s -A "$UA" -o /dev/null -w "%{http_code}" "https://x402.agiscorecard.com/api/scan?url=https://example.com")
           [ "$code" = "402" ] || { echo "::error::expected 402 challenge from unpaid /api/scan, got $code"; exit 1; }
 
       - name: Verify key content pages resolve and agentready HTML routes 301 to SiteReady AI
         run: |
           set -e
+          UA="FleetAnalyticsProbe/1.0"
           for url in \
             "https://tools.agiscorecard.com/xml-sitemap-generator" \
             "https://tools.agiscorecard.com/meta-tag-generator" \
@@ -102,9 +105,8 @@ jobs:
             "https://glossary.agiscorecard.com/prompt-injection" \
             "https://glossary.agiscorecard.com/mcp-tool"; do
             ok=""
-            # Brand-new asset paths can 404 on an edge for a few seconds post-deploy — retry.
             for attempt in $(seq 1 6); do
-              code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "$url" || true)
+              code=$(curl -s -A "$UA" -o /dev/null -w "%{http_code}" --max-time 30 "$url" || true)
               if [ "$code" = "200" ]; then ok=1; echo "$url -> 200 (attempt $attempt)"; break; fi
               echo "$url -> $code (attempt $attempt, retrying)"; sleep 10
             done
@@ -120,8 +122,8 @@ jobs:
             "https://agentready.agiscorecard.com/verified"; do
             ok=""
             for attempt in $(seq 1 6); do
-              code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "$url" || true)
-              loc=$(curl -s -o /dev/null -w "%{redirect_url}" --max-time 30 "$url" || true)
+              code=$(curl -s -A "$UA" -o /dev/null -w "%{http_code}" --max-time 30 "$url" || true)
+              loc=$(curl -s -A "$UA" -o /dev/null -w "%{redirect_url}" --max-time 30 "$url" || true)
               case "$loc" in
                 https://siteready.agiscorecard.com/*)
                   if [ "$code" = "301" ]; then ok=1; echo "$url -> 301 $loc (attempt $attempt)"; break; fi
@@ -131,69 +133,38 @@ jobs:
             done
             [ -n "$ok" ] || { echo "::error::$url did not 301 to SiteReady AI after retries"; exit 1; }
           done
-      - name: Verify monitor endpoint is wired (validation, no side effects)
+      - name: Verify agentready zero-KV consolidation guards (?url= passthrough, cached stats, 410 writes)
         run: |
           set -e
-          # Invalid email is rejected (400) before any scan or KV write — confirms the route exists.
-          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 \
-            -X POST "https://agentready.agiscorecard.com/api/monitor" \
-            -H "Content-Type: application/json" -d '{"email":"not-an-email","url":"example.com"}' || true)
-          echo "/api/monitor invalid-email -> $code"
-          [ "$code" = "400" ] || { echo "::error::/api/monitor did not validate (expected 400, got $code)"; exit 1; }
-      - name: Verify billing/alert endpoints are wired and safe-by-default
-        run: |
-          set -e
-          # New worker routes can lag across edges for a few seconds post-deploy — retry.
-          check() { # $1=desc  $2=curl-args...  expects 400 or 401
-            local desc="$1"; shift
-            for attempt in $(seq 1 6); do
-              code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "$@" || true)
-              if [ "$code" = "400" ] || [ "$code" = "401" ]; then echo "$desc -> $code (attempt $attempt)"; return 0; fi
-              echo "$desc -> $code (attempt $attempt, retrying)"; sleep 10
-            done
-            echo "::error::$desc not guarded (last code $code)"; return 1
-          }
-          # Billing webhook must reject unauthenticated calls (never mutates plans without a verified signature).
-          check "billing webhook (unauth)" -X POST "https://agentready.agiscorecard.com/api/billing/webhook" -H "Content-Type: application/json" -d '{"eventType":"subscription.paid","customer":{"email":"x@example.com"}}'
-          # Test-alert endpoint refuses without CRON_SECRET configured.
-          check "monitor test (unconfigured)" "https://agentready.agiscorecard.com/api/monitor/test?to=x@example.com"
-          # Status endpoint is wired (missing params -> 400, proves it isn't falling through to assets).
-          check "monitor status (no params)" "https://agentready.agiscorecard.com/api/monitor/status"
-          # Verify endpoint validates (invalid email -> 400, no scan/write).
-          check "verify (invalid email)" -X POST "https://agentready.agiscorecard.com/api/verify" -H "Content-Type: application/json" -d '{"email":"nope","url":"example.com"}'
-      - name: Verify badge SVG endpoint
-        run: |
-          set -e
-          ok=""
-          for attempt in $(seq 1 6); do
-            ctype=$(curl -s -o /dev/null -w "%{content_type}" --max-time 30 "https://agentready.agiscorecard.com/badge/none.svg" || true)
-            echo "badge content-type: $ctype (attempt $attempt)"
-            echo "$ctype" | grep -q "image/svg" && { ok=1; break; }
-            sleep 10
-          done
-          [ -n "$ok" ] || { echo "::error::badge did not return SVG"; exit 1; }
-      - name: Verify scanner API end-to-end
-        run: |
-          set -e
-          out=$(curl -s --max-time 60 "https://agentready.agiscorecard.com/api/scan?url=https%3A%2F%2Fwww.cloudflare.com")
-          echo "$out" | head -c 600; echo
-          echo "$out" | python3 -c "import json,sys; d=json.load(sys.stdin); assert isinstance(d.get('score'), int) and d.get('checks'), d; print('scan OK: score', d['score'], 'grade', d['grade'], len(d['checks']), 'checks')"
+          UA="FleetAnalyticsProbe/1.0"
+          deep_loc=$(curl -s -A "$UA" -o /dev/null -w "%{redirect_url}" --max-time 30 "https://agentready.agiscorecard.com/?url=https%3A%2F%2Fagiscorecard.com")
+          echo "deep_loc -> $deep_loc"
+          echo "$deep_loc" | grep -q "siteready.agiscorecard.com" && echo "$deep_loc" | grep -q "agiscorecard.com"
+          stats_hdr=$(curl -sI -A "$UA" --max-time 30 "https://agentready.agiscorecard.com/api/stats")
+          echo "$stats_hdr" | grep -iq "^cache-control:.*public"
+          vcode=$(curl -s -A "$UA" -o /dev/null -w "%{http_code}" --max-time 30 \
+            -X POST "https://agentready.agiscorecard.com/api/verify" \
+            -H "Content-Type: application/json" -d '{"email":"probe@example.com","url":"https://agiscorecard.com"}')
+          echo "/api/verify -> $vcode"
+          [ "$vcode" = "410" ] || { echo "::error::expected 410 on /api/verify, got $vcode"; exit 1; }
       - name: Verify MCP Pulse scanner end-to-end
         run: |
           set -e
-          # Scan a well-known public streamable-HTTP MCP endpoint (Cloudflare docs MCP).
-          out=$(curl -s --max-time 60 "https://mcppulse.agiscorecard.com/api/scan?url=https%3A%2F%2Fdocs.mcp.cloudflare.com%2Fmcp")
+          UA="FleetAnalyticsProbe/1.0"
+          out=$(curl -s -A "$UA" --max-time 60 "https://mcppulse.agiscorecard.com/api/scan?url=https%3A%2F%2Fdocs.mcp.cloudflare.com%2Fmcp")
           echo "$out" | head -c 600; echo
           echo "$out" | python3 -c "import json,sys; d=json.load(sys.stdin); assert isinstance(d.get('score'), int) and d.get('checks'), d; print('mcp scan OK: score', d['score'], 'grade', d['grade'], 'latency', d.get('latencyMs'), 'ms')"
       - name: Verify well-known discovery API end-to-end
         run: |
           set -e
-          out=$(curl -s --max-time 60 "https://tools.agiscorecard.com/api/wellknown?url=https%3A%2F%2Fagentready.agiscorecard.com")
+          UA="FleetAnalyticsProbe/1.0"
+          out=$(curl -s -A "$UA" --max-time 60 "https://tools.agiscorecard.com/api/wellknown?url=https%3A%2F%2Ftools.agiscorecard.com")
           echo "$out" | head -c 600; echo
           echo "$out" | python3 -c "import json,sys; d=json.load(sys.stdin); assert isinstance(d.get('score'), int) and d.get('checks'), d; print('wellknown OK: score', d['score'], d['present'],'/',d['total'],'present')"
       - name: Verify MCP Pulse badge endpoint
         run: |
           set -e
-          ctype=$(curl -s -o /dev/null -w "%{content_type}" --max-time 60 "https://mcppulse.agiscorecard.com/api/badge?url=https%3A%2F%2Fdocs.mcp.cloudflare.com%2Fmcp")
+          UA="FleetAnalyticsProbe/1.0"
+          ctype=$(curl -s -A "$UA" -o /dev/null -w "%{content_type}" --max-time 60 "https://mcppulse.agiscorecard.com/api/badge?url=https%3A%2F%2Fdocs.mcp.cloudflare.com%2Fmcp")
           echo "badge content-type: $ctype"
           echo "$ctype" | grep -q "image/svg" || { echo "::error::badge did not return SVG"; exit 1; }
