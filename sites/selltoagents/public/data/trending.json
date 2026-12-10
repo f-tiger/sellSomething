@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09",
-  "generatedAtUtc": "2026-12-09T19:22:52.096Z",
+  "updatedAt": "2026-12-10",
+  "generatedAtUtc": "2026-12-10T21:17:23.255Z",
   "geos": [
     "US",
     "GB",
@@ -8,182 +8,174 @@
     "AU"
   ],
   "trendingBrands": [],
-  "trendingTopics": [
-    {
-      "query": "claude",
-      "geo": "AU",
-      "traffic": "200+",
-      "matchedKeyword": "claude",
-      "context": "Anthropic bans Claude from being used to crack encryption"
-    }
-  ],
+  "trendingTopics": [],
   "news": [
     {
-      "title": "BoldTrail Brings CRM and Back-Office Workflows to ChatGPT - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZGlsNmxCVUZ5YTAxRG4yalFaYllkSlVpSXFHT1NjN0xxWno1V2U4RWhBZE1uUkM2cE5DaWJ4dldCaldLTFBZdjdzcTV2TnRPdGZmbEhCWXFDMFpWWGFoTWlucnAzcXN3S281QTVFU1VjbTNyNDdleElXUURVYWVUM2p4M0lwdw?oc=5",
-      "published": "Wed, 09 Dec 2026 19:09:03 GMT",
+      "title": "Noon Business Lunch 12/10/26: Sticky inflation, interest rate hikes, AI shopping agents, Gemini smart glasses - WGN Radio 720",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMG1ETjlBaGxzLXNXd25xeW9QZTNhNGpZc3ZWMHBnbTF0LV9KTlN4X24xTm9vOU5Jc2c3a3pRc0dteTRLaWhRQVBHYS0wM0NmTy01dmRFbGNtVDBkaEZsOHVBT0c0c1NPcy1hRUNXLTZzSU9oODRxazgzS09LZkgzbWpsNUtFdnh1VDEyTmFUVmF6RGZtSnBtYWttUTJxTU5tV2JaWDkyTEZmM0pEX1QxS3dHeGJfNWNlc2FfLUF0VUg2UnUxWlVqc0FmaFhrT295YUExLTJsUjJUUdIB3wFBVV95cUxPcHBOcnpsQ2Jfc2ZrWU9UTXNnM2RVNHdHTUgwS2Y0dTUyQWh3ekxrbzktWDdNM0MtVG8wWEFfSHNVOGpFU1BQRHkzcGZQV2U4YkJkQ2RpekZsS0U5emZGekp3VGE1QVFoU1FEdzgxZDhsYnFjbHgzUjRESDR2SS04SGN6TENjT3hFRENEN29RMHhEd0Q0aU42ZnVrd3laM2kxZjI0MUg1OFczS1BKNlhyRDZQdXNmcndURmVySDVKdmFSR1V1QlJYa3FtNzN1NjBVVlU4MGhYbGZQX1Vwb2pZ?oc=5",
+      "published": "Thu, 10 Dec 2026 20:46:22 GMT",
+      "source": "WGN Radio 720",
+      "query": "AI shopping agent OR AI shopping agents"
+    },
+    {
+      "title": "AWS Integrates Amazon SageMaker AI With Glue Data Catalog, AWS Context, and Databricks and Snowflake Catalogs - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY09CNnN3UHlLaFJTd2QwS0k1Nm5sSUxxRXhqeWE5NUY5ZTlLaEotc0RxTk5tMlNHZDhJVHdNMkRVQmtldTN1ZXlUV2YwVE5CWVNlWEsxWlViTTFnNUR6dFQ2UDlXZk1fMmRkN3NSc3l5THB5blM2QURYYUNlaXB5enJ2YW9WWEstTlFtOXBtQ1NKQVRyUEoyRFBVZ0ExY2l3ZEtIeDR0M2k5RTMyTHJIY2E3UTY0UXppUFMtMnF1blZSbmxzcHVz?oc=5",
+      "published": "Thu, 10 Dec 2026 20:22:28 GMT",
+      "source": "MLQ.ai",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Cardano Opens Its Network to Autonomous AI Agent Payments | Cardano Feed - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52dEkzNXdfS09sUlJKc1hGWDJLOWYxZkFnRDNBZm5vUTNrWDFqYjhTOWotYVY3aW9VVS1R?oc=5",
+      "published": "Thu, 10 Dec 2026 19:41:09 GMT",
+      "source": "Howl.Link",
+      "query": "x402"
+    },
+    {
+      "title": "Cox Automotive Unveils Dealer Data Links for Claude and ChatGPT - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXFIbHl6Wk4zTm9IajZCTE9ReGpvUXZ3Wk0xNkNTM2xaS0ItWF9JRmo4NXIxWjVNREpCTWU3M2gxZXhBbm94ZThjYVZMYXBqN0NFOFptMFY2RXBTVVB5LXFfbDBtaTh4RmZRTVlvcXFOSVNyWEJDNllEMTFhRE5FZGxFUm9FUDBjdzJXdXJR?oc=5",
+      "published": "Thu, 10 Dec 2026 18:41:02 GMT",
       "source": "Unite.AI",
       "query": "Model Context Protocol"
     },
     {
-      "title": "MediaValet Announced the Launch of AI Suite 2.0 - MarTech Cube",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUVBIMmhveHpKN2RoMTYtWVVYM0lOVXFWTzZ6VnhDWVRUOG0wTEp6Rk5jVlRNS3JLMWZNdS1jcmVBazRnbGF3b3ZoenVIZDVYaU1JRUgweE4wWjRRc19mUnFRWS1LTUlvVW9tWVZhVl9KVHJ6N2RkM29HcTU4VENXUDR3?oc=5",
-      "published": "Wed, 09 Dec 2026 18:14:25 GMT",
-      "source": "MarTech Cube",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay - Amazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUZoUkZuNFFLTVJyeVhBSG9zbWNsRzQ4cFVkbE5lZHNMVTBNekRpSGlsX3lGVkl3NnhQWEc1azlYQkJsZW1QWnd3SHFpdHRNOUtXYTNLdkQtY2NlUHRFdzZsa3FfdURwZ1VnUnRGXzhqLTZKNWM2cmJGRlc4TDU0Ym40YnBNQmJ2VExnSXdaYWxQMlBBRXAzaDFnNU42T280elZiRUk3QmFoaFJPVHJtdjdRdll6ZEFWa0FrVjlNUzJIa1NJeHFOTw?oc=5",
-      "published": "Wed, 09 Dec 2026 17:59:36 GMT",
-      "source": "Amazon Web Services (AWS)",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "AI shopping agents will quietly shut retailers out of sales in 2027, warns Akeneo - Direct Commerce Association",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vYWxDb0RLSjVDNlI0RDZESlg5UTlTVHRnVW02RGpQS1VsZFQ2YzdBckJYNEp3TWtSSHdpSHF3OGVFR1phbnQ2Tm9YcXdZcVRMLTFuVEowaWw0alNiZndaOHdrMWhYYXNaSUphN1QzZkx1MHF1QjVMRA?oc=5",
-      "published": "Wed, 09 Dec 2026 17:28:28 GMT",
-      "source": "Direct Commerce Association",
-      "query": "AI shopping agent OR AI shopping agents"
-    },
-    {
-      "title": "BeNeering opens procurement platform to AI assistants - IT Brief UK",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmoyeVZ4UXBCUGxxdWpMd0loc003TkowRzFEaU5tVUY5d1RIclNiazhaWHI0SVQxckNLT0pkNnRzSnJCd19teHFPU1AzX3VSWG9wOEh0MnFDSlJjZ0t6bTdtYS1YVnU4Ny0wenJPcUw5bTFYLWlVbXZDRF9yTHhxdVBMVFRNZXNC?oc=5",
-      "published": "Wed, 09 Dec 2026 16:45:00 GMT",
-      "source": "IT Brief UK",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "ACI Joins the Growing List of Processors Offering Agentic Commerce - Digital Transactions",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeDRmNTAtWG1KQ2UwUTJGYmlDNGZxd0dWaWswUXA5Q1VEOWJGSUQ0UlFWbjEwRDVyMXBRSXRFc1VtcHZKc1I1Y1Vza1dFN3BzN0FOZTBHV2hXSEgtN3NTa19SZTE2c05GTm1WOV9Fbm81NEY1MkZzaGVHck5lXzhRTlB6cU1Mamd0S2tyaUM3eHFXaFdOLVNyb01TWlpjUjlEWUFYdWR3?oc=5",
-      "published": "Wed, 09 Dec 2026 16:26:45 GMT",
-      "source": "Digital Transactions",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "Visa Test Finds AI Shopping Agents Fail 42.8% Of Runs - Dataconomy",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeXlPYlBaaTVNTjFybHRhdHhEOHIybS1tRmFfWEp2QkY4TlFVUHJ6ZkhyWU0tWm5sZVFhVDl5Z3Rna3NrNWZDU05kdGp2MlFOVDZmc09ObzlyWlJYTDRDOThnQnZkZlRqNEFNUVZ0TTE2UHA3OGxhaWtzb2UxVVlpRE16d1R4dklObENaYXk4Zw?oc=5",
-      "published": "Wed, 09 Dec 2026 16:06:37 GMT",
-      "source": "Dataconomy",
-      "query": "AI shopping agent OR AI shopping agents"
-    },
-    {
-      "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools - Infosecurity Magazine",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWGU2NmMzaklNWmp4VGx3ckNneDdwNzhYZ01fakloYWgtZUZ4MGQtejJJbEdUUDVBbmY0b0dHNE81NDA3R01IY05acVpPYi01eFlQNUR4ZmNfV0w2ZkdiLWI1RWNSWG5DSDR1bFkxekR0RHVWV0hSQnVEZThDQTJCSw?oc=5",
-      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "source": "Infosecurity Magazine",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Agent memory, MCP apps, and more | What's new in Copilot Studio | Microsoft Copilot Blog - Microsoft",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWWt5bnhmM28zVHlMY2JjdVd6SkwtUWtKTEoybWVPQmlrRVBrWjFHMW1PYXYyMGR3SXgtOEJGdG1yZFREa09SRWxmRTQyYUwxSHl0b0lORi1NcllDVXlLWnpnTTk1T3E2dFZCbExPd0dnb2tGZTJ3T01hVVV4RWdhWVhuR3cwajhkTkRHdm5HWlR3dnRPNDB2V29XTWZFVTZxb2dUSWNjc0hKdEdOZVkwZE5Cb1dTVXo3b0ozRGlaZ1hwUlhoS1FKVXR2aC11MWF4dzIzVTEwVGFfNjdqWlVNNW1yNmxtcFYwQ0llODNJNE92S0hPX0Iw?oc=5",
-      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "source": "Microsoft",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Agentic AI News This Week: Wallet, Black Friday, Agents - Everything-PR",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGXzVqdE51aHotQjNEVDlnUHFHcXhxTmFwRWpYYWZmb3d4Sm5LX2tnV2wxcXpVVXRrRnZDeE83UndBMk1TeVo5eEZrcFVOQVlHQjBYSmE1dFRBVDhFcmdHZg?oc=5",
-      "published": "Wed, 09 Dec 2026 15:43:00 GMT",
-      "source": "Everything-PR",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "ACI Worldwide launches agentic commerce suite for merchants - The Paypers",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFV0TEZlTGZLZEtib2ktTXUyYl96dGhEbFNadERodHNpNUxBZ0ZTYmtQNmZuTFh6R0VoTmtVSERuRmFHSjFLdldxOGxzNE53Yml5REZkUHlONUxKcWl3dnpHOUF1STFDV1U4QXI4aXVzTjhqRHFaMnE2OUZhbURnSmVCQ0w2NFZ6RGV0OGpPQk1iMW9KUUdaSHE1a3Q?oc=5",
-      "published": "Wed, 09 Dec 2026 15:15:39 GMT",
-      "source": "The Paypers",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "Red Hat AI 3.6 maps agent control across three layers - Forkast News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUtjLU8tNmQ1QURFaWFGWWFHbFdubmxmU3RsMjVpU2xST2hhV0ZVdW1fRE91RXl6ZEk0RmhqbVlXMXVrOXdIbTl4dGxMVEp6TUpmSldWemNPWEhDSEpqcGVJN2J4dzNScXZUX2JYTnZhUHFKQ3FveWZDOTNNYUgxLQ?oc=5",
-      "published": "Wed, 09 Dec 2026 15:14:36 GMT",
-      "source": "Forkast News",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Catalogic Software Adds Nutanix Protection and MCP Server to DPX - VMblog",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbThROWhFOEd3dmtyTDJHeHQwWTBlQmpMeXJCOVFleElhZFRiRlppWEtWNHM2aElBbEVUc01RU1pGS29LMF9MUEFRVzFiMU5UaDNMSWg1d1pTLW1RMXQwMUp6elFybjZrX1kydWtWVWo3VFRGVGswbTNrczJNdUc2U2NDVGRRMFlFVlU1X3haZHJSNlE?oc=5",
-      "published": "Wed, 09 Dec 2026 15:09:43 GMT",
+      "title": "Keeper Security Launches Developer Center to Govern AI Agent Access and Centralize Integrations within the Keeper Vault - VMblog",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMnFLc1YxeDdkRWlJZUpIcVR2bGt6RGpqR25CMmlqa0VTdm5CVXRWN25TOFBSdnVPaFlLaUg3YTRic3hVeGhROEY5TE9zdVp5ME9WYnJMbE9aZEpVTTZDWWNyR0FrZG1lc1hubDRaTFpncGtLcmVHcFhYbTAyeU9OLUR6R2FvQ3d2SGpzSlV1S0NxWjdzYVRlWHRnV3NfR3Q0RlZqRng5V3Npemh0eTc5ZWxFQ29aV01WYldRRmJkMU1naVNKTHhRVzEtbC1hX1ZqUFdUWnEwRHJqc1Jp?oc=5",
+      "published": "Thu, 10 Dec 2026 18:33:05 GMT",
       "source": "VMblog",
       "query": "Model Context Protocol"
     },
     {
-      "title": "Introducing partner plugins and 300+ connectors for Gemini agent - Google Cloud",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wZnk2VzdEWGJZMTR2eEVOdGpFUnluODhVNWlkZlJKOWhBejdZWVVHeERyZ0hTVlMxNXdTYW9CaUN6WmtoRGJpX1pwQzI4eDhuclF4TkpQd0dsS3Z1U3Y3dTFoYUwtcWpCcVA0YkpRMlRnYWZ0NFNxRmw2S3JPdw?oc=5",
-      "published": "Wed, 09 Dec 2026 15:03:30 GMT",
-      "source": "Google Cloud",
+      "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment - Amazon Web Services (AWS)",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcjFjSUMtb0g3MHpGLUx0bWV2RmcxRFRodEs2cU8zUlVQVFBtVThSRHNnYW5VOWlIRld6czVkZ2h2V1ZGaUl2LWtNNFU0RTRuN3RRR3pKMWFXbGtLQThCOThaQ2JiOFktb0xMUG1ObkFnT1V5aGhHLXlncHRqbGluZzRsOTBKeEZVRGFQeUVaanQ1WnZYWEpLM21BaUNSNHAzM285UnM4NnY2Slg3MDdaXy1GeTZFN19SeTBB?oc=5",
+      "published": "Thu, 10 Dec 2026 18:30:33 GMT",
+      "source": "Amazon Web Services (AWS)",
       "query": "Model Context Protocol"
     },
     {
-      "title": "Connectively Opens an MCP Server for Journalist Requests So Exper - The National Law Review",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2ljUDFGOWJlb09OVzJOS0E5WndkWVl4elVJc2lXOXlWMXM1dzlnNUpJY1FTRVJSTlBTWVh3SmlLTzgwd29fZ1RONHJYUVJOd3ktWHE0eTRlNjBpQW5JUFY1NVIwbll2Z01CLTNNVFIwZk5KSUVaSUhVR1dvcnY0MnQ4WWM0akI4UUhRbFh1Z2UzeElPV2FBVUhObmFGXzVPeldFSHZPVEF0cDRqZXRCbUlmOA?oc=5",
-      "published": "Wed, 09 Dec 2026 14:43:51 GMT",
-      "source": "The National Law Review",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "How Model Context Protocol helps AI move design forward - Engineering.com",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTUEyVEd0U2huRUlCWEJmTFl0aDZHRHQzdldtZ1ZjN2VsMU1kYnY3bnRFMUhobXV3cEVVcy1wT24yN19PMGl6bVFBczhzQkZubmtDN2JuUUk5TU5WQW9UTDYzUXlaS3NVVl9uRnRjV2tXaTFRc0RWXzZmaXJBek5mUi0wNU1NQU1ydWVKaA?oc=5",
-      "published": "Wed, 09 Dec 2026 14:28:34 GMT",
-      "source": "Engineering.com",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Thredd’s Jim McCarthy Says Agentic Commerce Has Demand Advantage and Payments Problem - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTNVaF80VFh4Q2FRZTdPaGFoR0RUYlQyc2VVbDFhQ0pNSm5Bb3VabXRCYkJMTDlMV3VkTENWYkhqRUlJcWxSM0FzdUZRaG14YXNrQ3Jua2s5eHN6RnYwMlNTN3E5YXVCUi02RGxPYTdMdk1CTGpnTWg0S1pjSmtkMWUweEp5c0lmeDVibDB4THM5RncyejJJYUs2NkdjN2ladDJYSVlIWVpSNGdOTG5ZMWxfUnFuYnN3NUE?oc=5",
-      "published": "Wed, 09 Dec 2026 14:24:29 GMT",
-      "source": "PYMNTS.com",
+      "title": "Enterprise AI Governance, Open-Weight Cyber Offense, and Agentic Commerce Security Briefing + Video - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MajRBVUlSMGtWcl81cE8yTTZ6dUpILW9URFBYeENVTVI1aXdWV1l4dEphZk1YMlJZQnFV?oc=5",
+      "published": "Thu, 10 Dec 2026 18:25:41 GMT",
+      "source": "Howl.Link",
       "query": "agentic commerce"
     },
     {
-      "title": "Monolithic Power's December guide and its five-day tally - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWFuR2lIZlJwOVZQZldwZUFXTUJPWXlMNTBVSkVKZ2ZDZlVpVk9xLXhFMGUwLUJuNjRLMjRwZDBOV0xOZXdnQlNsc0FRZGoxQXZqN184MEFEVUw1ZjJndlBTMS1wb2RVUElHNXVhMTVfeExZY2lvNlBlUEJYa0hFUnY2LUYzSGkxRXRtZ2JXeXJLU3c2UmJUZFVSVFdTVlNSNWtZZ0FfZDZEcC0xMU5ST3d3?oc=5",
-      "published": "Wed, 09 Dec 2026 14:20:05 GMT",
-      "source": "Quantisnow",
-      "query": "llms.txt"
+      "title": "Cardano Foundation confirms mainnet launch of x... - Pluang",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXFKWHZPaHpabGVuSE1KN01wQS1KbW9MdzlhMDBZZ05DM0lpOWRGZUJlNzh4MjhHMzdfNkxuczcwanplOGdDUzF4Zzl5T3k0eHEzZW5wWmpRNnFCaDE5RFdSYjVIQk1uUnYtSlcyVFlYOU5WdnVlTGFBR1dUeThBVDRLN3Y?oc=5",
+      "published": "Thu, 10 Dec 2026 18:24:06 GMT",
+      "source": "Pluang",
+      "query": "x402"
     },
     {
-      "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers - infoq.com",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0WEhmT183dGRTWmJnbkFSOFpBWG1ibFZkemVhbjk2a3JiMWMyc3pJRUhIZzdqZV8tdExocUpUVVlLZ0NXS29takhCSUlXY0hBSWlMVzJDYWF4MXNIakVIczJfLUFpWlgtVHE0?oc=5",
-      "published": "Wed, 09 Dec 2026 14:16:13 GMT",
-      "source": "infoq.com",
+      "title": "Cox Automotive Tests New Ways to Connect Data to Dealers' AI Assistants - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamVKTVZVbGhwXzBoV29vVXB3MEdjMk53YkotSlhPRWhfUjlqVDJ0Q29mT1JJZDQzcFBiLXhrdDBzSUlOZVo0V1FsUGtjbHJDdVVuZVdGeHpqMDdyWnRfYUN0Q05uc3RleHI3OUduZ0oxa0REOGNlZ2hvTVVuWFJvRmFIbzhtZXpiM2ZvQjRVSGJ4Y0JlNFluSXM2TWFFNElrSzBxV1V4Vlh5TTI0VkhXaEhOLWl6X3l3T2x0N1Z3eEItMC1D?oc=5",
+      "published": "Thu, 10 Dec 2026 18:04:00 GMT",
+      "source": "PR Newswire",
       "query": "Model Context Protocol"
     },
     {
-      "title": "Upland Qvidian Introduces MCP Server, Bringing Trusted Proposal Content to Key LLMs - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWllZLUdTdzZXUGRtYVNFX0M3SnQ3QzE5UnF1NzEzUGRNUEtyVnVSV21pVlpoV2tXSmNtRzFVS2N2QkVqOENVNFlTS1pheHhGMVRMbEh0VEhib3F2S29EeTRUYWIxNVJ0WmpyekU5a0tUX2V0RlFaazZBaF93eXFPaUZnYnlDVUQ5RTZiSmpR?oc=5",
-      "published": "Wed, 09 Dec 2026 14:05:00 GMT",
-      "source": "Yahoo! Finance Canada",
+      "title": "Introhive extends relationship intelligence capabilities in Copilot and Claude - Legal IT Insider",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHZSMVdYTXdiTXhqbmdvYjVibWxmMTFKVXZEWVFJNVA4LXdaR0VMakdyOVh5UmtuU1YzSGYzMnZYMkg1V2J0MlczTDZ0My1XV3JubnZoZjFCMnJoeHNHZGNVanNxekhPb2EtSFJKQjZrX0t3RF9EWjk0REtqRDdVcGNOTV9lbFB1NjRNNmJudEdSNHUzZ1NXRGNLVExUbDNSdzRKeGYwNnFVeEE?oc=5",
+      "published": "Thu, 10 Dec 2026 18:03:06 GMT",
+      "source": "Legal IT Insider",
       "query": "Model Context Protocol"
     },
     {
-      "title": "Trulioo and LoginID Partner to Help Retailers Know When to Trust AI Shopping Agents - The Joplin Globe",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPeWdXdkRPRXBpbXd2VnNoQzVYbVpKT2E3WGFIN0pvR3l6R2ZnU1UyMnF1eGZMM21LczZ6QzJEcDljSUt2YnhTdnJIZ0V4U3RpSWRJMDFXUEU0NWxUeXBWR0R3Y3RsQmtSbW1tQlVfMVY2VDBSZEFVMnNtZFIwTjhudkhHUEFFa1ZkdHdab0xnX2c2bHVrczRtZ2NKTVJDSVN6c0xuZE5RdlJIZVU0eTVwUzdQclo3cy1ZcFhqYTJPSDB5YlE1RGdnVHBKVUtydmozS2VJZTZVTVIyVHlWTHlXNV9zNXp3dXNSTzkzN180Ql9kUVBXcEhBdDdWMXJnbkM1SHp3ak8xMWhIbnA5YmszTURyRXE?oc=5",
-      "published": "Wed, 09 Dec 2026 14:03:34 GMT",
-      "source": "The Joplin Globe",
+      "title": "Meta’s Nicola Mendelsohn on Ad Pricing, Muse Growth, and Agentic Commerce - ADWEEK",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenFuQU1EY2hFbGVwUVNoZlpqTHRONDB4bzJCLVlVQkhLaXVTMG5hSldEaXZ4MGEtdHhjejZQbjZLYVZ1MEFHc0M0RzNmWXFUS01jcldpRVRGYUVydWhxYVBjN0hvYzduS1ZEdE9ITXM3VENVelJoVU9UMEtXQUFxakpCNk5xOEhVSi1WWGVVX1R4dXk4bllOZTcwN08wb3lRYm8w?oc=5",
+      "published": "Thu, 10 Dec 2026 17:33:38 GMT",
+      "source": "ADWEEK",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "AWS - Base.org",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjMWUzb2hLejRBcUhvWUx6empsZ3Q0RVpaXzNyenRFMjFnek9xazZtdmhWQXcwT0l0SHhLeU1NNDRIMEdRVGVGQlRB?oc=5",
+      "published": "Thu, 10 Dec 2026 17:11:07 GMT",
+      "source": "Base.org",
+      "query": "x402"
+    },
+    {
+      "title": "AI Agent Commerce Protocol: AEC's Proposed Model - NeoTeo",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSjZUZjR1WVgzaWZMSThKdTJTVC1kVlc5VWdZaWtsV0xsSHBiUVkxWlRFTEtxdk94WDRsbTY2bzE0OHVaQnhfVXc3OXZheFFLbjJ1VVl0QVlxdi00bjJSR2VUdlpiWWw1QWJ0Z0g0d18wZi1CNGg4NmdKaktOaGtvdjE3VjlVZ0tPckFRS3VrMW5yRklzbXduQ3pYTENtcG45X2pB?oc=5",
+      "published": "Thu, 10 Dec 2026 16:52:35 GMT",
+      "source": "NeoTeo",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "NRF, PwC launch trusted agentic commerce initiative - Mass Market Retailers",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUp4X2ZaQWNqS2N3dUZwZzdKNHpvS1c1Wm1aeGI1NThZSUpBOXZKQWlFbEN1NFlVaU1BM1ZVdU56Y1hJX1YtYzBiS2RFU2YySW5qWXVjcXdyWi1GWDY0VENnaEJqbGN0Vmd1X1FTS1BCMU5PUGxkVTdPQnYtak5vTEh1SnRZclRIWllj?oc=5",
+      "published": "Thu, 10 Dec 2026 15:29:51 GMT",
+      "source": "Mass Market Retailers",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "NRF Launches Trusted Agentic Commerce Initiative to Promote Responsible Innovation - National Retail Federation | NRF",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHpHbkpSQzdjSDNMZDBfckRMcDUyOHVEQmdMaExYQzM0YkhiS3U4emx1dGdLTF9QODZpZGVBbEpyN01BamVKcDhubmxKYjVXdlgzQlo1QzNIcjRPMTAxbnhjdjRKQk5YcmdTTEtwY3pXb09kajVhb21MWVBwSE5ZSHd2cHQyU0Y3SkI4SkttR2IxekNpZkc4dlQ4VHZzcjVmY0hlX3RobzlPTkJ6WUZGWmdFbzliQVdzZUlTN2RNdVFSWlph?oc=5",
+      "published": "Thu, 10 Dec 2026 15:04:08 GMT",
+      "source": "National Retail Federation | NRF",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Craft Sharing Protocol From ServiceNow - App Developer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BcEVUbi1TOUU2QmdfbldiY1RTck9WTm5vR28ycEp6OFczdmJiWkZ3cXdLVjNQcWhlYzNkd1VnSzUtaFdZN0YwTzI3cU1SN3haVF9fTHVSQmR3dThqMTdaOXA5RVpadkxfZHVfY09xNjNNcDhCc0hCUk83NGc?oc=5",
+      "published": "Thu, 10 Dec 2026 15:03:36 GMT",
+      "source": "App Developer Magazine",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Cardano Foundation Launches x402 Payment Settlement for ADA on Mainnet - PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVDRoNXFMMGtVWlMxR2l1SlFySG5FU2NydEdITHlBQjdBcks1M2FGaklOUHFlZERFRXpUMFhmSEIyLWtWR1k3aGo3VFVUdzFtandjVFpKa0dHT2RNdmZkQnFIX2M2RnJrN2ljVVhUQ3p2S3d3TTkwZllWdUVzbkR2UzMxVnA0SHRLcnlLaEw2YzhTVWV6LVFHTjhyWkJVZw?oc=5",
+      "published": "Thu, 10 Dec 2026 15:02:00 GMT",
+      "source": "PrimeXBT",
+      "query": "x402"
+    },
+    {
+      "title": "Siri Co-Founder Launches Nonprofit to Keep AI Shopping Agents Honest - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VOFNrMjRlbm1UanV6M1VWR2RiWW9NT0MzMHp0YUlZbWtrMmNFbzNDSWFiWVN0NEM0WjQ3Y0FjOHdZbE82dUh4YVhlclNhVGFYZnpoQlIwcHFrS3RqRlZzNG40RFZOY3ZrOEd2djFoWDhCQWhkT0E?oc=5",
+      "published": "Thu, 10 Dec 2026 14:55:00 GMT",
+      "source": "BigGo Finance",
       "query": "AI shopping agent OR AI shopping agents"
     },
     {
-      "title": "New Agentic Commerce Commons to Establish Open Standards for Agent-Based Shopping - Business Wire",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXh3UjlqMlVaRWMxZFU2THVPdVFHQVN1eGxKSFN4NXN6amZoRC1QajVCNmRIVE9makZNSGlCMENaRG1oRGIxOUt4MXNEeHJHWXJJMEQ3cEt6dVRFbDBhWjZ6YzBVQ3h0Q0ZNbFR2Q2FGdGhHODExMDZBbS1rNVk4MWhTZkFyRHVVMmc5aW94VTZSb1lFZ2c2MGRrVFJaRmFWUk1sbG41SlNaUzJNWEpXQzNGN1ppZXBXaWw3OHRYeHlnU3U4UHAzRVdsb21WaS00bkVHaw?oc=5",
-      "published": "Wed, 09 Dec 2026 14:00:00 GMT",
+      "title": "How to Connect AI Agents to a Browser: MCP, APIs and Isolated Profiles - Quasa.io",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHdVNDFTXzlVREVvNjBJRU9jUTlBSEktRmw3ZmlMVkhGdTdhX2hvcW9fczZjSDJRMDdLOGZqbktKY2ZqUHBKeF9OQVZHaEtiWGQ4MU1DbEhIblh5TFpwNUZJUUJrT2RXNTFFNnRzdlZ1MERaT1VBOFMyODZWbTFiQkxHU3RMSC1iZFB5MjlYZXE0N1dYLVJJRw?oc=5",
+      "published": "Thu, 10 Dec 2026 14:53:45 GMT",
+      "source": "Quasa.io",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot - LawSites",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRDNWRlNmQkt0Yjd1cHdOU0pvOU5CTENnYVV0VlZtZ0JiVDVEVVNRNDJNV0dJdExMSExLUEpObVpGV05Jd0h4Tkk1dlJMZXpndWVPSEtsYU84b0ZFd2QxOXhCbU16d3FyWVlDcGdTaXlsWW9NYkgxUl8zR2pJcmhtMTM4aVcyck5ORDBjRTZRempGUDVsbnpNMExKeTJ6VE1ubDRQWW5yWkdRVVloOEdmQ0lZazVBZUVMbEw0dGtxTzJROW53N2pjRldfblNfRGtKX1BFZGRvbzNqRnlaU0tkdA?oc=5",
+      "published": "Thu, 10 Dec 2026 14:08:47 GMT",
+      "source": "LawSites",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Wolf & Badger Partners with Swap Commerce to Launch the First Agentic Marketplace Storefront - Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTzc3aXpiSEduMndqako1MzJYc1QyU0RBS25LMTBick5fTUFjQVhaemVEYk5NczF5QVBPSmhPaG55ZTlkVWxUWUtVS21TOE03bVRoaTdaYl9RS2txRW1FaHJKdGZFaU83MHhGTXpDTzkzaTlFZTJmMnMxOTY0a2hxTlRIMHVOMDNQOHFudEZGNUFzRllqbzRpSnJPZ0tscURuQ245ZjJuSHM1QTkzU2pZM2JKUkdKdVV4SU5kOFNvQXAyNm5jZDN3d0xiVWcyM0xuYnZ1NHpyUkxkV3gxQlI5dw?oc=5",
+      "published": "Thu, 10 Dec 2026 14:00:00 GMT",
       "source": "Business Wire",
       "query": "agentic commerce"
     },
     {
-      "title": "Trulioo and LoginID Partner to Help Retailers Know When to Trust AI Shopping Agents - Business Wire",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYm1JWS1DQVpvUFJfU0RBVTdkS1pxTEVsWnphS3ZWT25id3F3MGY5UWtSYlhfd0t6VFFiM2paZjFaQmhPejd2V2h4Ni12OHhwRUpGSEFacnZsZTU3SzVIZzEzNlNQVWZHVXZiV2xrNHNjUjRsQWpFdEZzTVNPb2NfejVMdlJrZVBqOXRiV3Y5czZ5VmFFb2REM0xTSzBWczZFNjNsek9HOHYzdlg5WURSR0xBaHF3VTBJdllGSktBSl9rajB0b0N5TDhteE5YMGVPTTExZHdPcw?oc=5",
-      "published": "Wed, 09 Dec 2026 14:00:00 GMT",
-      "source": "Business Wire",
-      "query": "AI shopping agent OR AI shopping agents"
+      "title": "Exclusive: Arcjet extends runtime security to shadow AI, agent identity and content moderation - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN2xHLS1fNF9wVUIweXVaaW14YUp1TVZBcEc5am14LU9ac2RId29HdjBxYzA3UXNMeEhRNnVYMlV6eC1lLVRuOGE3SVhqOGJXTzBRdC00S0g3QmVQenV2clRNRXpOWDJDX1Rnb2xBMzZ1emtPdWR6VmExMGswaGFwRG1nUlVGb0M3Q0R5X01lNGdQcm9iVUh0SVVqaW5ibm5keUhLZXR5SmtzVGZKSG5meXZ2cmRUQi1qaHZINl9NVjB1OUxnQUZWcA?oc=5",
+      "published": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "source": "SiliconANGLE",
+      "query": "Model Context Protocol"
     },
     {
-      "title": "Horizon3 Puts Autonomous Pentesting Inside Claude, Connecting AI Security Agents to Proven Attacks - Business Wire",
-      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOT1RpVGllMURmQXR2Nk5OUjR2dGhDZHN3V2VxOWs1eEtjNW9KRVIwMGl1QU40SWdKNU5oSG9obE40MkRWSHFzMloxRWxrOHdkVUM0LVhBaDNmMVpUZzJTNjYxakRJN0xxOFJBX0dUVjhaRjl2cHdXUkxlZlYzTy1xS1RtRF9LcUh1ejBOX1M2eHA3OXc4LXB6V2hsQ2hNakEwb1pLTEF0QnVRUGpSZ2stZU90Q3RyVjdmVngwYkt1aGNOcWVCUXZXQ0xXOTliQVc1Wktpei0xTjZ4ak0tSXh1TUVDRFh4ejc1TmNTNUtjV21RVDZ4NGtKU0JOMVlvVGpWbzRrTnJBNFYwTFN3MmxvSmE2N3ZSVURkd2d5eTdveFl4aExoQUVtdmlPZjZLYm9NZEVNN3FFOTQ3bXVpeWRwcFdWSkQwS2xrZ0dUbllQNzM3blg2MkN6T21ocS1lZTNpaFVvcGVZTDZ5REZGZ2pFR0tXNHhucnV2QjRsOC14VEVxOTl0UkJuTDNZYVN2ZjBvSG0xeFoxaDM5TWNybUtrbQ?oc=5",
-      "published": "Wed, 09 Dec 2026 14:00:00 GMT",
-      "source": "Business Wire",
+      "title": "Securing MCP servers and agentic AI tool calls - Security Boulevard",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc01wZzJETHY0V0lwN2JORURib2ttZDk2WFdrRllqLUZNTFRGTWxmTTY4eDR1OWtNcmV0M2hBNkdFWGpQUl9lZTFxcWpFZXJTcVg1ckdsdWVMd25RNncyRm1aLTFqUEk3NmpjNG1nekVQOHhPTGFBd2U1ZDIySTNfMTlJRjlkeE40bVI2RndB?oc=5",
+      "published": "Thu, 10 Dec 2026 13:48:17 GMT",
+      "source": "Security Boulevard",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Smartpress Launches MCP Server & Connectors for AI Assistants - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnBUejJjXzdPRnFEMEd2SFVBZ0huWDJUenVNNlItWlhmbDhHc0JrNUtQS2EyYjREVnYwUm4zQWwxbm00al8wZjJPNE1VNktIYWk5NWczSTJKa0VHVGd5STdNYkZlV1M0aGE3Ukc4MWxEcTlIOUtsRDNGS2lkaXR1RjN1eU9KQnRSdjR5MlJJX1dnMnotN3V1YTU0QkhfRjRFMTEtdU1oRms?oc=5",
+      "published": "Thu, 10 Dec 2026 13:44:00 GMT",
+      "source": "Yahoo Finance",
       "query": "Model Context Protocol"
     }
   ],
