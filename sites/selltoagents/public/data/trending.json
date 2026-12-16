@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14",
-  "generatedAtUtc": "2026-12-14T23:19:39.119Z",
+  "updatedAt": "2026-12-16",
+  "generatedAtUtc": "2026-12-16T01:29:58.397Z",
   "geos": [
     "US",
     "GB",
@@ -10,180 +10,180 @@
   "trendingBrands": [],
   "trendingTopics": [
     {
-      "query": "chatgpt skydive",
-      "geo": "AU",
+      "query": "ai anthropic",
+      "geo": "GB",
       "traffic": "200+",
-      "matchedKeyword": "chatgpt",
-      "context": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
+      "matchedKeyword": "anthropic",
+      "context": "Point at which humans can no longer keep pace with AI has begun, Anthropic says"
     }
   ],
   "news": [
     {
-      "title": "Beyond Menu Selects Gett to Bring Its 14,000+ Restaurants Into the Agentic Commerce Era - 01net",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVldBdFVweFFONmhwMDkxNXVOdlJ5SjQ0aUtEb0UwZnVFdFhEQkQxdUFWMzl5V0lORS1hYmhYOHNGWkRORnQ1cXZ5T3d2b0h4dWlwTjFvZXZSTDE3aWhTWU55RlhwVW5JenBMaTE3aE5UMDItUjZSQld3Y2N0QmQ3LUoyQlVtT3c3aktYdC1UcEVKSXJjSm9idEoxUDFNWG9uamR2NXZlVG9mZDg?oc=5",
-      "published": "Mon, 14 Dec 2026 21:38:00 GMT",
-      "source": "01net",
+      "title": "CodeRabbit Supply Chain Protection: What Docs Confirm - explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemlta1NmaFFyM3NCNl9rc25ZMzRSX0hUa1NjRU45QW5YM0E2Z2dkMk5zMmx1b091dG1QQ3JfdVFsdDJvRFFVUWFOUTFsUlgtNUhORzNTaTdTcnZLMHlXQnpucThULUVCMVJ3VmIwdVN4VFBJY3ZSNG5uQnp3NXNVYUZXa2IxWU00MVI4MGNHMHRWMEdDNEdtTWY4Vjc0dWpOWHRDdnNNR3gyUjAtcWYxOXV6QzcxU3Fh?oc=5",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "source": "explainx.ai",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "FXCubic Plans MCP Server to Plug AI Agents Into Its Liquidity Bridge - Finance Magnates",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVkRXUmJrTmM1Sm5DQzNSTjJVUkxjOGNkTG1hYnY0UWNjM1lGVWFKMHFpZ0VrMFNXVlEyZVhsNTd2S3RJRjU2ZkVNb2U5ZWc5bDA2UFhGTFVwa1ZDZ2dQMDJzSnloMmczX3FIc2NBZHhIU3lnYUh5TFRLVllpUmhvYk90RV9URjQ4X1F5enZpbkNiSmpuRGlZdnIySHdfbjhqa2dMTVNGV3N4UTM5ZXc4TEVRSHBKbTgyYVE?oc=5",
+      "published": "Tue, 15 Dec 2026 23:35:00 GMT",
+      "source": "Finance Magnates",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Kochava's MCP in TikTok's Agentic Hub has 19 tools that let AI change data - PPC Land",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUNQS2ZISExtUm9uNVZmVkRiX3djWHZvUGZzNk1YWXRvcVlCb210VXZuZmdPRFY1a0RFeGMzRmd5WlAyMEx4U3dUX0J4NGlMMV9SMS1YYWdUdnNXejRoTFVJbnpZSG9YU1JzNUJQLTI2V3ZBRGU0VHZyTzdWc2M1WHppVEdZamN6REtQY1lyMHhyM2du?oc=5",
+      "published": "Tue, 15 Dec 2026 21:45:01 GMT",
+      "source": "PPC Land",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Exa Raises $500 Million For Agent-Focused Search Engine - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQck5EdjFkU2JzSGtoMDJxeHQtNWU0SC1nU0gycHFWRmliaUlSYlJkTnB6NkEzMHJUMWZVdklsQjFvRXdQeWo4aHJsaVpqWjJPVGxjUlp2cFM2VVRaWTZDS3VzTWducFdBbllsXzFsMkZTVEt0elRIRGExY2ZUWjRlZUtib3dVVkxGQ2pYZFVRajNTekxGU3FhR2Q3NHRPYXNXUV8yS2lTX0F6UjA?oc=5",
+      "published": "Tue, 15 Dec 2026 21:16:33 GMT",
+      "source": "PYMNTS.com",
       "query": "agentic commerce"
     },
     {
-      "title": "AWS Extends OAuth Sign-In Duration From 12 Hours to 90 Days for AWS CLI, SDKs, and MCP Servers - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSU5HSXVaMlVxbjJ4NC1MU1BJZlZVWWlZNmNsOFE3ZE0zUi1YejVocTBHZThJY1VKTlVXUXMwOEI1b3ZySUJEeFo1MWpkVC1FSmNmUy0wQ3pkNWtuWTZhZnlNMmdmaVpSMGNKOHBSSXNqQTVqM3JiMElFRHBmQk5zOXpVYk81Tlh4eDFqLWU2MGwwMkkwbDZwNVpla0Y5bzlDM3oyS1NuanI1RzJLcHJyZjcxNA?oc=5",
-      "published": "Mon, 14 Dec 2026 21:05:56 GMT",
-      "source": "MLQ.ai",
+      "title": "MetroTrade Launches MetroTrade MCP, Connecting Futures Traders' Accounts to Claude and ChatGPT - Democrat and Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTkRYdWd6R0NTZWliSS15bHJKSGRqcl9PS0JTNk1BcGtEcXVOZUZIenp0VFh2UHFSOHVqZ1F0OU56eHV3aGNYazdPMk9WS0oxbGQwd3BEUThRSGpsTnl2UHU2WlBicV83eXY1WkF3bFpBZ1R1dmN3TDhUQXVJSkttVVUydVEtdjRMUlFrVTRpRGN0UlRVU0JSRFF3RWJmMnRrYWlKSTVvYTc3eS1wVXQ5WTlXMlRuNEd3bXJFZHBqMG15MUo3ZGxLZGRvZ25scWVRSjZOeUJIUnJVcmpFNmh6RzJCN3NFbi1wa29zX3JR?oc=5",
+      "published": "Tue, 15 Dec 2026 19:59:31 GMT",
+      "source": "Democrat and Chronicle",
       "query": "Model Context Protocol"
     },
     {
-      "title": "InfrOS Launches MCP Server for AI-Assisted Cloud Infrastructure - Milwaukee Journal Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGlaaVV3WWRjc29BRkxkeERUbGxUbTZaNDFiaUtrcWpjUG5fYWhHYll3RWZRR3M0QXBCMk9mQUdRRFJES3AwWEF2c3AzQUtPbDY4NmRWZEE2RW40SEJ4T2ZDc2N4d0VvbUlpbjRQNklRLVByaDc3bWd6R3dXWUNVMWlzUEdDcGYyaFZEbTJnczNjMnNsRlNkTnhTQ3hMOFY0UzM1QnNpMy1oV2pIRVRWX0NZdmtabFE?oc=5",
-      "published": "Mon, 14 Dec 2026 20:20:46 GMT",
-      "source": "Milwaukee Journal Sentinel",
+      "title": "Harbr Data Deal Extends AppDirect’s Platform to Governed Data Commerce - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2QxRERVMWdmd2VKNmlJeUtDR0plUklHNDhCSXMtUE9Ua3p2am96eVBIQ09zRE9aU3BKbjE4cmZpN3hEaEppQzIydVRZTE5Pel9odjRFR09oV1FMOUdHTk8ydzM0ZVhRQmw2aU9KZlVFbzhUOUxSWEFxZWQzWlA4SEJ2dHRBUTRiZExsVHRZa1ZFc2g0enc?oc=5",
+      "published": "Tue, 15 Dec 2026 19:11:05 GMT",
+      "source": "Unite.AI",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "The biggest barrier to agentic commerce is your org chart - Ad Age",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3NkbGpWaktnckdoYzBvSlhPRG1fLUkzZ3FzWlJyeWttTTZXempfSC1tR2FGWDVIRFdUVzBfQU9Ic1A2U3ZJeDN3ZXVxSmpnOWltN1pDWWcyeEgweXpSUVp2NFRYd0M4Vk1uNEVGbHFWX3ZfRmtaWk5rZWFBcTZTSXFRaGJMcGprOVVzYTA4SF80N3BQd1E?oc=5",
+      "published": "Tue, 15 Dec 2026 19:00:00 GMT",
+      "source": "Ad Age",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Altus Group Launches ARGUS Assist MCP to Integrate CRE Intelligence into Client AI Environments - FF News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNamU1aU1VSTJPRE1VVUR4UzgwS2I1SFZOODhVdF9IMjVHREwyNmRGYkoxejh4RXpLbUxySzU4RFJOZHZtQUhfUFN2MlRSMmlDOUhMQTV3MlVjUWRjd0ZHemNMS0tWTlJmSTBmdmJIWnRWV2RncEdJcWhEV2lxRmFscmVkY0ZseFpUcVRsRF9GNzhkdWF5a0VHTmFSNUFQQ1UxV2sxak1zdU1mV3ZoTnRpWDZrYw?oc=5",
+      "published": "Tue, 15 Dec 2026 18:59:54 GMT",
+      "source": "FF News",
       "query": "Model Context Protocol"
     },
     {
-      "title": "Bloom's Atlas Report Shows AI Agents Now Issue Most Shell Commands on Corporate Laptops - HackerNoon",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXFfd0lHRi1tWElqVXFST2ZaOFVPQ09BdDhpck5DdEJ2bXpYZ3RXd1k5UGh0MGlBZThHYVVXV210YTY2b0NsZWluZjYtOGhlc3Ixa3l0bGRCVE1tRlhFRUlCM2lUcXA0MHdleWFFWmtLYlU5VFF6b1d0b1JUMWY4aVg5WlN0VFRsZWtrcHRtRk1IR3RGeVNhWlBUYjRnbUtFUW1uX09id01xVE5aWEpISWdzWjQ5YWxzZkFicQ?oc=5",
-      "published": "Mon, 14 Dec 2026 19:16:43 GMT",
-      "source": "HackerNoon",
+      "title": "signageOS launches beta MCP server for screen fleets - IT Brief Australia",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQODBCb1pfNU44ZWhnby1ybFlLdWtaVHcyU19EVnpwelQ2SmxsSm9QOVRMd2tPV2ZVQmxxanBoOVRKd21ob19tWENINDl6U0RPOE00Y2xXbWUtTjhfUTM5TGJPX1B4R3dvNmk2dk8zSTFxd2VWN3pnUUdYNG1uWTBkcWtRT0FKV0FR?oc=5",
+      "published": "Tue, 15 Dec 2026 18:20:00 GMT",
+      "source": "IT Brief Australia",
       "query": "Model Context Protocol"
     },
     {
-      "title": "Fuelin integrates its personalised sports nutrition engine with ChatGPT, Claude, and other AI assistants - endurance.biz",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWlxanlHQ0xtcXlnbXYtUDVBaktfeVMwMUVkYXBKd3V2ejA2eDRhekQzMjljLW1aS3JwMWRCSnRnclBock1hdzZ3dTlneEVvLXlPTGk4aW1HU0pmWkM3UEVNeWhrS1A4ejNEVk9mamRfR2pmZmdIbjY1MWVTNFBMUkJldl9lU3BvX19LXzNBQWtqdXdlRjBUYm9yRFFsNGVDYzljbjA1YmNwZURCYkFfXzVMTFVTeWtmX2g4Y1owMzBuOHhZSGVoWEZROUprSnoxd3R1cFdWUkdJUVh1?oc=5",
-      "published": "Mon, 14 Dec 2026 18:31:32 GMT",
-      "source": "endurance.biz",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "PostHog Security Incident Exposes AI Keys - App Developer Magazine",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUlZwVnAxeDA5c2l2YWs1NDNnZEkzM19HTXdWUXZSNy1sQ2trS1BTZWJoNFBfVlROVEpzZHI5SWowTFVFWlVOY2szWlpTcTBwdE5jMzd3ZGpGMmZVa0MxLVRfbGRQaW13ZlJWM0syQktFcHFKYTZESkc2WGFWZHRhYg?oc=5",
-      "published": "Mon, 14 Dec 2026 18:30:45 GMT",
-      "source": "App Developer Magazine",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "GPU financing: 3 company stories in 30 days - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BTGRvQTdqZ3RjWmJWR1V1M1dvLUtuYnJfYkRHeGdsOG5DR3dWRjRrN2hUbFhpeXptMnM4bWtCZVFIMXRrWG83SkFLMklEQTZ1ZkM2RkNiazZBNDQ?oc=5",
-      "published": "Mon, 14 Dec 2026 18:16:11 GMT",
-      "source": "Quantisnow",
-      "query": "llms.txt"
-    },
-    {
-      "title": "Peter Volnov: Believes x402 failed because of terrible user experience - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSm1kaDdyYkFUWWFtVFBwLW1YTWxFUTM3eGxOaDdvTDhubllpamtzVFJSRkpMajJOb1JrZi1NTzN1cms0dEF3ZmRzZW9Ec3dqVnpzQzZfc2Z1UGNfcjVaMnJPX1BhZnlmZjB3NHVoU2FCa05iXzBOZmJiZXJ4aGZXMGNjb1dMSENxN2hHMDVKSEp1dw?oc=5",
-      "published": "Mon, 14 Dec 2026 17:26:41 GMT",
-      "source": "Traders Union",
-      "query": "x402"
-    },
-    {
-      "title": "No-Code Builder Ships Four SaaS Products And MCP Security Tools Via Claude Code + Video - Undercode Testing - Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kQXJMc2xkUmo3RjlnM1AzZzZwR0VQUHNLYS1aaEg1aHhuQUxzSDZiZUN6OHNtOUpIYmdr?oc=5",
-      "published": "Mon, 14 Dec 2026 17:21:34 GMT",
+      "title": "Top-10 Spider 20 Agentic AI Milestone Hits Production: Hardening MCP, A2A, and Text-to-SQL Infrastructure + Video - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ET3RIR1g2Yk5scXN4bEdXNUlsTUFNUVZYbmJ3Y096MG9acjA5dzFCTEh0QkZaZFg1bEFZ?oc=5",
+      "published": "Tue, 15 Dec 2026 17:59:34 GMT",
       "source": "Howl.Link",
       "query": "Model Context Protocol"
     },
     {
-      "title": "NRF increases focus on agentic commerce public policy - Retail Dive",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE9ranVQZ1V1R1lQbUM0UGs3bjVVMTJpZ2dPZHBCN1ZqMHBmQ2pzdmplS0I5SnlaWDVnN1liTXV3T1NWTVZQUllKbjlaVWlnMjM0eXBJX3FHZVhWWjN0Wi1DUk9JOXJpczU4R0hmUGhUeHdMZjJrTnlVdzM2Z0dMQ0VPYW5sYmhuWVY3RUo1VU9seXlz?oc=5",
-      "published": "Mon, 14 Dec 2026 16:54:54 GMT",
-      "source": "Retail Dive",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "Axi opens its MCP connection to Grok and Claude - FX News Group",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa0J4ODZrNTVvNHlSTjBKNk8xdG4tVDlNV0puVGxpMWNXdjk4YUx6azVCMVA1SHlSeDkxLWZpWXlOWU13RnB1ZU0ydUsxR0hrS2hyTmVEbnhnVXZPY3hMbFA4MXNaa3BlbUo0ZWEtdVVJT0JOZ1pzS20wanExZlVtbE5YeGhvdm9SUmUwQkpicEhFTWF2dlJNTWh2WXY?oc=5",
-      "published": "Mon, 14 Dec 2026 16:30:10 GMT",
-      "source": "FX News Group",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog - Google for Developers Blog",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZzFLQnNjSE5aaXpIV1NzWXBEaUFZQTVXYzg2WlJjbnd5M2x6YXB0UWh6RW9aUlh5cC0xZUdYU29uQ1RjVFRaRDQtaTJrVHZEOGxWeTRNX2l0MzhPYWp4b3VwaUZleHM0bmJtQS1KdkRYeWYybmhsME5MVTlUcW9TVmpxWkxjNk12UURmZFN3?oc=5",
-      "published": "Mon, 14 Dec 2026 16:19:04 GMT",
-      "source": "Google for Developers Blog",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "A growing AI cannabis community evaluates its output - MJBizDaily",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVVaaUtSckhJV3hUdzB5MG1SZ1pGd2E0U3djZ09UelBueF80SEx0RHFaand2MWp5dm1PTzRKS1lHdy1acXBPbHVhZFhpWFVCeWpZbGJ1WDdwZmQ4VVZhZ1lyV2ZhbjVCYWpWNUZUbmh4R3dwbDYzSlRaM1FqRmNZYnA3ckVLS2ZkY3pSOGxlMnVkZmIxTVltYg?oc=5",
-      "published": "Mon, 14 Dec 2026 15:49:13 GMT",
-      "source": "MJBizDaily",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Hijacked zotero-mcp-server PyPI builds 0.18.1 and 0.18.2 drop trojans - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGtEeFBMR0NEc0htc3p0QlBWUlo3MUxNaXMyejNKa2ZzR1JzWEJYWDJlTEw0M3JlMVlmdGlFTjJyQnBEaTg3ZTNGRWNSd0FCeHlTOHFrT3Zib0RRTEdpaWpjUmlSYXROQjlzTkFyRHFYSGZsdHg3MTN5Vmd1Tk5jVC14UmFSeTNuMGZIOHVuWQ?oc=5",
-      "published": "Mon, 14 Dec 2026 15:12:38 GMT",
-      "source": "MLQ.ai",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Anthropic Builds on MCP With Standard Governing Agent Access to Enterprise Data - Cloud Wars",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0JjZEZ5T0psTUU1SGRNREVmYjJYaVEwZ05SRDRkamEycTB5UFR5X3QwbzFBdzFyMjJWUDNIUFp6THMyVi1fYmFDRGEtMHFDQXdCMmdGX1czeU5VVkhZYVFjbjFRdUQxbWJpX2JPeVgyWk5qZEF2U1VmbWlWQWNnck1DWTJ2d2NhR1BJbVRSb2JYbkZWc1dXd2JJX0RUQkEzYlJkQU1scmY?oc=5",
-      "published": "Mon, 14 Dec 2026 15:00:00 GMT",
-      "source": "Cloud Wars",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Livestreaming Analytics Platform Streams Charts Brings Its Data To AI Agents - Net Influencer",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDVoRUV4Q3V6ZkZQLW5pY3J4bmxqMlpHWDViX1BpUUR2ZHFWSkNNYzY3cTh2WjlIVUp2T0RXLWpXMXVPLU9YSW1UcWZpNEJYb2RrZU94M2xPV0pTemtXNjJYdFRISHo1MmlkbGVRWk8zSENERDlGTjFPcDZaVlpDWnFLazFlNHRTX2ZTdWs0RmpueU1XS1NINFprSkVaODNFdHVTZ0hINVZpSm8?oc=5",
-      "published": "Mon, 14 Dec 2026 14:26:29 GMT",
-      "source": "Net Influencer",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Zotero-mcp-server release hijacked to deliver malware for Windows and macOS - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12RThOczBDbkRzMlFTUDRqVGY3a0V2TjVLQWNreGp4MThUUVdLX1d6TDhmSzhVUDFUV1YxVU1XajNlaHI4UkNnRDBqZUVPU0RFRFBEUm5kWjBwak9FYjZ1S3N6dTZtb0ZKT0FOazY0QkdoX3JGel9zUjVB?oc=5",
-      "published": "Mon, 14 Dec 2026 13:57:56 GMT",
-      "source": "Crypto Briefing",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Agentic Commerce Gets Neutral Rails To Transact 12/14/2026 - MediaPost",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOU5qQThoMG9QVTNwTVBybWRkei0tbm8xTkxOOWwyMWRDQ0FwUG9EVUROcVZPbkdzeFRtSDJTVW9UUTVSRHpjSXVWZTV1YWxrNHhKRnZJbUZnMTJnb2lHOE5oLURoSHgzNlpNSVVzclRnSzJoVHVTdmthRm1nbGp1U1VYN0FGSmtaN1EydjNXS3U4UWQzbjhLLXN4dGVwcUlXc2xNc2NKUVY3UQ?oc=5",
-      "published": "Mon, 14 Dec 2026 13:31:49 GMT",
-      "source": "MediaPost",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS - The Hacker News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIM0F2YTdHZHpDdEh1eW9iMjNYMnpjWFk3elRnYjJvd0JINFpQTVdudERzZEJ4clU3b1BJUDBFdXRkYW1mRFE5TWh0LVMyZmFEaXBDajYtcUtLZDh1Um5OeWNMSXNqeUYwdnJUZW1TQUQ1NUJBMnBNVGgtU0JNQQ?oc=5",
-      "published": "Mon, 14 Dec 2026 13:16:00 GMT",
-      "source": "The Hacker News",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Crawlability.ai Expands Platform With Google AI Overview Monitoring - IndyStar",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1VfQWwxaGotdk14dksybUFOeWRyaU93OXpzc1hJMzNwaDA2cE42Zml0dmNEQ19GUEdHSzVYRThGWU93MHU0VGUxeVFPUU1TaElqM29FV29ibXg1dGc1cjZCT1FkSzhMUFZIeXdCekRwV1NjOFpzQUNXSW5CT2RYWXM3U1Q4azQ1S01LZjRrUi0wVlZoOWNKRU9Dc2g1dGdWY3dLRkZCX0dfUHZlU0R5RVJfcWFWb0dheGE5bw?oc=5",
-      "published": "Mon, 14 Dec 2026 11:48:03 GMT",
-      "source": "IndyStar",
+      "title": "Make your website AI-crawler ready with Cloud CDN - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmg0WkRscDBFU2Z5bDVON0trZEI2bzVzVzQwNGRObnFLaEI1QjRzQVN4ZlJSMnJfWEJoRUhzTFkwOVNJWHVTYTF2RlFnUjlmb2RySGFEOVNZLUoya3FkSmZqYjRsa2RCVTVGcTRlOGJDOUhCazdBX1U1Nm5sUWFxeVBpR2Z3cXdhVWtrR0Z3aWRBX1BOMHgwbk5UdDNQeGIx?oc=5",
+      "published": "Tue, 15 Dec 2026 17:40:01 GMT",
+      "source": "Google Cloud",
       "query": "llms.txt"
     },
     {
-      "title": "OpenID Foundation and Gartner test AI agent security - The Paypers",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTnVad0lXbjdncXU2bGZSeFc1a2pUdHMzSTAyWkhaSVdtX3BzSkFkcm1Xd3ZzYTZNSnhYX3lQZ1JIZkdNR3Zwd0RKQXV5S1NpQm83azExeHp3LWU5Wi03M1JmOUZGSk9vVFNpZ0syQVk0SEFBbG5sTUZNWHJpSE5DSkRCZFVoVUhabjhxVmJodXpmc3gyUjlHRFE1QVo2Q25uYnpJb3R4QU02enY4dDZQaTBB?oc=5",
-      "published": "Mon, 14 Dec 2026 11:29:04 GMT",
+      "title": "ACI Worldwide Unveils ACI Agentic Commerce to Help Merchants Win in AI Shopping - - Enterprise Times",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ3A0a1JZZUMyZW5LcTFtVWdndkgzcFM3ZW5Jdm5tbndhSjRwT0RoTjVPOHY1cDF1U3BPREtuVVNFa3ZKNlgweURsS0d6TUxmQ1RkdzNfTXBlMWRkakU4NUxnQnhETlZOT2pOMllHYXJtMC1hbWRMQUZzczRlRjJBTG5aNWpaRkVpTUZWR2hXTUU2NlNOUHRHbkFIbTcwdTU5YWMzZXJHSEktQzd3NEdrUjR6OTM0b2piNUE3UUJBaWJIRnc?oc=5",
+      "published": "Tue, 15 Dec 2026 17:20:52 GMT",
+      "source": "Enterprise Times",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Why AI Shopping Agents Are Problematic - Knowledge at Wharton",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1pNTTlXQUhYVmhGQVEyWEU3VG1NSUdUdmJYTTRVZlh5VGNZRjY3cjVLY1dzZGs1elYzNnZJYzZaUDZtc2d4ajM4QnZtNHJ0ck9nR0t5U0owMFpVa0s5RzlRSm1GYVpGS2JvOWV6RnZWR1AyWGc4cGNmZHJqUXhlcFI2UHl4bHpFcXNJ?oc=5",
+      "published": "Tue, 15 Dec 2026 16:43:59 GMT",
+      "source": "Knowledge at Wharton",
+      "query": "AI shopping agent OR AI shopping agents"
+    },
+    {
+      "title": "Agentic commerce in 2027: a new sovereignty test - The Paypers",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHJzSkFDdDZWb1FDQkpuMWtQSDEzd19VbllnUmxWM2YtWFNIU0ZiYzJiVDJNVUdUdkxPM2E5WjZ4SE9fQWdIOFhJemRhejVfNUF3Vk1NTFowblFWVGFMTXJZUGdzTWZQNVRDUmhDVVlGNlhKQzB2MWVNczdDTldTaEIycU5TX191V0lpcEJ5Vzg5dWlWby1wLTRPVDYtcmNWM3JEY21DUEU?oc=5",
+      "published": "Tue, 15 Dec 2026 16:16:23 GMT",
       "source": "The Paypers",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Emirates NBD Introduces Agentic Commerce and Payment Passkeys in the UAE - TechAfrica News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWUQ5S1VwSUllcGZ5N05DSkJJdVJSZWtGdzRsYTFsb3lDaWMyQkF3clNFSXZNSzBLdnVKeHJxaHJWRDl6bHM5YzhoMVZtdkNvYlBzMWEwalRlWHpPR2h1N1k0SGZoWGpGcVhpa2hlTERCTnlBemhsWEJPNS1TSHBpVGE3anY2VXhvcUdleW9qT0FNcU0?oc=5",
-      "published": "Mon, 14 Dec 2026 09:02:41 GMT",
-      "source": "TechAfrica News",
       "query": "agentic commerce"
     },
     {
-      "title": "Urban Software Launches Free Online Tools Platform With 50 Tools - The Columbus Dispatch",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVpiT2djS0pGbzNyTng4azVKRzg5eGtTZ3NaTlVDVnlLdEpCMHNRMFFNZlRpWHdDWVlJU3VYbHNkNGZrWG5KeHNsOVRtcFpIU1ZwQzluLTdCY3R5YUlXbkUydnZjMVB0ckNXS0p4TGdReVY0NFFkQ2ltSENkMWFLRXJDVkIzbVU5dDFiVnJMMkNfa3dEWm0wWmhSS255TVVGVDZoSm9pb2tpQWg5dUVqOWJwQ1ptN2xo?oc=5",
-      "published": "Mon, 14 Dec 2026 07:48:11 GMT",
-      "source": "The Columbus Dispatch",
-      "query": "llms.txt"
+      "title": "Altus Group Limited Launches ARGUS Assist Model Context Protocol Connector - www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTFVMeS13OGJzWHFycnRFcDFqaHNlVUZQUDRoSEVJWGgzSjBPZ2EwT3ZXbVF5MTRVQ2NGdF9nclBKZEZDc0JucTBiNm0wa3ItSEV1MkFwR01lelU5ZWNwYloxV1JJYThtbThXYktpUW5oNEE0T0d2WmJjQWdoR3pmN0Y5OWh2SS1ldjJ3NEJTUVhuTnNuSVYxT2VIUThtb0hhNEVwcUhHM1BxU2kzLV8zQWE4aWljR29DZklWX2haUm9KX1huQnc?oc=5",
+      "published": "Tue, 15 Dec 2026 16:06:15 GMT",
+      "source": "www.marketscreener.com",
+      "query": "Model Context Protocol"
     },
     {
-      "title": "How to Scaffold an MCP Server Without the Boilerplate - Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8wN1JBVmtSQmlBdmNQV2tzUmQwakxjX1EtQ3hhcUJ1YTVRWkkzdzlHaTNhVTczcjJfdGNz?oc=5",
-      "published": "Mon, 14 Dec 2026 06:29:25 GMT",
-      "source": "Howl.Link",
+      "title": "Liftoff Mobile Inc. Launches Creative Intelligence and GameRefinery Model Context Protocol Server - www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYTBLbFlJYW81U056ZW03dE5SQlFqVXVoWWxlMk9TNElQTllWVFdUWWJhVjZtYU9LdHNPTlREWk9SNnJpODJkejlXVEFhcng4bXJsRTJ1NENGVE5TLUFhc2tkSHZZYUVEOC1SODY5dGxKSzJfTzJDM2daLTlnTUdpcnNEV1N4a3JBbl85U2lzRTZseFJiQzFkMUp2Tlg1bk9Nd3JKMm13S3hRbFdVeGNZOEhRRF8wallfdDQ0ZldPT0V5aTF3M3JoeDlYdVRQSkdCZWhnSTdRbVN5MGlzZWxodlVYQQ?oc=5",
+      "published": "Tue, 15 Dec 2026 16:05:38 GMT",
+      "source": "www.marketscreener.com",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Salesforce on How Shoppers, Brands Teamed Up for The First Agentic Holiday Season - Retail TouchPoints",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3NXa3paT2Q1Yzc2U1RudElwdFZzZDlhWF92LXRUZThrSy1qRTdNWUtCTEdDaGlObnQ1WUtMUWtyYXNVZkJZUDdIYURoWEQwV3E0ZE9LU2RSakJiLWpVNldSRjVBUG9TTW9faWVCUWdjcmJIdUJMTUx6NjNvU0Z0OTU2Vm9OWGtxdi1ZOTBIdHo1ZzBUcDVGaGtFYUlCMldCeGVxRjFfdU95LURlX01FZ0l4Sk9GajFDdkV1aFF5dXRLOXAtYlE?oc=5",
+      "published": "Tue, 15 Dec 2026 15:53:22 GMT",
+      "source": "Retail TouchPoints",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "LMAX launches new MCP server to bridge AI and market data - The TRADE",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSk0xdzF6ZTBTMF9FWG4zLV9JX0ktZWdvRzZCNkhJY2FsYUZnRTlmbW5JTmRlWDJUenA3c0pIYVRnV2JEYjNGNDlyZ08zZ0Jhc2tWb0RGQ2hpcmNWZ2pFTkRrNl9peGk3enEyRGZqX0NDNjJJTnFXYmc5d2dWc3BtYnFkWno0S3ktMHdtUmMtSEM?oc=5",
+      "published": "Tue, 15 Dec 2026 15:43:56 GMT",
+      "source": "The TRADE",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "75% of Marketers Say AI Agents Will Reshape Shopping by 2028. Only 4% Have Built for It. - ADWEEK",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT2NXVU1PTUpMTHdVbG1UZUtmWm5FUFNjalI0VHF1bEpXRzdBZG9LXzc4Sl80a3BORVBNdXN2M2liaURObjNHT3huNDFCMmdFSlNxd3ZRSWNENzlZcU84b1dldXNObHRUV3JUNGU4cEJtUWhRNW52c21LMlFiZ1NKdTRsWFpUSXUxLXM5TzFnaWdRWjJKZWhjU1N1cmYxRWtINk5KUXl1aGNiWDNYRHRiaW5FWVB1c2ln?oc=5",
+      "published": "Tue, 15 Dec 2026 15:39:43 GMT",
+      "source": "ADWEEK",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Retail TouchPoints.com Reflections 2026: Testlio’s Summer Weisberg - Retail TouchPoints",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkVqeWVNM252YnJBQ1pXbFB1dy1CeElmb0JUZ2JaUjNic0IxZXRWaVJrUTlkNDFXanBhWDdfVnNtcGhtd09QWWdKZkh5SXdvSnNNY2FWekV4ZFRwU1JET0xMbk9WcWtJa2thbEthMC13WGZCNFB6ZWtCbWZNNGk1V1drSE92Ry1ZR2FtUFBkaVhicFpyeEhiV19xeWhrN2tVM25ZeFptY09TM1ZlVGhRR2h3alJGcFJxZUdqMHpnRXRyWVZf?oc=5",
+      "published": "Tue, 15 Dec 2026 15:03:21 GMT",
+      "source": "Retail TouchPoints",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Wolf & Badger and Swap Commerce Launch Agentic Storefront - MarTech Cube",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVlGbnFRTjRkbGlWX0toaXA4WUVja2c0Z2Q5Q0hkdFdVOWtiUjVCRHRVMmgzV19fdEQxTWJsZUVUdk0zN2F1RVppMUZTTVBQSThpNlhjanJLNnFFMFJOWDhmcjYtWWlTVTlmbVgwaUNzQVlxQm9LU2FOa0RoaC1zLWxFMWxvbFYxd2dIcA?oc=5",
+      "published": "Tue, 15 Dec 2026 14:59:04 GMT",
+      "source": "MarTech Cube",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "FXCubic Plans MCP Server Launch in Q1 2027 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONFBhVTNwUXc1VktFRHRPVkI2RHlUdEdoY2FkMl9BbUFTeFg5Wlp1OGsxLURCQ01aWlRNWGNVN0p3SFlHM0F6Z0l5dVVPUnA3R3M2UUZSR3JwOW1uRHUwSDlXMEZnb2ZsTHhRaDdyTWZOUlRFTEVHTHdnZkE1c1dnOFNCUkJuUU5kT0dZdlpKOWE4Z3BwSzduQVd0ZUlObm1QMEd4dTlfQQ?oc=5",
+      "published": "Tue, 15 Dec 2026 14:55:45 GMT",
+      "source": "TradingView",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "FXCubic to Pioneer AI Connectivity in Liquidity Bridge Technology with Upcoming MCP Server Launch - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0xDZmQ3a240MFJBemZNRjJreEw4MXZGQlM0am5SOEh6RnZWXzFDa1R1QUFHbUxMWXQ2V3I2Z18wN3dVZnZOUTFaZDQzeXFmRlBsMUNDVUIxNjBPUkJTbE8yTG92dDVnNWY1R2JETmtSdk1kYmFFS0E2UzRmVkZQNmNUb3J0Y245ejNPUjJjbjUyYlZDTVc3YXlINzJNTzZCS2FZZ0xCbmpwYlhoeHJZTG1YRENqNUc2dWt4bEgtT0UwYUxlU1ZV?oc=5",
+      "published": "Tue, 15 Dec 2026 14:55:40 GMT",
+      "source": "Benzinga",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Pipe17 Becomes the First Anthropic-Verified OMS, Giving Claude Full Context of Every Order - The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOazIySlRPMDRmTllfZ3piWXlPVWpKcW1DUnp2MXZMM2Z0eXVvZXI5UVlDX3lKY3N3LVdJYU8yYmdZSmxMa0h1MnBLWTA3emhDd0tkaG5qZGwxZU1kOWxyN1BWNHJvME9xaDc4ZnlPS2pWeHRidWhVWGk1SGRFN0RtSnR6QVNKTkJNUkUyOEFBS29wOUVLOWtPYU0yLTVnYmVWV1duUWZHdXpCZEdaWFA5Ylc0NnRONlhuUHlqMGZFckVQYUdNUnZMWDk3T1R2Um1zcGJ0X25nTEhPSTlSR3ltSmg5YWtZUQ?oc=5",
+      "published": "Tue, 15 Dec 2026 14:50:29 GMT",
+      "source": "The Des Moines Register",
       "query": "Model Context Protocol"
     }
   ],
