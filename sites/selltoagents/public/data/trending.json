@@ -1,195 +1,182 @@
 {
-  "updatedAt": "2026-12-22",
-  "generatedAtUtc": "2026-12-22T12:56:23.172Z",
+  "updatedAt": "2026-12-23",
+  "generatedAtUtc": "2026-12-23T12:38:32.419Z",
   "geos": [
     "US",
     "GB",
     "CA",
     "AU"
   ],
-  "trendingBrands": [
-    {
-      "query": "ollie lawrence",
-      "geo": "GB",
-      "traffic": "200+",
-      "brand": {
-        "name": "Ollie",
-        "domain": "myollie.com",
-        "category": "Pets",
-        "score": 57,
-        "grade": "C"
-      }
-    }
-  ],
+  "trendingBrands": [],
   "trendingTopics": [],
   "news": [
     {
-      "title": "Amazon, Instinct launch agentic shopping - The Paypers",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNejJfNTRxcndNWERielAxbERZVDFXZVJzQkV3Rk9lWVBldGgtRnNES1lXQmlaY01tNFhDLWxheDMwbGUyN1Y5a1ZmRVNPSXpQd3REbE9PM2dlT1JMUjctNjRCSDg5cUpEcjJuYjVsaU9wOWVTRlNKeGdaRzFWOWFDR1RGQkZGckFlNzVJZFBzTkozdDU0bVJWNF9B?oc=5",
-      "published": "Tue, 22 Dec 2026 12:49:31 GMT",
-      "source": "The Paypers",
+      "title": "My personal AI assistant booked a Thanksgiving morning tee time, and I will never book one myself again - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmZxSFpDd2lBdGpvYzk3aTMtcEpBckhXZ1ZJQlRObzJjQUlvc3E0N25aSllVZHNBZjlKMEg2MFh0V0lwZjlzeC10bHg3V040aF9NN0l4am8xbnJ4RDAxTTZ6cUNxV01KSkZvZHlZdlpra0Znc1ZpNUx5UmFVQjZiQ0VJNzRaLS1UZ1VuV2ptcw?oc=5",
+      "published": "Wed, 23 Dec 2026 12:00:00 GMT",
+      "source": "Fortune",
       "query": "agentic commerce"
     },
     {
-      "title": "A Year, Not a Quarter, APLE at $18.40 - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZlFVZDg4a0xSNjR2RFF1bFJ1d2ZYLV85RGpXdkNiaTZYMzQwNFV0QUlBOVpnT1RUNTBPLUYxdVlYZjNQaEVzcmNWbFpKY3hWeXdqVlRNMUNTd3FxT0hHZlJOXzFDc2diTzgzOUxnZ1dNeHlSUGtSREVJR3hWRmowZ0NBemJ2LTBUY29MUnRUdEtfbHNMc2pJT1JseFdqMm1ZQ25jSA?oc=5",
-      "published": "Tue, 22 Dec 2026 12:45:11 GMT",
-      "source": "Quantisnow",
-      "query": "llms.txt"
-    },
-    {
-      "title": "Wendy O: NEAR Intents becomes first cross-chain payment option for x402 - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkFGOUdoRThzWkZFVjJ2RHZkR3JmQnhWTGpWV3FJMy03bjhLdm4tLTFPOWpOY1hwZjF0ZXIzWDNmZ0VNV3lsNHR2aVl1MjdJUmEwNDBVcFgzR1NPUmpQUm03UFBNZlNiV0Y0UUZWSVV1cGl0bXhpTDJoSnFkODZvUXdHOVVZTGViTzNQaw?oc=5",
-      "published": "Tue, 22 Dec 2026 12:08:42 GMT",
-      "source": "Traders Union",
-      "query": "x402"
-    },
-    {
-      "title": "cTrader Joins GitHub’s MCP Registry, Giving Copilot Access to Trading Accounts - FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaDNjN1BJenBqa1hDYWtFUE93Z1MweU9aS2FHbFNMT2d3bGhQcDA3TUdramhfZmkwYkw4T01pZGUwdDdOT3doeDFoV211S25KTkVwT2pabUo1cU9xOWN5Smdwa3JRc3RpSXN1R3BPX1pabFNTbkVYRnJTc1NjY2NVWEpkQnJybmlHd3lELVN4LWRKNEdNZFB0TUllc0UwSTEwYU5Sdw?oc=5",
-      "published": "Tue, 22 Dec 2026 11:44:33 GMT",
-      "source": "FinanceFeeds",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Google Removes Blog Post on AI Impacting Website Traffic - ForkLog",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLTQ2N29rMnpSNVQ5ZndudXhjdk50WmlTWW9WdVBlRU9hR0NpQVBQTGFldFZhQ0pOZUpGVHZveUtjMUtBaktKZ2FYSGRDcWt0dmZaY3FIZnNwY0dDNkN2TWlsdEFTaGJuU0xiUXNqWkJlWmZzWnZlaWdVNldTMHBQWGp6WmJjSlE?oc=5",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "source": "ForkLog",
-      "query": "llms.txt"
-    },
-    {
-      "title": "Razorpay Launches ACE, a Gateway to Agentic Commerce for 5,000+ Brands - TheWire.in",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWlVaDNDWm16R2ZBTmxxdG90V19Od0hCMzhwVWx3MURQd2lBRWdKdVRwZ2dtd3lHaXRybEpNZFdyM2dJZXY1a1loUlI0QnJ3LWo3SmpiSFlKYjJrYzRyNFg5WW1hR2RMdjRWMHE1RkRfU3E0aVRTOTF4QThQZUxiYXBKT19vaU85aGZ2dkIyb3BvMnNuSVp6SFd2bnROb1pfLWp4OFYyaFlud9IBrwFBVV95cUxNVXFudHEwNDRlSldTQkF5ejFqcGJhUHBURUdiWDc2OWdxaXNyYUpkV2pidHNzbWUwbkpUbTJodGZTampndEt6LUt2SGd5REp2Tlk0RncyVGNnanUzVDB3eWY3Rl8yLXhOZEVENE9aNEJNMEhfU3dKWGdDQjN6Rjd0Vk0wcHpsdWRUakhmQmRxMWwwX0dDeDNmMnRTbm9teVhiNDh0ZWdNVnZ2aTFMZWR3?oc=5",
-      "published": "Tue, 22 Dec 2026 09:13:04 GMT",
-      "source": "TheWire.in",
+      "title": "7 Moves That Shaped Agentic Shopping in 2026 - ADWEEK",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNjU0dkVsQkFIMzhfV2QzamZILU5wR0pwZklaQWdQSkxZV0Vzdm9Ga2V1bHBmRklXR1VsaDR3dFBWdFZvaFJSc2pDU05rZFVZTmwzVkVycDRYMHZzQjRfVmNMdWQteHVLVUpfbGlJTUhZNV9tUzM4T1prU25seDR1ZnMxRQ?oc=5",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "source": "ADWEEK",
       "query": "agentic commerce"
     },
     {
-      "title": "Google deletes its own blog post after admitting AI search sends far fewer clicks to websites - India Today",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0xRbDkyVDFWZmFkaUl3TmFpSzV5blhzb29Wb3ZkT0h6SU1pa04xV0k2WnhIYVJWd3d1ZmdRWXhtZnVsZjlOUndVMTJBVmtXWEtlMzktcjRGZWxnVHcwYkdGYXZxT25MYzgyOFpwWVNQSkpmcDM1dXFuMWhKNVlSVmJpbDRVaEZnRWdQZnl2eEpCVmRMZE9uaUxTNFdDQml3VkJDNHI3LWRSS1B2WHdRbWprMDh4cWttZlE3R3pOMNIBxAFBVV95cUxNU1AzbWdMTUs2UWNFM1F5TzAyNUZTU2p5clNzenhsaFQyMXBTQjE3S1dkOGkzMC1ZS3J1OTU5Rkp3eThWQlRpU3BSTjY1Q0V2Nk9aVHNjVlF6eFlrcWFsa3JvOHFTX0E5UWxRM28wMnQwRUFsbGw3UUhaMFdEYzVDNGJsRmhLOUtSREw5b1dEc1dyRDJuVnZjTU5VOTFnTm51Y2hmbHN5ajJiX2k5MlZUSGd2Rjg3ZmVVTVBhNGlBWXR6blZj?oc=5",
-      "published": "Tue, 22 Dec 2026 08:33:20 GMT",
-      "source": "India Today",
-      "query": "llms.txt"
-    },
-    {
-      "title": "Fashion’s AI shopping agents need a better brief from brands - Glossy",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QZHRiMVhnNUMwZi1halhtUS1uQW1WTlFybFBtTHowYk1BcnZoMkhtbS1qeGxLeE5xY19TZFdQVWc2STZmZmk5cTM5TWJxYWFDS1VJN0VlNmI1VHpIbHpzMURLVEhRcWhMNjA3Q0hSWXdVYm1IS1Q0Wk1KUVA?oc=5",
-      "published": "Tue, 22 Dec 2026 08:08:14 GMT",
-      "source": "Glossy",
-      "query": "AI shopping agent OR AI shopping agents"
-    },
-    {
-      "title": "Google Deletes Cloud Post Saying Far Fewer People Click Sources - ShiftDelete.Net",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWFVWUUw1bXhrRkd1TUNVdmFHaGRQbFZQTG10TmJTX0RITXFrQ2FGb2k2X21NV2o5eXFSUFVCc0xkWDBTN0JJd2NTV1laSS1OQmlWS2RSUEJxV1puc3Vfa3c4aU5CWFRsWGpORU1aYUU5ZFBiTmhScWZ0MFZYc3R5WQ?oc=5",
-      "published": "Tue, 22 Dec 2026 06:58:14 GMT",
-      "source": "ShiftDelete.Net",
-      "query": "llms.txt"
-    },
-    {
-      "title": "India overtakes United States as ChatGPT's largest market as users double - TechGig",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXVvUjhvckxyTnVEd05tN1dtWk9wVVZmWFkwUXhCUmVIZ05Oc21LdzhwMmg4R0lUN1N1Nm1GeUNDazI2OGN0aERfWGwtUVpPM1pkTnVpWWZ5Z21TcGtOYU9KQzEtNmhRT1JLbGk1QXNtYU5zbXhqMmJGaUstSldZMVRhbnhic29XNFZxb0ZsVldzaC1TX2ZtcDVyaThTcV93TnBJcDlwa2V2eVhlOUxwNVNvVk5BT03SAbwBQVVfeXFMTTZJdlZQWFdDVllVcHJsX3dBb2E2WFJjdzNXV3RMd2daZ2xvcHZmNVdhX1dYWDhlR1k5TkJiLW1Qdk5sNEpsUHhJeEpGRW9odnhQbmdYZlRqb0ZlTFZtSy00SzBaMHJKcDk2Q1lreDk5Y3lUWHZIQmJWaXFNWHBDVVRESmlQQ1pWM0NTVWVQS1hTSlNlRDhaUE1oajJxSm5GZi1rMTNRNTRDX01PemxHb2J5SG03STc2LWRfTmY?oc=5",
-      "published": "Tue, 22 Dec 2026 05:03:45 GMT",
-      "source": "TechGig",
-      "query": "llms.txt"
-    },
-    {
-      "title": "PrusaSlicer 3.0 Enters Beta: Local AI Control and Greater Extruder Control - igor´sLAB",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05ZG5sVHFIdmgyeHJzbzRpR0xDcjBTR0ZCNEZqOWFpOXhNSXZ5VWM3S3Nmd0p6aU9uOUZ2MEdCMHBBejlQQkRRUlhOQkpnYUw2bFh5d3JzMmg1NDdpNXQwRWYySXl3dWhQbFRxUkJzZFhEYzNBeVd0OW5LQ1I0Mzg?oc=5",
-      "published": "Tue, 22 Dec 2026 05:00:00 GMT",
-      "source": "igor´sLAB",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "How retailers can prepare now for an agentic future - EY",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXzROM24ySXZDeVQ5WFVESnlNbzlNc3JkSi1YLTZNSmNaVkZ4cUNkdGFuYWZ4b05XYkRaWDRNOHlrRjZwUmJBZndFTWlTeVNvSjQ5LVJEYkRSVk5iUk5LbWh4d01BYmJwZllCZWhVYi1PMndfdTREM2lwc0VtbnR2VVVnT1ZHUU0zZVZnWUx0M0hRR3ljc3NMZW9NWUFhazNIb1dwNzJMYnQ?oc=5",
-      "published": "Tue, 22 Dec 2026 04:53:31 GMT",
-      "source": "EY",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "MCP Valet Reviews: Can This AI Tool Simplify Automation? - The Arab Tribune",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdUszVEhadVV1N1gyUlNYeEJwa2Mtcy14Tlk1N0lLT3VmZEFsMmp2cjA5TGVYc21fbXBTTzE2NEd4dUQ3YTFHSTNCT3lhRGNQeWJnUEs4c05lODltaWJqRldUbGNqMHF1RnV4S0M1Sl95X1JRWEx6NnpwRGljc0Z4cHRvMnk4S1p5ZTByc0E4eFM2MjFxTFBwWGtFLUlwR1VHaE9SSVlYeURkcktaRkt1VzNXcmw0OEcyWGhoTGxBZ2RpZ0QxaDBKMTNuTzFReEtVRE5HeWM3SWZSRlUzell2MQ?oc=5",
-      "published": "Tue, 22 Dec 2026 04:01:45 GMT",
-      "source": "The Arab Tribune",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "A Google team admitted AI answers are cutting clicks to websites, then deleted the post - TechSpot",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUVE1VVJFWWxuaV9TbXZYLXV2bWR2eTVMR0hjWG5VUy1MMm0yYXBjbEg5eHBnWERna2NVUlBObXF1SFp2T3htRE1KYUc1X3IxdWV2bFFJSzU3LTRyM1phQVBQeUNMTWhadmFUOFpNeWpIOWZ4VVlFVGNSUWU5Nzk5c3RmQldEODhyTXNzVDRfUm5xaWFjTjFGZGt5c1VWUQ?oc=5",
-      "published": "Tue, 22 Dec 2026 03:29:00 GMT",
-      "source": "TechSpot",
-      "query": "llms.txt"
-    },
-    {
-      "title": "Osmo Film Set MCP - Newsshooter",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fQ2h5SVNvNXEwMmNtWmZ3LTNJeDdZX1p4bnRPSFNaaG1CclB1MzZNaUtvVTRaSTVnX1JPbVNZQXNWUi14UVNldHNpb1E2d0xsOTkxWGhDcW83MXpHb2dJdHItX0RZdmlY?oc=5",
-      "published": "Mon, 21 Dec 2026 23:55:11 GMT",
-      "source": "Newsshooter",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "x402 merged a specification for cross-chain pay... - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaWJiTWU0NEFyczJoaGlRUWVLNloxbkRZc21PcHhTLTJEVWVMd21RbWlBYmIyX2xiUkR0VFU0cU52RXVackFxcG9Gb04wTDQ4Q3VKU1l3Zm9SMU1id0liNDZMQjdoVUpLV3hhZ2RzNUVoWk5TUVdURndWcmRVU0pVVml0N0xvQmF2VzBHdjhyeE1nLVRnYUZtTWgzYlk?oc=5",
-      "published": "Mon, 21 Dec 2026 23:40:09 GMT",
+      "title": "Shibarium processed a 1,000 SHIB payment throug... - Pluang",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORmY3U2UzUHJfQUY3dWxhM3VMOUZMVDdaVjROeFVNZmt3Rkp3TGJrbWMxWnVOa0lwS1BWMzFLbEpfbG1JamtwbXc4c1pCWDZqeGZ4eVJHcmFTTzByQ3c1dzAxNWpiRlp2Rm9CckRHSHJmaFlFdGlfQVRJdU9IR1haMmVpcw?oc=5",
+      "published": "Wed, 23 Dec 2026 10:06:08 GMT",
       "source": "Pluang",
       "query": "x402"
     },
     {
-      "title": "Google Cloud blog post acknowledges AI search reduces website traffic - TechGig",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3VBUUZ6TDBwLTdsRTl6SnZrSl96WEw2UllnSjRoZGVyc3NCZmMwRFVXSWdRVXdQWFdWdU01NUt5WkJrRmhkR0U3XzBDei1uSmtWWWF4TXNiY1hBZW5JQmVDZnB3Nm5ZOEtBcHpuSFJoSVVoVGY2bXRSY09WMjRvUXdDN3FRTFVvQURtS2djdDNsMGwtRnUydTI0RGh3ZTVud0JNY2xxbWR4QXB3UDAtZ2c2THY2blV50gG4AUFVX3lxTFBDdUFRRnpMMHAtN2xFOXpKdmtKX3pYTDZSWWdKNGhkZXJzc0JmYzBEVVdJZ1FVd1BYV1Z1TTU1S3laQmtGaGRHRTdfMEN6LW5Ka1ZZYXhNc2JjWEFlbklCZUNmcHc2blk4S0Fwem5IUmhJVWhUZjZtdFJjT1YyNG9Rd0M3cVFMVW9BRG1LZ2N0M2wwbC1GdTJ1MjREaHdlNW53Qk1jbHFtZHhBcHdQMC1nZzZMdjZuVXk?oc=5",
-      "published": "Mon, 21 Dec 2026 23:25:55 GMT",
-      "source": "TechGig",
+      "title": "Preparing for agentic commerce: how Shopify’s Poppy protocol turns storefronts into AI-readable catalogs - Marketing4eCommerce",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRlVBbXFlOG9rNnIyaVZEekRDUHRVcDFsa20ycEZHbjFBWXdwWXkwWXZPMXFwd1U2cG8tQmdvOXhGWWI3UDZlSUJTZWJNNkFFVVMzUEs2MkdDX2hYMkxFLXd4NU9VMnFrZ2RxUURrQ2p5MzQ0d1JfN3MzRUNra2dBYkxTUW1jbEk3d0pKT1FGNU1ZQWM?oc=5",
+      "published": "Wed, 23 Dec 2026 09:58:41 GMT",
+      "source": "Marketing4eCommerce",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "ElevenLabs Releases Free AI Desktop App 'ElevenAI' Combining Meeting Notes and Voice Input - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NYWFKUWZ5UHlJeWVCQnBQeU9Odkp5VklJZG41ZHRCMkN1M0xVNEtsME5GemR0Wm1XRlJhemcwVmoyNHdncnhfb3k0NVFkeGFDLVN3UklqdW04Y2JxRlFkLXBzSkhLRVlZb2c3akxxWUZFTWpCSVE?oc=5",
+      "published": "Wed, 23 Dec 2026 08:55:00 GMT",
+      "source": "BigGo Finance",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "AI shopping agents split retailer visibility in Singapore - Australia",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb3NzTXJCWU9zR01MMm9pRFNTZXNUTnZDUXpuNURTbVE2UHZfQTNuRTFiOEM0VFJWM3otZlY3QTJ4SG1rcERMR0JFZkI4SDNxSktCUmdJQ0xhWlJnVVFIV29RYWFVc0s3c1dhdk5SUWhfRzhPVWpZaEFnOThHTEJ3M2JVODlySFFoVnh4RmNfM0d0Mzd0M0xN?oc=5",
+      "published": "Wed, 23 Dec 2026 07:08:00 GMT",
+      "source": "Australia",
+      "query": "AI shopping agent OR AI shopping agents"
+    },
+    {
+      "title": "Optimizing Retail Data Feed Refresh Rates for Agentic Commerce - CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeTlXRFNkRnVCandsTURQcmtZN1M4SG1UYUwweTg1ZlRqMUV3cTFZT2hxREZESzFVUVlYSEVPRmJzYzExUXdmS2ROMEg1ZmhINGpuWF9wRk9Lbjc5YWszZnBLeF9LWEVmOUVuam1VYndvMTFxZmMwOXVCSy1Yc1NnVGZ2ZjI3SUJkb3UwYl82eHdxV0FYczhqS0lhRHJOdXc4UFE?oc=5",
+      "published": "Wed, 23 Dec 2026 06:19:02 GMT",
+      "source": "CryptoRank",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Almost 12% of Ukrainian sites block bots for AI training. What else does the study show? - dev.ua",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVUZHM1lEVDlhWkxqRjFVTWdYcXpULW52WHExV19jZ2hCVDViVjhncFN2SVNxenRGNHZkbnBpbUdnYkEtWk03M2FqOGlRM1V5Qllma3RLTG1KdjlvM2E4eExRNTBuYlhuMGpNMVhjd2lVTE5ZMnBjTGVuc3BrWWhMakVrX2lqMHh3aUdhZFo0d0cweDdOWDRacUp3NTFrTGZ0a2MyZ0JvNG50UVhJRW9LbVN2SEZTZlFQQmVYY3oySHVwU1k4dGQwS1UxcXpQcEZsZmtaU0tQMjYzM1o0REVydg?oc=5",
+      "published": "Wed, 23 Dec 2026 06:15:00 GMT",
+      "source": "dev.ua",
       "query": "llms.txt"
     },
     {
-      "title": "Retail TouchPoints Predictions 2027: Auxbow’s Kristina Kaganar - Retail TouchPoints",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSjZOLVNfSGg0WEJIV0JYSGZFUzM5YkFhUklNQTQwd1hzTXhnLXZQaVJLSHZfY2EyWFgyMWljam5PeEtsY1hwZDBqbFRqaTFhNmYzcnI5TFVZM3hUeWN4aWtYR05PVVZJN3lPWUdBeC1ZY0pvaVFkT1dURndaVmRQam94MFpMMGlZZlBYNlRra0NsblZvZ2dBZDNzT2xzb01HWkg1SjFsTzRPZnVFMXUxVEFCRS0zOFZIelU1cTBMOA?oc=5",
-      "published": "Mon, 21 Dec 2026 23:03:25 GMT",
+      "title": "Google's AI search post: why Google removed it - NeoTeo",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ2ppU3hTU1o2SHJZQzZObHdNU1NFOXFYTU9PX3lBeFpKQUhHZmFkZkhOcnMzUWZvbktYbjNmWXU2OUllN2c3UzlJNFg2QUotM1BWaGZPZ1htLWd3aFBReEVMZnNUMEVIVWZYRGJ6Vnhtbjc2cEM5d092S2VRemJjcTlLZkRPTXdpWVpZ?oc=5",
+      "published": "Wed, 23 Dec 2026 05:54:34 GMT",
+      "source": "NeoTeo",
+      "query": "llms.txt"
+    },
+    {
+      "title": "Twin selects Checkout.com to support agentic payments in Europe - Electronic Payments International",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1otUGRNdlc5SWM4S0FaSmZhSm9POVpfeEV1T0xJRDRCdHJjM2d2VjhodjFUOHVXWWNHcDhHYkVQZW1uY185aHNKbVFOUnVIT2p2OUd5aUUzTkJucE8zV1VLQmFzNmltdDFJQnpQTHNZQmNuNXlqeUEwRmhvaDFhdTZaN09mMU9NMTA3Nmt2dVNfT2d1U3owU3pnZFBTRXZ3SEpIdjJ3WDlUQWV3aHY4a1JqeDZZUjNh?oc=5",
+      "published": "Wed, 23 Dec 2026 05:22:38 GMT",
+      "source": "Electronic Payments International",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "How retailers can prepare now for an agentic future - EY",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcU1EeGhmNml3WS0yRW5keTNhNTNMdVI5NGJRS0RsXzNvUVBzbkJ6UW1zMGF6THVDMlFyVTZaTzdHR2dOSWI1aDhWZkRaNEFhZFI1M3FYRncwZ3VIc01kR1QtQVdJX2JCLXhyV0cwcjJoOGFQX0hsZnFRRVpKaGduMnBlazNVVU1HY2JuTU9WZnJFcEFmT2c2QWtWeEtmLTNUWURyNWk3S2g?oc=5",
+      "published": "Wed, 23 Dec 2026 02:26:54 GMT",
+      "source": "EY",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Esri Connects AI Agents To Location Data - SMBtech",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yaUZMNC1OeE5GR1c5MFdFSW5KSnE4S0RKNmdNakxfbTVpbW1wR0gzVGRqZUV6cGtxZExNcDU1dzFZRVhMTVVkWTRYZXRMVjR5NmxJWC1YRXVDTFNVem9OazQ4RGlYdktjNlJKU2pSOTlCVDQ?oc=5",
+      "published": "Wed, 23 Dec 2026 01:45:05 GMT",
+      "source": "SMBtech",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "The Parasitic Element - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZlZzUWt2VFJ6cGxxRmtqZk1waGlGaDVHUTZrWWxjcmxhNVdpSEJGSFBiOURHNFBYTzJpT1dJS0NXTXBNTUxfY3p4ZlRSbG83d0RiaUFQYmR0ZzRqd1phN3J2VURMbU5hQjJtOVdzZzZFbXB3Qlh4ZG5hbUVKbDNqbEZncElXenhwc012cQ?oc=5",
+      "published": "Wed, 23 Dec 2026 01:00:56 GMT",
+      "source": "Quantisnow",
+      "query": "llms.txt"
+    },
+    {
+      "title": "The Counter Collects, the Queue Announces - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUVFaWGhHVTE2ajhZSUkxS2MzeUdYVV9hMjkybllodWtaMFhjbzVzektjUDg3eHZnNE9kZkViaFNkby1YR0lTMjE5UWhpVklOSnBOU3JuRThTQVpGZWVybDZkNXhidVFsUU1zQllIRFFoNGZ3eGFpRkxmSk0wdXlsanlqMjVpdmNpZnlyOWl4dkczS3hnZllNS2wtRzV0SW5Mb3hWc29CUUs?oc=5",
+      "published": "Wed, 23 Dec 2026 00:30:56 GMT",
+      "source": "Quantisnow",
+      "query": "llms.txt"
+    },
+    {
+      "title": "Cardano targets AI payments with tools for agents to pay in ADA - CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMENWbUpXX3JqVGxFQVFMOEYyM19iNWZabEdwTUlEdklNeGVia0JHaksteGFkbC1yRFZ3am40ZDRZTnlGR2ZIS2s1QmNfOE9JTmI0azhHZ3prQjY4T0psVmJUeDVfZFdPX2pXdGxRLURpdnE5elRCYmF2SDl3RTlBNkNORWprRV92eUE?oc=5",
+      "published": "Wed, 23 Dec 2026 00:00:01 GMT",
+      "source": "CryptoRank",
+      "query": "x402"
+    },
+    {
+      "title": "AI Shopping Agents “Pose a Huge Threat” to Amazon’s Ad Windfall, per Gary Vaynerchuk. Its Instinct Deal Is the Answer - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTGdqb3FnaktIZ1R0SDdjcXUtUWpKVF9GTi1Wc0VsWG9tWDVwMzBVcUU1aVlCSXRUZS1KRGhiLWp1NWQ1YjU3aWVZLWtLZERSTmREaGNJYm5TMFhMc254bmJIRks1UTkyMnBWRjdCREo2d1dNUmVFSWtwaGlVVVB3ZVRxYkJMNVBpc1Fvdll3S2Q1eTV0N1BDazg5SUtaV1huSVFPSDg2YllqZVh1RmtKeklBb1dNbWNlTkNENXZrVjA0SW5fT1UtTk52OWV3anFkRnJMdFhGTzVSaE5XRE9BVjVxZ0I1dw?oc=5",
+      "published": "Tue, 22 Dec 2026 23:19:56 GMT",
+      "source": "TIKR.com",
+      "query": "AI shopping agent OR AI shopping agents"
+    },
+    {
+      "title": "Retail TouchPoints Predictions 2027: Wildfire Systems’ Tristan Barnum - Retail TouchPoints",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT0tXRnlubTB6RU9ocWZVeDAwMjM1eTFONzRRbEo3Y0JzZm1vN3ZSWlk0V2FJcWY5Uk1rdW9RWmstQjJyOXZSalVYVTV3bzVuMF8yZG92cG5pMmZDZ190c1VmcV9wWjJqeENlV3BkeUJVektWOUdjazFCNVgzYURVSTROMlRCaFdEMjBCa285LTZ1TU9TMzhvd29tZmRGUkNvTnAtZjBuTV9SaTZwR0w0TkNMS3lTb1VCbXZ0d2QyS3hwWG5hNGdDWg?oc=5",
+      "published": "Tue, 22 Dec 2026 23:18:23 GMT",
       "source": "Retail TouchPoints",
       "query": "agentic commerce"
     },
     {
-      "title": "MCP Gateway: Connect Once, Use Everywhere - Snowflake",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSHRmdHczcXZqOERRUXRTT0RHRlJkVmU4bDhWeTFqTzVpNWVUSTZKR09NbnNRVVF1M0xUR3p0WGtrZlpqSGhWQ2V6SVZuY242dEFTMEZPMnR0cmVVUUl2WENxVDVfQ21qRW1sQnA4UU9yUk5HQk55dm02eG9vS3c?oc=5",
-      "published": "Mon, 21 Dec 2026 22:43:37 GMT",
-      "source": "Snowflake",
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP - Google for Developers Blog",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORzNNVlRMZjFRV3ZoUDRYQ2xnNFpOQTlzVnphekVEUmotdXB1LWszSUo1Qkw4OXR6bWI2TDVyWENUMHV1dDRGNW5RMk9lMXk2dXNsY2VJNkRHZmVpVE5wNDZKLXhqdGxOalN3YWNYNXF6WS1MSkg3R1pnaGd4WnBLSlBKWlNnd3VLN0lEdDNmaXFEU1Z0NHJ0NnE1eGRQRXR4akFwNnBNVHJaa3RJ?oc=5",
+      "published": "Tue, 22 Dec 2026 22:30:37 GMT",
+      "source": "Google for Developers Blog",
       "query": "Model Context Protocol"
     },
     {
-      "title": "cTrader Joins GitHub MCP Registry to Empower AI-Driven Algo Trading - FF News",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2Y0bTVvSGJGc085NWVpZG9DUUI2WXB5d3Q5dFpwV1FEYmZnVHl0ZUp0amRNZk9ydi1mOWp2RjBBNWc4VzFsczBtSUk3REF3TnZzME5SN2FTU3EwSDFXN2Zjakw0TFhZX3V2cHpGeVdCcGtpQ21oaGxiTGp0cy1EQ1FpOA?oc=5",
-      "published": "Mon, 21 Dec 2026 22:28:13 GMT",
-      "source": "FF News",
+      "title": "Google Server Lets AI Assistants Query Search Console Data - Search Engine Journal",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWdXeVhTNUhvWnVzMVpiRktMcnVhWlBPRUJER3NiaThyLXNTaE1vQkFJSEE2eWdYVmh3WXZTTFRKVDZrMXRHTXNfdzhYSm5hUjlpUlZnUEJmTnpqaWdYcHRKLURvUXZPRjF1ZFNvY25LWDJacFdieGFueEJld1RKUjhCdTNoRmNGUkt5N2VtNUxvcHJKc1R1Y05QSzRvRlZIeUxQVA?oc=5",
+      "published": "Tue, 22 Dec 2026 21:09:52 GMT",
+      "source": "Search Engine Journal",
       "query": "Model Context Protocol"
     },
     {
-      "title": "Pickle, Meta's Muse spur Korean payment firms to prepare for agentic commerce - The Korea Times",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORXhJMEZ4LUFvQ2FwWG5id0otVHNSUk00U0pMdW80TDViY0d0bFN5SnVCY3laT2x6d2FYbUJmVDZNcWFKTUpuZnhIX2twSGZranljUDM2aXN2NXRSSTdfRHAzbG5DamFyeDNJS0xyU1Q3eldzTl9ycWNGenhSdE44bTMtdlBYUXRjaVp0UTFaaU04UzR3WDl6MXUxbEllN0EwM05SQjhtVlVzZWVwUl9WQmxBdTRoVWRlUjQyNTBRNVJ5N3NORjZlV2xIUk9zckRVbmgtNNIB2gFBVV95cUxOeDZmMVYtSXIwSTVZMUJQVUpweDVQNERLNVNmTHgwbmlCMS1DNW15MnZGTUp1S3hIamozZnpxb096dzZxY1VLQ3k5cjZVLXdtSHU4NUJHU2F2Qm5mZnF1VFFINFFYTFlwUUZGOGZ5R2xIX3NPTFlMdUZZNm5pVEQtNVhLLXJkTXR6N0JUYVdJamRyNk9JeENHckV6WnlPc1RRZi02OEY4OUNVblhLdEpWTzhtNmxDdnRSbVAzSnpRQ3lFMDRKVFFncGhaU2MxM3dBY0VNaElIeUZWUQ?oc=5",
-      "published": "Mon, 21 Dec 2026 22:00:00 GMT",
-      "source": "The Korea Times",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "Retail TouchPoints Reflections 2027: Valtech’s Shannon Ryan - Retail TouchPoints",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVo3NU5HUmx6WXZ3RnlRR3AwcW9CS09qRGlYTHdlajFYdDQwRjZSRHI4b3ZjcGk2WGtsTDlzdmZhNWVzQUJIUGp2VWNzOUNJN3RZYTYtc3F4eERTS0xjb1FjQl83SUt1Vk9zb0U2emNIY1hPem5sVXNtZ2x0US14T0ozZURKMkJFYUtibFhVS1JoQUpHWF9hNURHUGYzcTZudktENEJ4ZVVCTjFsZUY2aHYxSGhEeEd1akJNQw?oc=5",
-      "published": "Mon, 21 Dec 2026 20:57:03 GMT",
-      "source": "Retail TouchPoints",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "Google apologizes for 'editorial lapse' in deleted post on AI and web clicks - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOVltRlVmZ3pkUVBWa09fMGR4ODE5N2MydjRnMnBJVFhuRjF6TVN1bzYxTjJfb0NIWHViV0RvSU1XZHphZ3ZCekhPNVI0YnhJQm81UFZtVGJoQTFtVDFRbFBYOWE4VjNlOVFHR0VibWh6ZE5PWnlQSzNzMWVRSVJFQm8wOE1EclFmMVRybFpMNGNGdWZNX1FNOVQ1NA?oc=5",
-      "published": "Mon, 21 Dec 2026 20:53:56 GMT",
-      "source": "MLQ.ai",
-      "query": "llms.txt"
-    },
-    {
-      "title": "Google removes post saying AI answers reduce source clicks, apologizes for framing - Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQXdyOHk1UGlRNXVLdkl5M0VtVGszY21pM0x3S1dvQmxNZmczNkRkN3B4UzVBX1JadDBNX21JZlFXYnRkdVhQWjYzSTdsZXFSMDRWMUY5MUpjZnFGTjdiZHV3YXlINFlQUU9WUS01WXBETENSUUQtS3hfSERTdTFTWXI3SGZsU2xQUWxmd0xGOUUzMlNyajlEemRLZVJaRGJPbGV2M3hNNEk2ZUVTMjRfMzEwcENYZw?oc=5",
-      "published": "Mon, 21 Dec 2026 20:51:53 GMT",
+      "title": "Agentic Commerce Bengaluru: How the best consumer brands put AI to work - Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWUpQNUpIZ2JoOHk3YkNVRTNpRkNRNW9PbDFlNHFuUUdMaW5Md3BEZ3M3ak04VnFMNGo3MmFDOXRuN3pGYzJjY0pfMFVzWHZzWTJ0d1k5NlY5NUhXS1pPY0tHZzNhVGxiOFAzUlNlR2dJYlRjcm5qZ1pjV0NLMjFvemZEUkJyUjRyMVphcG5ZYTJGRDgydV96UXFrOHJhWU42Vk5kSmJIZ3M1UE1lWUM3SlM3cmNXaDdOc3pqMWlHWkl4RS1MakEwT2xLNDBNQTRoYlBqUFVjdmRsQQ?oc=5",
+      "published": "Tue, 22 Dec 2026 20:49:11 GMT",
       "source": "Superpower Daily",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Google Admits AI Search Means Far Fewer Clicks to Websites, Then Deletes the Post - Android Headlines",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWNLVm1QV1RmU1dMWWhhSXI2MnBaQk5xQlRuQTNOMXpEUUVmZ0wzQ3BPVmxsanYyZGZxVVVKM1hFeTFBUHVTV0NQYUcweFlrbnVkSmIyd2kzOUlLbGlDdkJ0RDItUUVlMURtcUdjOWMxMTRoWG9pNjRSVW1GcGRHUEpIYWNlTjhqNFhQUGhkTHJSYmlDZldYZXNoZw?oc=5",
+      "published": "Tue, 22 Dec 2026 20:42:17 GMT",
+      "source": "Android Headlines",
       "query": "llms.txt"
+    },
+    {
+      "title": "Typeform Brings Workflows to ChatGPT, Claude - Demand Gen Report",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGdVWG1WUkZSeXA4bHFpdG9EWlNOQllXV2hWTW1tVnM4MWRIZGUzYkJyVWdObzhUVE5ibkFTRGZsUnFWZk5uck9YZW1wTldtX0JGOGlMVmIxMnpSUEtfcDdadmVrR1daWXltd2h1UnBNQlg1dk1sZVhYdWJEai02NGRBZWFCa3ZFbWM1TWVGWk1Cc0RoaHR3a2p3bTVFOEJ4Mmhxc0ZwZlJJYjg?oc=5",
+      "published": "Tue, 22 Dec 2026 20:01:58 GMT",
+      "source": "Demand Gen Report",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "What is happening with ChatGPT's shopping results? - Buttondown",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUEwwVU02Wml0TzlUNEttV25GcTgtTUkzazhzczEzNUNaNDVVTEdhZU5JOWIxbS1adWEwWTFzaFNtRll0UGcxeXFkNWVQdjVMeVRGclQ2QjFlb2tBSi02aGF2SlBrcVVIbWh2NHNwY1BLSWNMYXBqWVBTODVSN3pqejFZUS0zc2lpN1VOSEUxSVRhSm1JLUE?oc=5",
+      "published": "Tue, 22 Dec 2026 18:51:36 GMT",
+      "source": "Buttondown",
+      "query": "ChatGPT shopping OR buy in ChatGPT"
+    },
+    {
+      "title": "Google Search Console MCP Leaked - Search Engine Roundtable",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EblR6blg2TDJCT0p4NHFGdVFBVnNHclFPUmxiUWVUck1EYUpfVmNteUUweE9sdE0zTHU2R09nclF2VWhxb3E4TmxGa2lKclJHLXZOMnRjX00xeEtGVGh2ZlJIdFhSWG81ak1YTmQ5NUZpMnM?oc=5",
+      "published": "Tue, 22 Dec 2026 18:40:00 GMT",
+      "source": "Search Engine Roundtable",
+      "query": "Model Context Protocol"
     }
   ],
   "totals": {
