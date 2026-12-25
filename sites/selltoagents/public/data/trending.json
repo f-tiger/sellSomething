@@ -1,15 +1,126 @@
 {
-  "updatedAt": "2026-12-24",
-  "generatedAtUtc": "2026-12-24T12:45:36.311Z",
+  "updatedAt": "2026-12-25",
+  "generatedAtUtc": "2026-12-25T12:34:16.309Z",
   "geos": [
     "US",
     "GB",
     "CA",
     "AU"
   ],
-  "trendingBrands": [],
+  "trendingBrands": [
+    {
+      "query": "floyd mayweather jr",
+      "geo": "US",
+      "traffic": "100+",
+      "brand": {
+        "name": "Floyd",
+        "domain": "floydhome.com",
+        "category": "Home",
+        "score": 84,
+        "grade": "B"
+      }
+    }
+  ],
   "trendingTopics": [],
   "news": [
+    {
+      "title": "AMZN Opens Platform to AI Shopping Agents in Policy Shift - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdFUzaHFIYXFXZ1dTXzAtRTRENGtrVHhCV0Q3WUlvYWhzTGgxdzR6M3ZLcy1JLXU5RU81VXlBWUFHR0hjTUJiTWRra3JOQ0xDUGE4SlZEV3hkaFlJaXhPNWs2Nnk0S19vOW95TEVRc19Xa0JoNGdyN1RrT2g3OVBFUTQ2WkQwY05PV2VuZ3lWV3NnOWRRM1lzMUc3Wlc?oc=5",
+      "published": "Fri, 25 Dec 2026 11:54:06 GMT",
+      "source": "GuruFocus",
+      "query": "AI shopping agent OR AI shopping agents"
+    },
+    {
+      "title": "WebMCP - PPC Land",
+      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5jSDc0aFlKUGVQcTNOOUd4UVZlZFN2RlJOaDF2WTE2ckctOE1EYVhVenNBcTdqY2hUaWROVw?oc=5",
+      "published": "Fri, 25 Dec 2026 10:56:25 GMT",
+      "source": "PPC Land",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "RSI-Galaxy distills 1,000+ MCP services, lifts Qwen3.6 SkillsBench 13.7 pts - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlJJT3R0QWFQY2lYMnVIdUhXLTNWZ1Vsb1otSENlZTFLZkVlZ0k2ejJlek44YWRLbkppVzdaT01VS2RLVmlIN05ta3NIQng2b0REUHZ4YWxGTlFER3NXMWZrN0J2ck5Pel9Lc3VVY3B1VjQyenJhUTRDWm05MjhQSHg5MnVDUko5NVdyVlBVT0Jid25Cdnc?oc=5",
+      "published": "Fri, 25 Dec 2026 08:33:13 GMT",
+      "source": "MLQ.ai",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "146 paid x402 calls returned HTTP 200 but one body was unusable - news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUVBNG9vR015TllaTzFlWE95cWNULUJIYzFjU3lCc2VFUGI2Y3JQWERpd29taE9lV0RiMUNuV0oxdmc0VG1yNGV3NVN6ZHMtWE9xVWVpSVJkT3AxSFVuVGtwc1ZXbmJpbFVnNHZaTVdFTFJlMnd5RkFaNmRkZ3lOUnVHY2hMSXliN012LW43MVJWYTB6MjJZ?oc=5",
+      "published": "Fri, 25 Dec 2026 04:17:23 GMT",
+      "source": "news.lavx.hu",
+      "query": "x402"
+    },
+    {
+      "title": "Bought HPE, the Trend Outlived the Print - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnNnV0tFdHNobE1tSnlpNVRnTzB6Z1llTUxiczVmTzltRWJJaTh3YzlpYklRZlpRZk15SmdnSzZmLWdaS1BiWnlGSW85U1FXbUJLZGZ1dkpQc0dKWElQU2Fxa1ltTXlpT2lQZzRrUGFTQUlGaXE1MG9XSU1QMV9xWTBxbzhrRGdFOHZSdnpvZ2JjWmpWQTBHUkhOTVVuZHBWajZxMw?oc=5",
+      "published": "Fri, 25 Dec 2026 02:54:02 GMT",
+      "source": "Quantisnow",
+      "query": "llms.txt"
+    },
+    {
+      "title": "Things Adds ChatGPT and Claude Connections in Public Beta - WeRSM",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlX3gtN3VfYTIxeHFCQWhLQlZkSXFrcnUzUkQ3R2Z5WmxBTzlyazJYUGllZjB1bHhXbWlrOTl0a0psREpHY0I0T3JNUE44OUlMdHRoR1pBWVpRWExVSFIxeDY1cW1nc3BadUE?oc=5",
+      "published": "Fri, 25 Dec 2026 00:20:34 GMT",
+      "source": "WeRSM",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "How to Connect Claude to X/Twitter: MCP Guide - Metricool",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LZGVFRmZTVUNlZ2FYdDZHUm03T3RCR2ZOeXhPWXdnVTROTV9yNFJVMTdwY21BQnN2RzI2bkRGYjk1b19pX19lSG9GNVRDWTJvMUNIR0pR?oc=5",
+      "published": "Thu, 24 Dec 2026 17:37:45 GMT",
+      "source": "Metricool",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Things to-do app adds MCP support for ChatGPT and Claude - Emergent",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pb2F6emsyY2IxaDdCeHBrMzBuVTNsdHFKWjRmNmstY2ZOVS00bnZabnBTM3pqMjVQVF9NampEaVAtVUNJVnY4V0l4U01OX3VGT0lQbXA1Ui1ObDh0U212UGgzb2ducUZU?oc=5",
+      "published": "Thu, 24 Dec 2026 17:04:03 GMT",
+      "source": "Emergent",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZnQTBLVkFRZ05ELU1UaGNEZnJiM1hSV2UyekxfTnBrZVBhRHpQdXA2T0laMnZQWGVNWFctZUk0WVI4SjUzNzEyb0tOOWZZS1VtRXZKWEthQzE5YUsyX3ZMMmEtRk42cy1fUzN4b0dGa0tDODBteVZMNlkwdmVlWjh6WG8wYl9ULWlNWDZlX0RyazFjWU9ld1VvNl9jMUJPbFJ6R1hBdw?oc=5",
+      "published": "Thu, 24 Dec 2026 16:47:17 GMT",
+      "source": "Yahoo Finance",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "HProxy Opens a Free MCP Server and Proxy API for AI Agents, With a Claude Code Plugin and a Gemini CLI Extension - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTzlmUGNqaDVOZ2JyTFFZQW8yRGk4cnBuZC05MmtrR3JVeklVbG9JOTdSV3kxQlBKOWZuZ1B4UW55cHV0RG1ZX1Z0WHkxaENiTDA5WG13bWYyX2xjSVlKelo1OFB4TEVYcThfV0MzWnA2X29mZW9RVHA5VWZZdm1MZTliVFY5ZS0wLWhEV0tmZXB2N2l0S2ZIMXFQOW9zbUJadXRrZFFxdjBmVHg0bVF4YWN3S2JsaVYxemtHRlBmY0QyNGYyS2M1SjI2YXJGMF9PcEZ2SGRpMVFfajJHQkQ4aVhfeXNYZ1BjdDY3NjltbVZyVDN1LUVveEw0TQ?oc=5",
+      "published": "Thu, 24 Dec 2026 16:37:07 GMT",
+      "source": "The Detroit News",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSmlUXzBSVGFlR1pOWkRySG5HT25JeWdtaUhiQklQZ0Y3OWpJaXNRWHNQNm1WN2UyX3VQUnUxZUJRc2ZURGcyTXphc1ZuWlNEN1l5TlBybVhTVFREckhzNTdXZGtEaXBlYW9TX2dkSFF4X0NEUHVuSlY3OC1HcFRLeDB3Y0NyaXM3cWo5ay15V3NhdmNpR085NnRPVTBYRTBibk83Zk9LRVNZSFJXc2pYV3Q5ZDllTWJxRkx0cFAtU01ZV1NzZEZQX3pGdGwxNzNKdkh2d1BMNk95b2V4?oc=5",
+      "published": "Thu, 24 Dec 2026 15:06:51 GMT",
+      "source": "PYMNTS.com",
+      "query": "AI shopping agent OR AI shopping agents"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5",
+      "published": "Thu, 24 Dec 2026 15:00:00 GMT",
+      "source": "TechCrunch",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Paid in Upgrades, Not in Points - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjZRYlZ3NVhlN2N1VXZDWFprbXhtT2ZPYUNtXzdMbGYxSFd2MjRTWG1oQWdwTjNlN2VnVUdFWmpNMVpJNHdiaE5mbjZpUlc4UHJZTWU3TmtEcXd6LUxTWXdpZmZnOHpJRTZJMEZLc2ZYai1wZVgxaGN5V3I0TmFETGs3YnF2ZUVuNGVDVGZjOWhHNnJ0aVNlV3F3?oc=5",
+      "published": "Thu, 24 Dec 2026 14:44:01 GMT",
+      "source": "Quantisnow",
+      "query": "llms.txt"
+    },
+    {
+      "title": "Short note: ARES, the chart missed the build - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaDRBNkJWX0FTckFETVNKeG5FdGdlbFdlUmJBN0NnMU1OUC1JUWF2VGhYVWk3dFFzaXkwdzRfdDQyZFFheWNKeUoxSGR2WXdNTVNoT0RiRGpPSlhyNXoyRlpnS0hETlpiQjJoWWEwM3JQUXVoN2VxOW5QZVFRcWg3b044V3BPUDVreE9CM1RuTzFvY25kNmFfTF9iU1BGRnRXMTJwbTI3TURyWXVqdnBaX0tR?oc=5",
+      "published": "Thu, 24 Dec 2026 14:04:01 GMT",
+      "source": "Quantisnow",
+      "query": "llms.txt"
+    },
     {
       "title": "OX Security December Update: Optional MCP Blocking, Agent Identity Mapping and Mac-Only AI Discovery - Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ1V0ZmNmTGEwM0x4aFJSTWlfbUhfWHVsVHR4czdRRTg1YUtYVkx2MFBoMlZsdElsYWxEbFJSSEdrb0hWMTZSUlVTX3hmYnNWUEhCdWU2UjdldGhqMUZfUXJ0UTQtWnUyQkJJNDZyYjJmWHg4cWFfVkcxNDItTkY2el9mSzVySFlBQzBXalhJMTVwbGItVlNCMVVmc21IUWFLajNWMHk3dDhCOWdSMVNpQXBTNzdxdEtfbk5FTXBHZWU0MjU2elZHVV9IaXFqZFZTeXc?oc=5",
@@ -18,24 +129,10 @@
       "query": "Model Context Protocol"
     },
     {
-      "title": "Haveli Investments to acquire Commerce.com in a USD 380 million deal - The Paypers",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWWFjaXJIZEl3RFJ5UzUzQTJYeU0wX1BELWlZQThCcUM4Um1YYWRTR2JhdExNNWVud0o4cExsUWVxczVYb2dWX3FaaHZ6bk5RclFUZGdwREZ0eGJ2V05sQmgxNUJMYjFGbm0tWTIwa1laVmRfZWFjTUZ4czNPUndrZ1JYbzF3YVYtZllvTDRNbmlJVEZiN0R4SV9aT28wb2xQMEtXNGttNkZjMEpfdGhXc2lISUFfZkpBTHh0TTFTTFJvd0RPNF9GNXI4MA?oc=5",
-      "published": "Thu, 24 Dec 2026 09:39:08 GMT",
-      "source": "The Paypers",
-      "query": "agentic commerce"
-    },
-    {
       "title": "Beyond AI Conversations: Why Model Context Protocol Could Shape the Future of Connected Workplaces - Nasscom",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk9LMkNOcjBMM1dCODN2UkRBSnVSTFB4TG5ZMnJ0dlA0cFhrcVMtbXBqQS1sM2VKNHQ3ampYLU90c0RaY21kNWwtR0FsczZGWnYxLW9KZzVEcWVnTGNXM2dPU1BCM1lqbklLclNFUU0tWE4yVUUzRVZBSkdpMERDcktFWXNpUUZ1b1d1T185d1RSRTFyTjU0SlNjY0NMaUs5R25ZODFQMlJSanNZN1FXZHZScWMtSEUxWU5LRkdUUHE?oc=5",
       "published": "Thu, 24 Dec 2026 09:33:51 GMT",
       "source": "Nasscom",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Complexio opens context broker for enterprise AI tools - ChannelLife UK",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZE5SejBQQk9RVDRNemdGak5CUlloN3hWYlMtSHAwRXlibm15QmVjTFFsQnVLLWkxYk5JTWx5UldEaFg1ZUV5X25GeUZBMlhsZXY5Q2lfdThuNGJ5VG9QVG9sajkyRk9tbE9fZU43STJhanZINE11UnJ1ak5SSF9WNDlmTGt6bGlxem5FMnQ4aw?oc=5",
-      "published": "Thu, 24 Dec 2026 09:15:00 GMT",
-      "source": "ChannelLife UK",
       "query": "Model Context Protocol"
     },
     {
@@ -74,32 +171,11 @@
       "query": "Model Context Protocol"
     },
     {
-      "title": "Vercel MCP Observability Adds Response Sizes - remio",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpM0JhQWoxTFRGb3Vnc096V2g4d05wVy1zbWloekpnbkVXRG5pN1VNLUJNWmwyVzg1NGdCajl3WjNXd3oxLWRuUUk5T1pVZ1FxNFRDNWJJZjY1a1FoTUNySFNBWFl1U0ZvRmpLbnFXeTQ5cnJ3NHVldi1ibjRvX0E?oc=5",
-      "published": "Thu, 24 Dec 2026 05:26:14 GMT",
-      "source": "remio",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Higgsfield MCP Adds Epidemic Sound Effects - remio",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdHB2dTF5YjZrdFM5YjE2T01tY1gwUjg1N3U4WFBYM1dta2w4Q25JVFQzSkJBWFU5SjJSNGZheXRaX3lHYlc0VEdvZlpheWMyVTc3MUY5V1Q2YWljLUVGODBzTm1HdUlIZ09fbHhQWWpvdk1hRlBRQ3FaRW8?oc=5",
-      "published": "Thu, 24 Dec 2026 04:14:09 GMT",
-      "source": "remio",
-      "query": "Model Context Protocol"
-    },
-    {
       "title": "Google Removes Post Acknowledging AI Search Reduces Publisher Traffic - VOI.ID",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FU3NGenpYVlVKbGM1QU5fdEJjbENJR1R6bi1wbFhId01GejQwb1NJMENyczdDRzdTTTZZZUkxb0NUVDhNU2hoa3pQUQ?oc=5",
       "published": "Thu, 24 Dec 2026 03:12:06 GMT",
       "source": "VOI.ID",
       "query": "llms.txt"
-    },
-    {
-      "title": "DeepLumen demo connects WhatsApp drink orders with Visa checkout - Forkast News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDlGZW5od0xwZlpnNzE0cmpIRVlnakwwMVVLOFpka2M4Q05uQmdmakJEMG9IUndfQzlmSU8yQ01mQUZobkxqd3VGTVY5eDhLZ253OV9GY19YMWtwazFNSHhmRkdxaDlvOS1ucUFLaWtQYWFWalFfT2ZXUDBFbXNrbkFwakdWT0dIRWM5anl6Zw?oc=5",
-      "published": "Thu, 24 Dec 2026 00:37:00 GMT",
-      "source": "Forkast News",
-      "query": "agentic commerce"
     },
     {
       "title": "9 agentic commerce pioneers solving retail's AI agent challenges | CX Network - CX Network",
@@ -109,74 +185,11 @@
       "query": "agentic commerce"
     },
     {
-      "title": "Shibarium’s first x402 payment settled directly in SHIB, while exchange holdings topped 85 trillion and SHIB rose 1.9%. - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ040aXVyX0NGblQyM2hzNlZ1a2t0RV92aTV0Ri1EWWpROUR5TWxIMmZHSDlQWTY5QWhTZms4OWxjdEw2ay12YXNqb19IakZxY2phQTdSb0xNYnJRUG1XYTc0MkZSeUl5UzJKTkJldFN0Z2tMNHBCS2ROZVdOZEdYQjBTTVdCc00?oc=5",
-      "published": "Wed, 23 Dec 2026 23:35:11 GMT",
-      "source": "Pluang",
-      "query": "x402"
-    },
-    {
-      "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File - Search Engine Journal",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmpsdjdEanA1dWJkalNBZzc1MUdySDJpTE84ZWpDNDc3aVh0LVNGTDc2Z3M4TzlXOVNlS0d1Zm1WRXREQTByV2ZkY1UwMXR5dHBVZE9MWHdXSHZKYW9WOTBEMVhodDJfczlBbGdONkpqY3FMcV93WjBkYTByazE4X3ZlYUZzMG00VDV2bUhWYjE3UFk0c2pJek96LWViMThKcl9qcUFoYmJGZw?oc=5",
-      "published": "Wed, 23 Dec 2026 23:22:03 GMT",
-      "source": "Search Engine Journal",
+      "title": "Fender Withdraws Its Guidelines for AI Purchasing Agents - Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2JjQndIVTh5aWlmZnhNbGMtcUZLb3JyTlg5c1BnUTgzWHdOLVlkdzhfREdxaVJSMUNiQnJrOFJMcHJQdDV3OTFxYmdDTndRLWtudzgweVNwc0NGZk5TNlo2X2JvUHd4TEdkMTRJWjRySlFDYjJsZVVOandIZzA5dGtTWUN6Z1ptZWVDLVQzay1uVHZY?oc=5",
+      "published": "Thu, 24 Dec 2026 00:07:06 GMT",
+      "source": "Brief IA",
       "query": "llms.txt"
-    },
-    {
-      "title": "Connect Claude & ChatGPT to YouTube (Free Setup) - Metricool",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WV0xmR2RYeFExUktPVVJCbTJOWWJCMHVQZmtPQ0UtRUVYS3ZCa1ZVNXVfbmdKaUFwTlB0azBSbnlacWx0UU5Vd0Z3NUl6OVBrTGtxYWZWQ2xxSHhPbS1GQmMzSGhFZFh1?oc=5",
-      "published": "Wed, 23 Dec 2026 22:16:32 GMT",
-      "source": "Metricool",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Things 3 now lets AI assistants manage your to-do lists on iPhone, iPad, and Mac - MacDailyNews",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXBoSUxuTFFNbXdhVERoZ0xWaTA2Z2F2SFViZ1VNV2VNek11ZU5tZEx4U0FRZ011d2lBeXdFYmhiSDMxcVdORW5JalBiRjBiWmFYRGd3VnpDTXJ0dnptT0NyMXNxMHpCYVQ0RVlzZkxkcFl1Y1pWejg3bmVDWC1qc0NXMkJFajMtTnBvTEx0NEd0YWNCWF9xVjA1N2dwQ3otMjVLX1FxUW0tSlV5RjRHZHhrUV9Md9IBuwFBVV95cUxPenJyVnl0TlpwWWo0NExTNlNvTEV2ZnhnMEFJOUZpckYxYTkxS1RYUlplV1VOVUN0Z1NBYnBlbkpoM0xzZ1dMVWxESUFsVnVhOWRoSWFueUJFMWlTekdvM0M4cGFCcmZRZmwwVGlWRHhsdy1HQmxoendDTFdiTGpabl9LbndpQzk0aXZ2QVlPUW5mVFZKeVN3MnZreHNCUWR2SXdJbzR6LVVvWXNtMDVBSFZIR3ZFVzh1YzIw?oc=5",
-      "published": "Wed, 23 Dec 2026 22:00:39 GMT",
-      "source": "MacDailyNews",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Mission-Critical Thermal Solutions - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPczdmZnBxSGZSMnlrMzNBTGhuRU9LNU9LSlhGb3VBekJiNENVcW14OFBDbnhYRGM1eFpteUhwSm1BY1YxZml6eWMzRUtnRjJXUFp2MlZCNmZkQXhGdXQ1R3V2NUMwQWtnZzRReURYZ1lnQlZPa18yRG5nbXVsT2xYTFVNVDB4M1FNZnZmSXRuRDZKaEJzX2R4blVFNmVEeUk?oc=5",
-      "published": "Wed, 23 Dec 2026 21:51:23 GMT",
-      "source": "Quantisnow",
-      "query": "llms.txt"
-    },
-    {
-      "title": "Shibarium completes its first gasless x402 paym... - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVhtQkdEanVtanBJamVQOEdrVHZfeHNpdVIzbzN3WjM2VmdIaW1lQzBfbENuX0w5RkZsdVVDdkdSVlZXWDhJVUZlR29ZVEt5d0FFVG9ocHlDUUpqcDNoMFlmNXI4a2FIbHYzaGtsX2ZaV3lzWWRkZ3NsSjNEUXc4S2hzcjd5b0I2cFRLOVlQbUplclFfcmh5WFBQRG8?oc=5",
-      "published": "Wed, 23 Dec 2026 20:42:33 GMT",
-      "source": "Pluang",
-      "query": "x402"
-    },
-    {
-      "title": "Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzA5VG5icFY0YThrSmMtcUhHSVpPVXQtd2t3eUNsMkxmQkQtU3BKanB4UmhkakprdzQ5Q2VvdGo4U3Jfdk9GRFRLRno3cDM5RUJKcVg5WDl1by16T3Njd0tNelU3TVZtLXFUVUVZQnVkOHBXVDJ2X1QzbEJPTE9iUExVejRzTlFpYWNZaU1naUlWUTA0dFk0SXVyc2ZWUW8?oc=5",
-      "published": "Wed, 23 Dec 2026 20:17:42 GMT",
-      "source": "Yahoo Finance",
-      "query": "x402"
-    },
-    {
-      "title": "Google Deletes 'Contract' Post: Penske Suit and AI Search - Everything-PR",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WX2FXa2lITnpwTm0tOUNVYkdKSHlncVozZlk5TkZ5Uk9oc2tNaVlFQ3JPaEhMYzlpZ19ybzA2WDF3SFVlRnhSd0ljeFhaVl9ERnpBSGVnRWxDLWthVXY3MlJaUkpIMkNhb0lKTE9B?oc=5",
-      "published": "Wed, 23 Dec 2026 17:21:51 GMT",
-      "source": "Everything-PR",
-      "query": "llms.txt"
-    },
-    {
-      "title": "MCP Prompt Injection Proxy: 12 Steps, 80 Min - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0ZnRTYkFzSUFXdEJYZkdzVnBUUmc0di1sY3FEUmhYaW5DRnVUTzlreXRrN0J3eHhCRlhSSzFvRXRBdVpGd1ZiTFNqSEFoNzdOY19KTmVOa1pRYkRJSEVxdmhhZVo5S0pXNjhqUnJRZkUxR194Z0tqZm9B?oc=5",
-      "published": "Wed, 23 Dec 2026 16:53:27 GMT",
-      "source": "shattered.io",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Checkout.com partners with Twin on agentic commerce - The Paypers",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa3FUaEtwbExBaTRxOUtDbEROUjBtRE81NDFJSGthM1JfVzRFNnZ6VUI1bHRGWVpwMjQzWDBfZW1ZNDZrRjFYQ2ZFM2xDLWZmMTJQaDgwcm1Kc1JxTlV2MzJBNVNQbVFpMU9zckZWcDREcm8wU2NSQ2pOYVE2R0hHaE5qZm5HODlUSGItd1RDMVk3WW85WVVoQ1QzM2dvelBIam5n?oc=5",
-      "published": "Wed, 23 Dec 2026 16:43:32 GMT",
-      "source": "The Paypers",
-      "query": "agentic commerce"
     }
   ],
   "totals": {
