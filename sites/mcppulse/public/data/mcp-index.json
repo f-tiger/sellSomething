@@ -1,17 +1,27 @@
 {
-  "updatedAt": "2026-12-21",
-  "scanned": 49,
-  "authGated": 43,
-  "averageScore": 89,
-  "averageLatencyMs": 441,
+  "updatedAt": "2026-12-28",
+  "scanned": 45,
+  "authGated": 34,
+  "averageScore": 92,
+  "averageLatencyMs": 395,
   "results": [
     {
       "name": "Cloudflare Docs",
       "url": "https://docs.mcp.cloudflare.com/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 16,
+      "latencyMs": 10,
       "tools": 2,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Colleague Meeting Polls",
+      "url": "https://colleague.ac/polls/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 56,
+      "tools": 15,
       "describedPct": 100,
       "failing": []
     },
@@ -20,18 +30,228 @@
       "url": "https://huggingface.co/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 43,
+      "latencyMs": 93,
       "tools": 3,
       "describedPct": 100,
       "failing": []
     },
     {
-      "name": "WeValue AI",
-      "url": "https://wevalue-prod-8cac80b53987.herokuapp.com/mcp",
+      "name": "Jason Lau Academy",
+      "url": "https://jasonlau.academy/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 78,
+      "latencyMs": 112,
+      "tools": 6,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "J.P. Morgan Healthcare Conference 2027 schedule",
+      "url": "https://newscience.ac/api/mcp/jpm-2027",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 126,
       "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Trial results expected in 2027",
+      "url": "https://newscience.ac/api/mcp/expected-results",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 129,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "DeepWiki",
+      "url": "https://mcp.deepwiki.com/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 130,
+      "tools": 3,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Clinical trial delays by company",
+      "url": "https://newscience.ac/api/mcp/trial-delays",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 132,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Drugs in development by disease",
+      "url": "https://newscience.ac/api/mcp/drugs-in-development",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 133,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/api/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 138,
+      "tools": 3,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Biotech watchlist: what is coming for your companies",
+      "url": "https://newscience.ac/api/mcp/biotech-watchlist",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 141,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Drug licensing deals of 2026",
+      "url": "https://newscience.ac/api/mcp/licensing-deals",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 142,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Biotech stock screener: FDA dates, trial results, cash",
+      "url": "https://newscience.ac/api/mcp/biotech-stock-screener",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 144,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "FDA refusal letters (complete response letters)",
+      "url": "https://newscience.ac/api/mcp/fda-letters",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 146,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Clinical trial failures of 2026",
+      "url": "https://newscience.ac/api/mcp/failed-trials",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 160,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Clinical trial publications by NCT number",
+      "url": "https://newscience.ac/api/mcp/trial-publications",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 165,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "compare.ac: US air conditioner, heat pump and space heater prices",
+      "url": "https://compare.ac/api/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 170,
+      "tools": 43,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "docs-mcp",
+      "url": "https://tandem.ac/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 178,
+      "tools": 13,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Biotech Catalyst Calendar 2027 & JPM Healthcare",
+      "url": "https://newscience.ac/api/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 192,
+      "tools": 39,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Mizan",
+      "url": "https://mizan.ac/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 198,
+      "tools": 6,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "FDA decision dates (PDUFA calendar)",
+      "url": "https://newscience.ac/api/mcp/fda-dates",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 203,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "AWS Knowledge",
+      "url": "https://knowledge-mcp.global.api.aws/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 211,
+      "tools": 5,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Biotech acquisitions of 2026",
+      "url": "https://newscience.ac/api/mcp/biotech-acquisitions",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 233,
+      "tools": 1,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "GENOSYS UAE",
+      "url": "https://genosys.ae/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 243,
+      "tools": 11,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Brainy Tax — UAE Tax Rules & Deadlines",
+      "url": "https://tax.brainy.ae/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 308,
+      "tools": 5,
       "describedPct": 100,
       "failing": []
     },
@@ -40,7 +260,7 @@
       "url": "https://begad.ae/api/agent/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 86,
+      "latencyMs": 330,
       "tools": 11,
       "describedPct": 100,
       "failing": []
@@ -50,208 +270,8 @@
       "url": "https://mcp.context7.com/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 94,
+      "latencyMs": 356,
       "tools": 2,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "MRK Dubai Property",
-      "url": "https://mrk.ae/api/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 127,
-      "tools": 22,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Jason Lau Academy",
-      "url": "https://jasonlau.academy/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 139,
-      "tools": 6,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Projectory",
-      "url": "https://mcp.projectory.ae/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 155,
-      "tools": 4,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "AWS Knowledge",
-      "url": "https://knowledge-mcp.global.api.aws/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 164,
-      "tools": 5,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Microsoft Learn",
-      "url": "https://learn.microsoft.com/api/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 186,
-      "tools": 3,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Apex AI Academy",
-      "url": "https://apexai.academy/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 231,
-      "tools": 30,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "compare.ac: US air conditioner, heat pump and space heater prices",
-      "url": "https://compare.ac/api/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 234,
-      "tools": 14,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Kaswari Ag",
-      "url": "https://mcp.kaswari.ag/ag",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 237,
-      "tools": 167,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Moha: hire in the UAE",
-      "url": "https://employerofrecord.ae/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 252,
-      "tools": 5,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Ovation Properties",
-      "url": "https://mcp.ovation.ae/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 255,
-      "tools": 11,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "GENOSYS UAE",
-      "url": "https://genosys.ae/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 260,
-      "tools": 11,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Pantheon",
-      "url": "https://mcp.pantheon.ad/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 262,
-      "tools": 41,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Colleague Meeting Polls",
-      "url": "https://colleague.ac/polls/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 264,
-      "tools": 15,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "hood. — .hood name service",
-      "url": "https://www.hood.ag/api/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 272,
-      "tools": 5,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Mizan",
-      "url": "https://mizan.ac/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 300,
-      "tools": 6,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Getlead",
-      "url": "https://mcp.getle.ad/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 305,
-      "tools": 35,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Almost Impossible",
-      "url": "https://www.almostimpossible.agency/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 322,
-      "tools": 6,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Brainy Tax — UAE Tax Rules & Deadlines",
-      "url": "https://tax.brainy.ae/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 325,
-      "tools": 5,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Events.Aero",
-      "url": "https://events.aero/mcp/events",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 351,
-      "tools": 5,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "goji",
-      "url": "https://mcp.goji.agency/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 357,
-      "tools": 9,
       "describedPct": 100,
       "failing": []
     },
@@ -260,48 +280,28 @@
       "url": "https://tipline.brainy.ae/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 390,
+      "latencyMs": 375,
       "tools": 6,
       "describedPct": 100,
       "failing": []
     },
     {
-      "name": "Inside Ads",
-      "url": "https://app.inside.ad/api/mcp",
+      "name": "Pantheon",
+      "url": "https://mcp.pantheon.ad/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 415,
-      "tools": 3,
+      "latencyMs": 471,
+      "tools": 41,
       "describedPct": 100,
       "failing": []
     },
     {
-      "name": "Discond",
-      "url": "https://mcp.discond.ae/mcp",
+      "name": "BeachClubs.ae",
+      "url": "https://www.beachclubs.ae/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 418,
-      "tools": 10,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Dubai Data — Dubai real estate statistics",
-      "url": "https://mcp.datadubai.ae/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 421,
-      "tools": 6,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Rainbow Swap",
-      "url": "https://api.rainbow.ag/api/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 448,
-      "tools": 1,
+      "latencyMs": 501,
+      "tools": 4,
       "describedPct": 100,
       "failing": []
     },
@@ -310,18 +310,58 @@
       "url": "https://48.brainy.ae/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 488,
+      "latencyMs": 501,
       "tools": 6,
       "describedPct": 100,
       "failing": []
     },
     {
-      "name": "HireVana - Hire Virtual Assistants & Remote Staff in the UAE and globally",
-      "url": "https://app.hirevana.ae/mcp",
+      "name": "Discond",
+      "url": "https://mcp.discond.ae/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 513,
-      "tools": 3,
+      "latencyMs": 572,
+      "tools": 10,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Moha: hire in the UAE",
+      "url": "https://employerofrecord.ae/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 608,
+      "tools": 5,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Getlead",
+      "url": "https://mcp.getle.ad/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 673,
+      "tools": 35,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Apex AI Academy",
+      "url": "https://apexai.academy/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 726,
+      "tools": 30,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "tide",
+      "url": "https://api.tide.ad/mcp",
+      "score": 94,
+      "grade": "A",
+      "latencyMs": 729,
+      "tools": 38,
       "describedPct": 100,
       "failing": []
     },
@@ -330,118 +370,68 @@
       "url": "https://ase.academy/mcp",
       "score": 94,
       "grade": "A",
-      "latencyMs": 537,
+      "latencyMs": 788,
       "tools": 4,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Brainy Chef Recipes",
+      "url": "https://chef.brainy.ae/mcp",
+      "score": 90,
+      "grade": "A",
+      "latencyMs": 870,
+      "tools": 3,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Inside Ads",
+      "url": "https://app.inside.ad/api/mcp",
+      "score": 90,
+      "grade": "A",
+      "latencyMs": 876,
+      "tools": 3,
+      "describedPct": 100,
+      "failing": []
+    },
+    {
+      "name": "Dubai Data — Dubai real estate statistics",
+      "url": "https://mcp.datadubai.ae/mcp",
+      "score": 90,
+      "grade": "A",
+      "latencyMs": 900,
+      "tools": 6,
       "describedPct": 100,
       "failing": []
     },
     {
       "name": "EasyVoice text to speech",
       "url": "https://easyvoice.ae/api/mcp",
-      "score": 94,
+      "score": 90,
       "grade": "A",
-      "latencyMs": 552,
+      "latencyMs": 946,
       "tools": 7,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "DeepWiki",
-      "url": "https://mcp.deepwiki.com/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 556,
-      "tools": 3,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "docs-mcp",
-      "url": "https://tandem.ac/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 563,
-      "tools": 13,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Alexey Sound — sound recordist, Dubai",
-      "url": "https://alexeysound.ae/agent.php",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 567,
-      "tools": 3,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Fenlight",
-      "url": "https://fenlight.waggle.ae/mcp",
-      "score": 94,
-      "grade": "A",
-      "latencyMs": 592,
-      "tools": 8,
       "describedPct": 100,
       "failing": []
     },
     {
       "name": "Brainy Prices — UAE Cost of Living",
       "url": "https://prices.brainy.ae/mcp/v2",
-      "score": 94,
+      "score": 90,
       "grade": "A",
-      "latencyMs": 788,
+      "latencyMs": 946,
       "tools": 27,
       "describedPct": 100,
       "failing": []
     },
     {
-      "name": "Vera",
-      "url": "https://vera.waggle.ae/v1/mcp",
+      "name": "Alexey Sound — sound recordist, Dubai",
+      "url": "https://alexeysound.ae/agent.php",
       "score": 90,
       "grade": "A",
-      "latencyMs": 899,
-      "tools": 19,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "BeachClubs.ae",
-      "url": "https://www.beachclubs.ae/mcp",
-      "score": 90,
-      "grade": "A",
-      "latencyMs": 1029,
-      "tools": 4,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "TransfersCO Fares",
-      "url": "https://www.transfersco.africa/v1/mcp/public",
-      "score": 90,
-      "grade": "A",
-      "latencyMs": 1088,
-      "tools": 4,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "tide",
-      "url": "https://api.tide.ad/mcp",
-      "score": 90,
-      "grade": "A",
-      "latencyMs": 1132,
-      "tools": 38,
-      "describedPct": 100,
-      "failing": []
-    },
-    {
-      "name": "Plant Guide: Dubai gardening research",
-      "url": "https://plantguide.ae/mcp",
-      "score": 90,
-      "grade": "A",
-      "latencyMs": 1277,
-      "tools": 18,
+      "latencyMs": 1089,
+      "tools": 3,
       "describedPct": 100,
       "failing": []
     },
@@ -450,7 +440,7 @@
       "url": "https://prices.brainy.ae/mcp",
       "score": 90,
       "grade": "A",
-      "latencyMs": 2068,
+      "latencyMs": 1242,
       "tools": 20,
       "describedPct": 100,
       "failing": []
@@ -460,43 +450,7 @@
       "url": "https://mcp.asana.com/mcp",
       "score": 40,
       "grade": "D",
-      "latencyMs": 181,
-      "tools": 0,
-      "describedPct": 0,
-      "failing": [
-        "MCP handshake"
-      ]
-    },
-    {
-      "name": "Avioverse EASA library",
-      "url": "https://avioverse.aero/mcp",
-      "score": 40,
-      "grade": "D",
-      "latencyMs": 401,
-      "tools": 0,
-      "describedPct": 0,
-      "failing": [
-        "MCP handshake"
-      ]
-    },
-    {
-      "name": "groTAX by Grovisor",
-      "url": "https://mcp.grovisor.ae/",
-      "score": 40,
-      "grade": "D",
-      "latencyMs": 419,
-      "tools": 0,
-      "describedPct": 0,
-      "failing": [
-        "MCP handshake"
-      ]
-    },
-    {
-      "name": "lomi.",
-      "url": "https://mcp.lomi.africa/mcp/guest",
-      "score": 40,
-      "grade": "D",
-      "latencyMs": 531,
+      "latencyMs": 370,
       "tools": 0,
       "describedPct": 0,
       "failing": [
