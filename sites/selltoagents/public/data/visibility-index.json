@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21",
-  "brandCount": 112,
+  "updatedAt": "2026-12-28",
+  "brandCount": 113,
   "candidateCount": 137,
   "averageScore": 75,
   "categories": [
@@ -12,7 +12,7 @@
     {
       "category": "Home",
       "count": 17,
-      "averageScore": 74
+      "averageScore": 73
     },
     {
       "category": "Beauty",
@@ -20,14 +20,14 @@
       "averageScore": 77
     },
     {
-      "category": "Outdoor",
-      "count": 12,
-      "averageScore": 71
+      "category": "Food & Beverage",
+      "count": 13,
+      "averageScore": 76
     },
     {
-      "category": "Food & Beverage",
+      "category": "Outdoor",
       "count": 12,
-      "averageScore": 78
+      "averageScore": 73
     },
     {
       "category": "Jewelry",
@@ -42,12 +42,12 @@
     {
       "category": "Electronics",
       "count": 7,
-      "averageScore": 63
+      "averageScore": 66
     },
     {
       "category": "Fitness",
       "count": 5,
-      "averageScore": 70
+      "averageScore": 71
     },
     {
       "category": "Pets",
@@ -101,16 +101,6 @@
       ]
     },
     {
-      "name": "UNTUCKit",
-      "domain": "untuckit.com",
-      "category": "Apparel",
-      "score": 84,
-      "grade": "B",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Faherty",
       "domain": "fahertybrand.com",
       "category": "Apparel",
@@ -131,6 +121,26 @@
       ]
     },
     {
+      "name": "UNTUCKit",
+      "domain": "untuckit.com",
+      "category": "Apparel",
+      "score": 84,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
+      "name": "True Classic",
+      "domain": "trueclassictees.com",
+      "category": "Apparel",
+      "score": 84,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
       "name": "Marine Layer",
       "domain": "marinelayer.com",
       "category": "Apparel",
@@ -143,16 +153,6 @@
     {
       "name": "Spanx",
       "domain": "spanx.com",
-      "category": "Apparel",
-      "score": 84,
-      "grade": "B",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
-      "name": "True Classic",
-      "domain": "trueclassictees.com",
       "category": "Apparel",
       "score": 84,
       "grade": "B",
@@ -191,8 +191,8 @@
       ]
     },
     {
-      "name": "Jones Road",
-      "domain": "jonesroadbeauty.com",
+      "name": "Rare Beauty",
+      "domain": "rarebeauty.com",
       "category": "Beauty",
       "score": 84,
       "grade": "B",
@@ -201,8 +201,8 @@
       ]
     },
     {
-      "name": "Rare Beauty",
-      "domain": "rarebeauty.com",
+      "name": "Jones Road",
+      "domain": "jonesroadbeauty.com",
       "category": "Beauty",
       "score": 84,
       "grade": "B",
@@ -231,16 +231,6 @@
       ]
     },
     {
-      "name": "Kosas",
-      "domain": "kosas.com",
-      "category": "Beauty",
-      "score": 84,
-      "grade": "B",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Tatcha",
       "domain": "tatcha.com",
       "category": "Beauty",
@@ -251,9 +241,19 @@
       ]
     },
     {
-      "name": "Casper",
-      "domain": "casper.com",
-      "category": "Home",
+      "name": "Kosas",
+      "domain": "kosas.com",
+      "category": "Beauty",
+      "score": 84,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
+      "name": "Olaplex",
+      "domain": "olaplex.com",
+      "category": "Beauty",
       "score": 84,
       "grade": "B",
       "failing": [
@@ -271,9 +271,9 @@
       ]
     },
     {
-      "name": "Olaplex",
-      "domain": "olaplex.com",
-      "category": "Beauty",
+      "name": "Casper",
+      "domain": "casper.com",
+      "category": "Home",
       "score": 84,
       "grade": "B",
       "failing": [
@@ -321,8 +321,8 @@
       ]
     },
     {
-      "name": "BioLite",
-      "domain": "bioliteenergy.com",
+      "name": "Stanley",
+      "domain": "stanley1913.com",
       "category": "Outdoor",
       "score": 84,
       "grade": "B",
@@ -351,6 +351,16 @@
       ]
     },
     {
+      "name": "BioLite",
+      "domain": "bioliteenergy.com",
+      "category": "Outdoor",
+      "score": 84,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
       "name": "BÉIS",
       "domain": "beistravel.com",
       "category": "Outdoor",
@@ -371,8 +381,8 @@
       ]
     },
     {
-      "name": "Graza",
-      "domain": "graza.co",
+      "name": "Magic Spoon",
+      "domain": "magicspoon.com",
       "category": "Food & Beverage",
       "score": 84,
       "grade": "B",
@@ -381,8 +391,8 @@
       ]
     },
     {
-      "name": "Magic Spoon",
-      "domain": "magicspoon.com",
+      "name": "Graza",
+      "domain": "graza.co",
       "category": "Food & Beverage",
       "score": 84,
       "grade": "B",
@@ -424,6 +434,16 @@
       "name": "Brightland",
       "domain": "brightland.co",
       "category": "Food & Beverage",
+      "score": 84,
+      "grade": "B",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
+      "name": "Anker",
+      "domain": "anker.com",
+      "category": "Electronics",
       "score": 84,
       "grade": "B",
       "failing": [
@@ -501,8 +521,8 @@
       ]
     },
     {
-      "name": "Quince",
-      "domain": "quince.com",
+      "name": "Chubbies",
+      "domain": "chubbiesshorts.com",
       "category": "Apparel",
       "score": 80,
       "grade": "B",
@@ -511,8 +531,8 @@
       ]
     },
     {
-      "name": "Chubbies",
-      "domain": "chubbiesshorts.com",
+      "name": "Quince",
+      "domain": "quince.com",
       "category": "Apparel",
       "score": 80,
       "grade": "B",
@@ -632,16 +652,6 @@
       ]
     },
     {
-      "name": "Anker",
-      "domain": "anker.com",
-      "category": "Electronics",
-      "score": 78,
-      "grade": "B",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Buck Mason",
       "domain": "buckmason.com",
       "category": "Apparel",
@@ -725,16 +735,6 @@
       ]
     },
     {
-      "name": "Harry's",
-      "domain": "harrys.com",
-      "category": "Beauty",
-      "score": 72,
-      "grade": "C",
-      "failing": [
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Dr. Squatch",
       "domain": "drsquatch.com",
       "category": "Beauty",
@@ -755,9 +755,29 @@
       ]
     },
     {
+      "name": "Harry's",
+      "domain": "harrys.com",
+      "category": "Beauty",
+      "score": 72,
+      "grade": "C",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
       "name": "Caraway",
       "domain": "carawayhome.com",
       "category": "Home",
+      "score": 72,
+      "grade": "C",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
+      "name": "Osprey",
+      "domain": "osprey.com",
+      "category": "Outdoor",
       "score": 72,
       "grade": "C",
       "failing": [
@@ -775,9 +795,9 @@
       ]
     },
     {
-      "name": "Osprey",
-      "domain": "osprey.com",
-      "category": "Outdoor",
+      "name": "Nothing",
+      "domain": "nothing.tech",
+      "category": "Electronics",
       "score": 72,
       "grade": "C",
       "failing": [
@@ -817,6 +837,16 @@
     {
       "name": "Rogue Fitness",
       "domain": "roguefitness.com",
+      "category": "Fitness",
+      "score": 72,
+      "grade": "C",
+      "failing": [
+        "Product / Offer schema"
+      ]
+    },
+    {
+      "name": "Oura",
+      "domain": "ouraring.com",
       "category": "Fitness",
       "score": 72,
       "grade": "C",
@@ -890,17 +920,6 @@
       ]
     },
     {
-      "name": "Our Place",
-      "domain": "fromourplace.com",
-      "category": "Home",
-      "score": 69,
-      "grade": "C",
-      "failing": [
-        "JSON-LD present",
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Parachute",
       "domain": "parachutehome.com",
       "category": "Home",
@@ -912,9 +931,9 @@
       ]
     },
     {
-      "name": "Stanley",
-      "domain": "stanley1913.com",
-      "category": "Outdoor",
+      "name": "Our Place",
+      "domain": "fromourplace.com",
+      "category": "Home",
       "score": 69,
       "grade": "C",
       "failing": [
@@ -1022,17 +1041,6 @@
       ]
     },
     {
-      "name": "Oura",
-      "domain": "ouraring.com",
-      "category": "Fitness",
-      "score": 68,
-      "grade": "C",
-      "failing": [
-        "Product / Offer schema",
-        "Descriptive <title>"
-      ]
-    },
-    {
       "name": "Sundays for Dogs",
       "domain": "sundaysfordogs.com",
       "category": "Pets",
@@ -1123,17 +1131,6 @@
       ]
     },
     {
-      "name": "Nothing",
-      "domain": "nothing.tech",
-      "category": "Electronics",
-      "score": 57,
-      "grade": "C",
-      "failing": [
-        "JSON-LD present",
-        "Product / Offer schema"
-      ]
-    },
-    {
       "name": "Ollie",
       "domain": "myollie.com",
       "category": "Pets",
@@ -1202,15 +1199,27 @@
       ]
     },
     {
+      "name": "Poppi",
+      "domain": "drinkpoppi.com",
+      "category": "Food & Beverage",
+      "score": 44,
+      "grade": "D",
+      "failing": [
+        "Product / Offer schema",
+        "Descriptive <title>"
+      ]
+    },
+    {
       "name": "Article",
       "domain": "article.com",
       "category": "Home",
-      "score": 41,
-      "grade": "D",
+      "score": 34,
+      "grade": "F",
       "failing": [
+        "GPTBot",
+        "ClaudeBot",
         "JSON-LD present",
-        "Product / Offer schema",
-        "Descriptive <title>"
+        "Product / Offer schema"
       ]
     },
     {
