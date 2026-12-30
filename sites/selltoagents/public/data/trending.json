@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29",
-  "generatedAtUtc": "2026-12-29T13:55:22.105Z",
+  "updatedAt": "2026-12-30",
+  "generatedAtUtc": "2026-12-30T13:07:02.920Z",
   "geos": [
     "US",
     "GB",
@@ -11,59 +11,150 @@
   "trendingTopics": [],
   "news": [
     {
-      "title": "Retailers Expect 18.6% of Holiday Sales to Be Returned, NRF and ReturnPro Report Preview Finds - Retail TouchPoints",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ3hQc2FNcGVnUGhxWC1hQksxZllrMEQ0T19GWjVFdldhX09ZZndFYmNGVUNYMHVEblFuQlBjNEJMaG5pU1E1OFZlUlFKMnVtMDliMFZSUGk2MXFvT19sRHBmWnJwODdzM0lGcm9BSi11bFp3cURhdGlVQzNVSEZXa2NudXBYekFoU1NqZFpydlMydUg5aDRkTXhfYWZ1bXY2X1FpQkNVQ0pDZjRXT0lCTl83OTVmV3k3amRRY0MxUEVBNkpVdmhjSHJtS2pNNUlqeTlfMnJR?oc=5",
-      "published": "Tue, 29 Dec 2026 12:01:59 GMT",
+      "title": "Designing a Stage-Only Remote MCP Server: Letting AI Agents Prep Cold Outreach Without Touching SMTP - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE40aGo0Y1hRc1pjX21IY0FwQ0NaVy02UDNsNGVhaTlsWFItMWRsejMxeUVDRXc0OFhpYktR?oc=5",
+      "published": "Wed, 30 Dec 2026 12:05:38 GMT",
+      "source": "Howl.Link",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "New York City asks whose side AI shopping agents are on - PPC Land",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14MmktTHVqWjhtUF9UbXRoR2FFVzh1dEp3QUpxenVrLUlPMlZYanJ5LTVjckJid3d5amQwM2hteTRHdTZieEM5MXhNMW1SWW03aFZsM0xvbTFRRTllNDZqeWpUdERuZF9Nc1R2SS1zTThmSl90dGhLNFY4eS1oUQ?oc=5",
+      "published": "Wed, 30 Dec 2026 11:18:14 GMT",
+      "source": "PPC Land",
+      "query": "AI shopping agent OR AI shopping agents"
+    },
+    {
+      "title": "Security oversight agent - PPC Land",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEVnRmVU1LeHoxeWFlN3FUSTRraXVnVGdBUC1mXzZ6NmtMYm9STmZwaGpBUUowMlpBWHBlZGo3aUdOOHh1dXc5UjVkVDR0RmVjd1czZg?oc=5",
+      "published": "Wed, 30 Dec 2026 10:59:25 GMT",
+      "source": "PPC Land",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Beyond SEO and GEO: Synscribe publishes the Agentic Discovery Playbook to help companies get chosen by AI agents - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPTmpkeEpxX0dFaGxVeFp3eWhRMlBGZ19NeDRLbDFwSWpJLWJQLVE0bDN2bTV0VWV0MkR4U3EyQVZ1VjY3M1ZXWVlhd1Fyc0txbTVwVG9jR1UyR0h2VUFJaWh5dGM3bXJwRnpDdzNxZjROcXVVSFF0X2oySjNJY0NoSk5kbXpKYXV0TmhiaXY4Ynh5ajQwRUFMT2E2N3JUWi1pdGhMa2M1dVRLN2JJNDZfVWgxWnR0YnBZOWhxLUIyWVRCV29tUjJvcl9ZTmxhX1h0VEJxbUZLal9DUjRfTExHdGw0Ry1nY0pfeTlZV0taNGp1cGUyYU1rVnpyMm9Oem5xaGlwbkJsNVRCUDRteGEyci1TSkhqdTRodXNF?oc=5",
+      "published": "Wed, 30 Dec 2026 10:37:00 GMT",
+      "source": "Business Insider",
+      "query": "llms.txt"
+    },
+    {
+      "title": "HexStrike AI: From Pentest Tool to Attacker Toolkit - SOCRadar",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RQzhicEtRZFA2STROR1dsQm93ci1sTGlRYmtRQ0ZMaFpuTnFJbmFxNnpuU1Z1VkdlTjFJcXhGZXk2VjJLbkJEb1ZkZThYMnVjQmoyVi1ndzRyRXhDR1lhMFRMNlJZZw?oc=5",
+      "published": "Wed, 30 Dec 2026 10:32:44 GMT",
+      "source": "SOCRadar",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "The enterprise value shift: How the rise of agentic commerce is reframing the role of CX, marketing, and brand as proven growth drivers - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR011MEZnYUJBcTQtZkd1aWVvNVoxNHZTMkd3eUdXRlFQUmZmWFJJUFhfOFFqM3FVVTJLVlNtYUszTnhEQzBocnpiU3VuaFVjeW5HNElaN3FBdDJEb0JFdVNHSWw5R05zc3hfU0VDVms0OXZ3QUNlbU5neUpLdGhaUVd3T1hvZzVHcmhWR3VDS1NfaDRueVRieFZGV1F1bDlUTlhxNjlxTUNvVUwtVUlZNTZZNDdTcTUxTWRQX2Q3dVFtVGM?oc=5",
+      "published": "Wed, 30 Dec 2026 09:08:00 GMT",
+      "source": "Fortune",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Tencent Cloud AI Gateway Unveils New Version to Govern AI Calls Through a Single Entry Point - Press Release Hub",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNDhOYWZsWXFoeFU0UXB3MnlsSkhfOGtvbmlJSXBrUFhzaGF4N0plR0lfSldoZ0IzbWJ1d2Ftb2I4NVhtSzNGSGJsQzVnZ2gta2NGMl9sU0FZbTF1S1E1WFhRZFRnbHh5Sk16SGNwX2dMZm8wYzJHZ3RaTDRRWXByM1RtYWF5UVFpcmFPUDJNRFpXN1JfWVVhU2sxaHgxeGZwdWhtTjIwLWtiRWNJdEplM0V3TEZsMVJQT25xNUlVZEVZMUIyRy1TT1dOR2FwaXpxeVc1RmRTd0xHbDZ5?oc=5",
+      "published": "Wed, 30 Dec 2026 05:02:34 GMT",
+      "source": "Press Release Hub",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Tencent Cloud AI Gateway Unveils New Version to Govern AI Calls Through a Single Entry Point - Charleston Gazette-Mail",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdlJKanlQUzhpemFiUXVHUTc5c2dpOWVmY0NPcTdjVHEySXdZTl9XTEdQSjlkTDA1Q1hKbk5GWHRtVm5RZ1cyUF9YQld0ZlVMbUtTMTFtQTdYdTc3M0d1STUxcWZVRXpVZ0RwNlVNcF8xRnhrYlBoNGd3ajQxZVB1TjNmbWpHLVl1WHJhYUo0NVBKYjliZVZrOEREemxBZS15dC0yejVoOUFnS1B3VEEtVWVLTm92LXpqVkdPME9hWVgydnN1MXZjN05VaFRrNGhZMjA1b1l6RG9Jb3p1N0hNZ2k3ZXJsYi1zQ0g1OXBxcllsRXFHa1RDMjRpU1lWWUFtblFJbndsWGxldDNhTDI0dEpaTndfN3VDRjlJREh2SzlGcWc?oc=5",
+      "published": "Wed, 30 Dec 2026 05:00:00 GMT",
+      "source": "Charleston Gazette-Mail",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Tencent Cloud AI Gateway Unveils New Version to Govern AI Calls Through a Single Entry Point - The Rome News-Tribune",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQSHlmYVNCM3JWdk5IZ3dvaFZwZy12VkVvWmU2RzNfemhINUFkZm54MzhjOUJpZXJPeEtLZFd0eTBPa0RZZXdaZkZQcGVxQmxiMmVmaWp5Q1BqUFVveHJxeXRqV0syVGkzMVlTaHh2NUxfdE1FMzJJLUQzZ0xSc3p3amFkMjlzbmdCVUFUMGl3ck42dUJzemYyOXQxa1BuU1h0X1gtZXhqNFVCT2l2cFBsNVJvc3gwM21zcEg4bllEUUh3NXQzOXhtTFk4UGt6S3dhQThpeEN0bExLaHJjOHVZU2VYSlZBb1FVQzk0cERjdW1Hd2ZrTVFiVkthaVcxMjVTWEhJOFEwRGZaRzhnYVg0ZUlicHQ4aEJBc2JBYXJsM3dyNDI1dFJZWUJSYjI?oc=5",
+      "published": "Wed, 30 Dec 2026 05:00:00 GMT",
+      "source": "The Rome News-Tribune",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Volt Cortex Enters Private Preview for Business Central; AI Migration and AL Speed Claims Remain Unverified - Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0duV1NDbUFyTTVTOFQxbnRpNDNIemJjT2xiUzRpQ2dCeEJUZkJfQjFBY0hWWkc5bDJYb1BocjVlbGVvRTcyaElIaUxLZTdiNkNaa3lBRF9zSFhYT2RNVWdEc2NFSlhkamtfUDJhaXo0U3BHYkpKcC1KRlJ4cUdhcDBSY3hLNmZ1cEE0OWhGZ1ZiSWpTM0NQaUhiRHljXy1RX3BfUlplOThPOEkxZGxWOEd4QkYyOTZuVnE4QTJlc2xYQnF5eGdJNzFmcUxpVlBZdTVNMzJVaGZBbzJY?oc=5",
+      "published": "Wed, 30 Dec 2026 00:52:09 GMT",
+      "source": "Windows Forum",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Rustyard: Rust App Store With an MCP Server (2,000 Stars) - explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQckg3Q3VrMXJ2bGZjcjE1NGhqVTZKaHhqXzU1ZXVkWG1QZ3Q5S3UzeWhKejYtQ0dDVXMxQW8xVjhxcURKd1VPOGJGMjJJU00xRm02N04zOE13M083LVJoR2VxZjduQlE0YVhDSWs5dGx2OGJVenlHQk9fVGhmNmZEVHBac3ZacUQyUGh1cExNVkZySHdZak83RmlmbnIwMmw0QjRra3RJUQ?oc=5",
+      "published": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "source": "explainx.ai",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Google adds remote forking and plugin sync to Antigravity - TestingCatalog AI News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUnZIb29BMFZEeU5CY2FQUUFwNW4xNFlYVW91Mi1pRzlmdTVBdUprYy0ySVNDSlB1aEFGcmRXVU9icFg3VDZVbUZQMldpNW9ILXNySm9la01IZnJKekZndG9WN3Eza1lEcGtRQlpiN3VUTHNVYW9NWVlobndfQWNJY3B5aFg3eVdzTEY0VG0tLVNSbkk?oc=5",
+      "published": "Tue, 29 Dec 2026 22:59:29 GMT",
+      "source": "TestingCatalog AI News",
+      "query": "Model Context Protocol"
+    },
+    {
+      "title": "Everli Opens Online Grocery Network to AI Agents - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTklnbVhuYUtuLXZmY0ZaSGdUcFdQUUdxZXBMVWtDM3puVGxLZzhiUmVvandhMTZza1dZTUY3cHhrZERZS01zSVlXWURYQUJwbmRfTENNZ1U1MTJNZGFWbXdyR1pzckc1ZTRlNVZXa1dXSk5nTXA0elFoOTRDN1VrQmJZa293amVwMkYyLVBjYy1ZcTEtYjR0SkYxR3I?oc=5",
+      "published": "Tue, 29 Dec 2026 20:19:48 GMT",
+      "source": "PYMNTS.com",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Awin Acquires Majority Stake in Upfluence to Accelerate Creator Commerce Growth - Retail TouchPoints",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZlRhbW1Qc0Y5UUc1MFFOY0ptUnpLQnFNQndrRERmUGpZMy1QOWI4OEhOUUdCVjd5NWxOZXg2cnVCTDVycjVnTmhxQ3JyM1RyVmRLaTJYRUIwZThzOGIyMmZvcWtpNnpiM0ZMSERmZFV2d3JBWExQQlpjemxFREJaOVJ3dDY1UHpKT0JWRWtjcmRQZTF4eXB2bHg5clpzVHZPZkJYZTBoTW4yd19rby1KazN3Q0ZiRjBZZzBXcUNxQm9WeTBY?oc=5",
+      "published": "Tue, 29 Dec 2026 20:03:16 GMT",
       "source": "Retail TouchPoints",
       "query": "agentic commerce"
     },
     {
-      "title": "Odysseus check-in prompt injection: no stable patch yet - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWF9ua21zcnhJT3lmbktPZGVpLUxCbGdQeVZJakdpUnpJN3lhaFpraTBQNk1aSWRsdkdMS3pNa015YVNuR2h1cEowUHJ5dzMwbHF4STJvMVpWUmt0Q0xncjRXZFRzZmZsVzc1amxaZDBCMDJ0X0VaSWpCVXBtVXFNeg?oc=5",
-      "published": "Tue, 29 Dec 2026 08:49:38 GMT",
-      "source": "OrcaRouter",
+      "title": "CVE-2026-81735: UI-TARS MCP Servers Exposed to Remote Commands; Fix Never Reached npm - Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaF9vZ19zTHlBdGFjUThMd1dlUVJRZEplZEJObWhhTklfWnMtMWpGYXlONmFpTWhDbm9ibUZXX0loRFBUV0l3alhFQ2ZWUFdMN1RkU0dTU3RPVnMzcGtjOU9fMmZMMnNjZjN2RE1fMlBHWElqdjdrTXRUYWtLSGM0cHF3TVFwY0FlbHdrV0pRS2VOdDRqQWdrX3AwX1dFR1dnMXVxWEhDS2ZBSXBkTHhITDR5eERKeVFMNkptaXJR?oc=5",
+      "published": "Tue, 29 Dec 2026 19:39:36 GMT",
+      "source": "Windows Forum",
       "query": "Model Context Protocol"
     },
     {
-      "title": "Alexander Aviation Associates MCP server for AI quote requests - Travel Radar",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeTRMcms5NEQ3N1B1OWRsb2pjelk5YW1ZQ1FpaWFrU3Z2UVp2QkVaQzZjTk5IUm9XbHhCdy1uT2ltNHVxSGR6SkdrQ3hxeWpwQVBrNEE2SWNJalpRb2QwdmZWb3ptNnZQN2QyeG45UmxsX01Sa1lJR2daaVFycnNxano1SngtV0hrUHdHRlZCcWlwQQ?oc=5",
-      "published": "Tue, 29 Dec 2026 07:24:15 GMT",
-      "source": "Travel Radar",
-      "query": "Model Context Protocol"
+      "title": "Retail TouchPoints Predictions 2027: Qburst’s Arun Ramchandran - Retail TouchPoints",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaWdMMW1XRFF0NEQ5Q1NoT3E0ZmpIMkFNY2ZjRVpES0prQ0hzdHV5dm5jNHoydldtWUNvNVNVQVVqMUM3OHRfTVdLZ1NpYXY3eFF4Q2hiNEhvZjBBNmpHNzZxY1UzSmdXTHdyXzNJOUF4NmlHR1U4Y3Q4dEQ4eUZGcVRoNEdzMGZuT05wcV9RM25lNFlkazRERzR6dWExVGMyY2Jla1lyaw?oc=5",
+      "published": "Tue, 29 Dec 2026 18:48:24 GMT",
+      "source": "Retail TouchPoints",
+      "query": "agentic commerce"
     },
     {
-      "title": "Google deleted from its own blog a text in which two employees from the cloud division wrote that, because of the answers generated by artificial intelligence, \"far fewer people\" are reaching the websites from which the information is taken. - Informat.ro",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0dLV3k3T01Ja0xiOERCWFBid0FSMm1LZzhHZC1PMHYzODVxR2czWmV4Zk1yVzdYcTcwWEY4WWwxVVRtelFfcFlKMVR4RHprSE1hejE3WjJOcExpRTN1aUJxd1BNQzQ0bHVYdWp1am91QUhzMjMtUG9JVXB0aGxVWmpsUGsyNTI2ZmhtODZvcWJMWEtEWENVcndTTXVHdEViNDFv?oc=5",
-      "published": "Tue, 29 Dec 2026 06:52:19 GMT",
-      "source": "Informat.ro",
+      "title": "NavMDs Accelerates AI Doctor Search with Integration of ChatGPT Plugins, Claude, and Gemini - Tallahassee Democrat",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYkVGM1BhTGRjWGxzSjBHQjFpRHVwTjc3TVVjRjk2SHFpWkNpTGF1dTM5c0F5eE5vTEtMLUNOZDk4SXZ0U2gzVE1fM3ZldjByS0ZQRElBUW1aMW5EeGF1V0RBanoxMkI4ZkVzLTlRS2FvSUg2TkdSN2VtUTFtVlA0dlBBQjVYVVVPeGVabGRMR1NSOXFjajNWWDVKVEN0X2lLQklQdkdRcXJqc0NzQ01abG1rZ21nNDBTU3hHOThtbElBZjVQR2djWlNOMGNzZVJ6LWN4WjVzZWozcjdtUEE?oc=5",
+      "published": "Tue, 29 Dec 2026 18:44:03 GMT",
+      "source": "Tallahassee Democrat",
       "query": "llms.txt"
     },
     {
-      "title": "WEX MCP Gateway Brings Identity to Agent Actions - remio",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT19mcS1nVlRKeDBaaGRvVWozYTY0R3FWMVF0TTZQa0JyRnBzYXNJcmJfYWo2ZXhld1FNNVRfVEllbHlrU0IxOWhJRVItNXNzb2dsZ3FscmtfTVA0cVRmSlJrVHY2aDhBcjBNNDgwUmY3WVRZRTAzS1U5VnJ6aEQ0aDdvUlE?oc=5",
-      "published": "Tue, 29 Dec 2026 06:28:02 GMT",
-      "source": "remio",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "SquooshFit MCP Compression Targets 100 KB - remio",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nUHN6SW8zd3h4U1hPcFpNYVlZdjJwbTRfRzFVYVhOQVpuN1l5clNqajMxOXhSMmxBYUpTSU5HTkN1T2x4UEpXZHI3M2RkdElhUzhTdmJPRndnQ3lVYk5ZMEJvMDZOUXhzWGplbndxNG9IVTlIUTJJOUhkSQ?oc=5",
-      "published": "Tue, 29 Dec 2026 06:26:22 GMT",
-      "source": "remio",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Amazon made $19.6 billion from advertising in a single quarter; AI shopping agents could bring more sales while making ads less valuable, Spiros Margaris notes - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNG5iOERnX0ZkYjRpSXBXNUoyMEd3a1lJdUVzWVpGcE5KbjNELXJ5VUhySUgxMjBnR3VoY0VKM21WeXNJSHdhYzBqY2FkX1BHbF9kYjNXYnFjUGdSUzAxVDRXXzRWWGJNQ1ZJYlJJYUdPVWszMC1OR0dDOGRERnA1b1ZkTEFrUHc?oc=5",
-      "published": "Tue, 29 Dec 2026 04:55:19 GMT",
-      "source": "Traders Union",
+      "title": "Amazon (NASDAQ:AMZN) Opens Its Store To Outside AI Shopping Agents In A Bold Bid - Kalkine Media",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ2dMeE00MU40SHBhR1BvYWVQREdrdUpkNm9jbVkwWTM0Q1k3X1M1aUZISFltOWNDLTJLblVoandRdWdhQ1F6aFFObnpzV0xqemZPOGxhTmJkMnRueEhrTWVoNERGUjR6VjM5cFdReV95Ym93NWdQaXdJY09kR3dLd084U0s1Rm9LQmNLVVR2V1ZXY1RvVk16bHBOVGxkSVAyZTR4NkFXUDVmWnZPYVlUekQwYU9KTlh3My13MXln?oc=5",
+      "published": "Tue, 29 Dec 2026 18:27:00 GMT",
+      "source": "Kalkine Media",
       "query": "AI shopping agent OR AI shopping agents"
     },
     {
-      "title": "Power Automate for Desktop MCP Server Targets February 2027 Preview for AI-Assisted Flow Development - Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbFY3OE1kR1hxemUwOVNFQnZISS04c0RRT0xOcG9NdE42aWoxaGppSVhOM2JkSEY2VjVtRHNDaDQ4cW13SzFRbjh6MlhlMlJPQWhHTTQxQXE3WUZERUpzTVE4cnlFV1lST1FOS2d2c1hkWmJHdEdsTmJhZkZnU2hYb2FTckhwQU1sMFRyTE5zUHBYSFA0TDhKZEZrZDNjYTNWMDhEeElSR0lJaW9OanJ6QXBRMHNVT0Z0TFZlaDZEV1JEdDZ2OHR5RGFHVlJUd09Cck9vWA?oc=5",
-      "published": "Tue, 29 Dec 2026 01:33:30 GMT",
-      "source": "Windows Forum",
+      "title": "Shopify Shares Jump 45% as Merchants Win Agentic Sales - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd05LSGVXbjVFWHVkekZOTmJINkVwem0wVkVUSThUaGNYVzUwZkh4WUJrSU1qVi1MU1FzNi03aWU0V1ROUXk5aExxUlBHWGwwbnBzWVh1YmVnTDRtNzgyc2h2UW4wZnl0Szl0QzA2V0RmT1lNQW5QZ0hzZVJpbjdZZFRub0tLV0tzejkyMzd6WlF4S01zdGNhdjVleEFXU1RKWHFXLTdibDkzNFJkeDRZUnJaNVFYeVFFUDB1bEliT1dSS0RlUXlsdQ?oc=5",
+      "published": "Tue, 29 Dec 2026 15:59:45 GMT",
+      "source": "PYMNTS.com",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Retail TouchPoints Predictions 2027: BigCommerce’s Travis Hess - Retail TouchPoints",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTl1QVhNQnhjeWVSTkQ1VjZFMS1fRTB5RmJKX2tjeUdmeE1qVUZYSHFhV0xfQ3Q2WnU0dVJTLWtUTHRqd0xIZ0N0bEh2MG81d2FjZ19DZ0ZUWjRXQUR2aU1uVGQtQ0pWUzljNEw4Mk5IQjRabGNTYU02Z2xtRGxoLTJlaGNlck4xcnhoRlI5dDYyU3BnNVRxc2toenpzQzA3THJvOUVuUkhjNnVjWVpFX2pZLXY5MzcyWjQ4?oc=5",
+      "published": "Tue, 29 Dec 2026 15:02:00 GMT",
+      "source": "Retail TouchPoints",
+      "query": "agentic commerce"
+    },
+    {
+      "title": "Unleashing Dynamo with Autodesk Assistant and MCP: From Intent to Inspectable Graphs - Autodesk",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSXE1ZmxmOXQ5WkZWekJzQjFZVFREeUVFSEZ2VEllamwxNmJUcXhzckZBekxYeVYtTVRQcG11eExXYlRnb3JGbGJPLVRwTlZNemc5WHJVVnpTSnBWV2xBREZic0ZHRDZCZ3h6Nkk3N1pUNUJlbUtVamRNWjJFLUhHaEF4S29jcGtQTkZob0RDc2lUTmUzMnRJa183VVpCM0pDUmQ2ZG9vZk94N09IU2dCWmM1R3JtbVh4VFRaUzIzcFlIMmFNUHBkVkU3SlA3WmFZQnFFSUd2S2NEeXp2aDdINS1RalpKNWs0cEVtaGQxTjIzdXNhS1hfek84aDRXaEFhdFRkYTcxQVJFUk5aQW9VS240LWNsOVhXcWlvNHczRDg?oc=5",
+      "published": "Tue, 29 Dec 2026 14:27:01 GMT",
+      "source": "Autodesk",
       "query": "Model Context Protocol"
     },
     {
@@ -84,97 +175,6 @@
       "title": "Retail TouchPoints Predictions 2027: Zoomd’s Omri Argaman - Retail TouchPoints",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNVc3dGw4M3VFUG5zem4zVnAtVUsteThReDZxWFlsNGpDQUZaYm1ibjdUZFJiUjBRcWxjNzlkdUNCZEMtQjJFUGtiSTZGT0EzR2tjWjRlbm1WemdmU2VrakdPamxUdEozZ0d2emFRUmJmUW9sQ1BOOWlVTEVuWGtVWENyek02SGEtZVJuRFBWNFpMQmI2a0ROMjc4RmdjcXJ1eWhHVk83NG5PUE45VGxXMVdsRDR3c2hw?oc=5",
       "published": "Mon, 28 Dec 2026 23:04:06 GMT",
-      "source": "Retail TouchPoints",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "I added an MCP and now Claude can make real phone calls - MakeUseOf",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrVVNIcldkSnk1clYzeWJ5dVEyVzV0N0I2Q2Y2NU9JUm00NmFEX3I1V0VZdDk2UFJnZ0hhTTU5T245ZW1IMGtZbkgxZWt0MnhjU1U2blpPWFRzUkpuQmROSVdYdlRtTGtnRDg5dzZZMnh6bkU?oc=5",
-      "published": "Mon, 28 Dec 2026 21:00:20 GMT",
-      "source": "MakeUseOf",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "FastAPI 0.169.0 adds native MCP server support powered by FastMCP - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUzhyYTk5NklkeEFJSUFqWjlETVVYYWJILWtpNzMtaVZLWXpsbk9ISmdKbDdxRE1aaVlQc1NOQzluVjBKMHRyaTdVVVVTcTU2U0tDaHBmRHhBcTVsOUkyMnN2dGxBcGVmZVhwN0ZGNUJtWUhpaklrTWJDamo0aHZwdDZKSkE1dXFWSmU4Ug?oc=5",
-      "published": "Mon, 28 Dec 2026 20:35:39 GMT",
-      "source": "MLQ.ai",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Zipline Expands Zippy AI Assistant to Connect Frontline Workers With Enterprise Systems - Retail TouchPoints",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTlVYTVlxRi1FUWYxZnlDNkNFNkJOQ2pOYXIzZEFfYXZvenBKLUg2Y25rTmZVYnlXQTdYdDk4ZWJVeDJTdW5JTGxjR3JJZEU1WmRaUWVsZGdXOUxhWkR6T0FMOHlHd2FfNmdIS3ZQZm9CMzFneW9FLUpGWnRNRk5tNEFsbWE0TUFlY1Q2QkMyTHJGUk9Va3RsQUxxYl9nV09OSTNXeDctVFRuTXJkbUhpa3lkY2JnMzUyWUhRTkJMcFlPTzNnVnpGWmJ3U1RsQXc?oc=5",
-      "published": "Mon, 28 Dec 2026 20:05:52 GMT",
-      "source": "Retail TouchPoints",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "Websites Now Have Two Audiences, and the Second One Doesn't Click - HackerNoon",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQVk5X0FYbmE1SFpWMlhvSnlrYm11bzUyUnNHc3MtUGVnOUdlb3BUUk51ak5TdWZuYlpwTXhmc1RQTThYRUM1WEhySUtFeHllYTZEeHEyMXV2MDhIWV95eVdxMnJSYWxWZElRWEkxQmpLbVRaUnhXOTBXTW10aXFNcXJXb2toTWVwZ2o0MFo2aw?oc=5",
-      "published": "Mon, 28 Dec 2026 19:09:46 GMT",
-      "source": "HackerNoon",
-      "query": "llms.txt"
-    },
-    {
-      "title": "Pixel Art Studio Harness - App Developer Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PLXNuT2RkZDhNNzZSeU1GUHhWY0Q4WXk4bFJZTE1XSzE2X05WbnZhdUdEZ0hDWmtINUdiVXFjYzREeldIV013YlMzSGkwU1NqcXF2dUU2QlV2RG1Ha0RLYVl4UFlLeVBoU0E?oc=5",
-      "published": "Mon, 28 Dec 2026 19:00:10 GMT",
-      "source": "App Developer Magazine",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Retail TouchPoints Predictions 2027: QualityAI’s Garry Heon - Retail TouchPoints",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3ZJa0VQZ0pEU0ROSFBTUWwzaDd5WURCY1BmTWNGZ0daQ2NtWlJOeWhYVnNTT0JFbG9vVndnR1dFLVJQbkVhRHZIUXBBVTBOaVFZZk8wOW1PTjFtR1p1S2FyODdwa1Ixd0pOb1E4T0M2c0RIdTBMb244cmRtcVNRcmlETlpoejJmdzJFM212SEx4ZEN0dk9GdksyLU9tQnFsYTJN?oc=5",
-      "published": "Mon, 28 Dec 2026 18:35:50 GMT",
-      "source": "Retail TouchPoints",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore - Amazon Web Services",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcVBYRElJUGM4ejBHd0ttcTlDOXRlajFBTFRvLWdOZXJLakZiQ2FIUXJXNF83VWM4Q0stcmlGWHU5RXc0YWJrRnNzODN4alJEalBZZGhOWFJBOG9YVEhGVzV6LWlIYzdCUy1rVGh2MkZqVTBsVHRRS1F6UWhKNDcxNGxQNXlpU1B4ZVFHT3BGRWI5RzBHYVpCSjNzQ3BSalgtNnFIcUw4VS1vdVA3V0xlT3FQSlViV2hsUGMyYmc2VXpzXzA4em9JdHBsakNPeDFLdElvNUdCbnRkYUZyLTJubUZB?oc=5",
-      "published": "Mon, 28 Dec 2026 18:05:17 GMT",
-      "source": "Amazon Web Services",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "The TechBeat: How I Built 4 MCP Servers With 259 Tools to Run My Entire Workflow (12/28/2026) - HackerNoon",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vXzNHYWpTSXR5UDMwSkIyOXhQVU5GdTJiT3cxcFJkUWY0QkM1em81M0hjcnhycno5TDFNUUw4NlpFVzNjYklLRW1Cd19YbExlVk95cA?oc=5",
-      "published": "Mon, 28 Dec 2026 17:45:14 GMT",
-      "source": "HackerNoon",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Gen Z Shoppers Favor Quality Over Brand Names, First Insight Study Finds - Retail TouchPoints",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVFlqb2R6d1ZZeWxzR1V3ZEhRR000ZjgtNEE4dGZlNGpBNFh3cDBNZTlkV01rNlM4Z09rVU9IX2RhUFdyNlpmMW8xXzU5SlJEQnEwVXhYUXA1LUllN04yZFNPcE5TYWxfbEdPaVFoaXByNGxLYVBpNVFuT2IzMWhucW1TYnB4SkIwLThudHB2d1pSNjlud3F5andLbTcySUdRMWh3dDJXYXBPamxPZXlENk5BQ3EyQ1o3S3c?oc=5",
-      "published": "Mon, 28 Dec 2026 17:03:10 GMT",
-      "source": "Retail TouchPoints",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "What Is MCP? How It Works, What It Costs and Where It Fails - MarkTechPost",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmOW9ZMmpnNW5WakNad1Nod2JYZ3J5NF9LY3pTRkxPdGlZc1JMUk9rNENMNGdYWmh0UG9MZWUzVm1tRWNWVUpnRUR5dFRzNUYzZ1pJeW9IT3dUMlNzQmo1UU1B?oc=5",
-      "published": "Mon, 28 Dec 2026 16:51:35 GMT",
-      "source": "MarkTechPost",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Browsewright Open Source Adds APIs and Live MCP - remio",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTFZxRk9tYXRjZjNsS0FxaGVacGlKcUd5cDh4bF9SeXUxOURaMXFTaGgxbGJFb1VRRmRRQ1dxN2M1Y3hwaG1RV05xazBXWGNqYkhaSnBLUmF4SENFQWdaTHpldFVzZTZ2UUhRQThjblE5dzJZNEJmdWd2TlViOGZFYlpjMA?oc=5",
-      "published": "Mon, 28 Dec 2026 16:36:52 GMT",
-      "source": "remio",
-      "query": "Model Context Protocol"
-    },
-    {
-      "title": "Run Finance CEO: agents are ‘only as good as the data underneath them’ - The Next Web",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbml4RUJRMERZUl9RYnJDVjlSQl92cjVwai1iUFZLRFFjWV9FTGpRcnFBYXNNRUVpai1pbUZNdUpQOFZJem9fYXk5Rldia0lfNzZHUkRTTFBsMlg4ZU1zSDVRSEYzb0txV3hJVlFLN28wOGtmOGpocWFQV0FQSE1FUGpDb0NJazA?oc=5",
-      "published": "Mon, 28 Dec 2026 16:03:40 GMT",
-      "source": "The Next Web",
-      "query": "agentic commerce"
-    },
-    {
-      "title": "Retail TouchPoints.com Predictions 2027: GGWP’s George Ng - Retail TouchPoints",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYS1GU1I0TDBlMC1UdHNMNDdpc1h0Y1RHdWtWOURlTkdVQnRudVpkUVA1Qk5IdkFMdE9lYnlTM1V2eTN6aU95SVhJaUhCYXNwdTNSWUYxUUYxcTc5MVprT0ZGQ2k0WDJRaGV3eTNTMUZNYklyWS1qdXZuYUZWODhoMDB4dmQ1b0RVT0NuWl8yWEIzcUdIVHJTdTE3Tks1VXR2SG5RZGwtMVlWd1YtQUtrNGZ6YmgwME1X?oc=5",
-      "published": "Mon, 28 Dec 2026 15:04:57 GMT",
       "source": "Retail TouchPoints",
       "query": "agentic commerce"
     }
